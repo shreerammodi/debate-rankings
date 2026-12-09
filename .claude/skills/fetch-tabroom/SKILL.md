@@ -9,6 +9,12 @@ The user is signed in to Tabroom in the built-in Claude browser (the
 `mcp__Claude_Browser__*` tools), not Chrome. Load the `built-in-browser` skill
 before the first browser call, and open Tabroom with `preview_start` and a `url`.
 
+Use `https://staging.tabroom.com` instead of `https://www.tabroom.com` whenever
+possible. All paths below work on either host. Both hosts require a login for
+results pages; if you land on the login page, ask the user to sign in in the
+browser pane (never type credentials yourself). Fall back to production only if
+the tournament or a round is missing on staging, and tell the user you did.
+
 Downloads from the browser pane do not reach `~/Downloads`. Do not click the
 export buttons. Instead, capture the CSV text in the page with
 `javascript_tool` and write the files yourself (see "Capturing a CSV" below).
@@ -74,6 +80,14 @@ Elim cells contain long runs of tabs, so shorten them in the body
 write. Save the JSON to the scratchpad with Write, then write each file with a
 short Python script that expands the tabs and checks that each file's length
 equals `len`. Recapture any file that fails the check.
+
+For large payloads (PF prelims run ~30KB each), skip retyping through Write:
+run a small Python HTTP server on `127.0.0.1` (pick a free port; 8765 is often
+taken) that sends permissive CORS headers, including
+`Access-Control-Allow-Private-Network: true`, and saves each POST body to the
+scratchpad. Then `fetch` the JSON to it with POST from the page. Capture and
+POST in the same `javascript_tool` call: page globals do not survive between
+calls, so a later `JSON.stringify(window.x)` sends an empty body.
 
 ### Round order (important)
 

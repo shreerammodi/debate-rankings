@@ -1,745 +1,917 @@
 Rank,School,Name,Rating,Aff Win Rate,Neg Win Rate,Aff Elim Win Rate,Neg Elim Win Rate
-1,Harker,Siddhartha Daswani,2613.3,95.45,94.74,88.89,100.0
-2,Memorial,Erin Jia,2464.16,77.78,88.89,75.0,72.73
-3,Plano West,Skanda Gopikannan,2327.23,69.57,85.71,60.0,77.78
-4,Harvard-Westlake,Michael Reola,2266.24,93.33,80.95,50.0,87.5
-5,Harrison,Flynn Williams,2262.69,84.62,86.11,75.0,88.24
-6,Harker,Sanjith Senthil,2206.78,62.5,90.91,50.0,75.0
-7,Clear Lake,Roger Zhen,2185.1,78.57,91.3,76.92,75.0
-8,Plano West,Zayd Mahmud,2182.12,71.43,82.35,0.0,75.0
-9,Greenhill,Eric Xing,2166.77,83.33,68.42,66.67,33.33
-10,Loyola,Thatcher Hartman,2165.1,78.57,79.31,80.0,60.0
-11,Harker,Lucas Cao,2140.58,63.64,76.92,20.0,66.67
-12,Marlborough,Rory Baskin,2140.1,61.9,75.86,0.0,60.0
-13,San Marino,Kaihann Hashimi,2120.59,84.62,85.71,75.0,80.0
-14,BASIS Silicon Valley,Jason Kuo,2115.55,65.38,82.14,62.5,77.78
-15,Lynbrook,Angeline Su,2108.38,72.22,70.59,40.0,80.0
-16,Marlborough,Lucia Sanchez Gagerman,2086.3,68.75,84.85,53.85,93.33
-17,Greenhill,Vivek Thankavel,2076.75,50.0,84.21,60.0,57.14
-18,Harker,Ishaan Dhillon-Patel,2076.26,57.69,75.0,40.0,50.0
-19,Riverside Independent,Shiwen Huang,2066.08,66.67,90.0,66.67,75.0
-20,Horace Greeley,Chris Correia,2058.71,62.5,81.25,0.0,75.0
-21,BASIS Silicon Valley,Vihaan Patel,2050.44,63.16,92.31,33.33,100.0
-22,St Thomas,Craig O'Sullivan,2035.43,60.71,76.92,44.44,50.0
-23,Memorial,Adrienne Wang,2029.84,60.0,75.0,40.0,83.33
-24,Harvard-Westlake,Kaison Maruyama,2023.43,70.37,84.85,62.5,80.0
-25,BASIS Chandler,Wareesha Islam,2020.03,76.47,86.67,25.0,100.0
-26,West HS SLC,Luka Mishchenko,2018.51,80.0,70.0,66.67,75.0
-27,Harker,Arush Savla,2000.85,47.06,82.35,40.0,75.0
-28,Vestavia Hills,Veronica Zhang,1996.44,80.0,100.0,60.0,100.0
-29,OCSA,Iva Liu,1993.54,80.0,100.0,100.0,100.0
-30,Harker,Nikhil Bawa,1980.8,61.11,81.25,66.67,66.67
-31,Mountain View,Christopher Shin,1980.35,69.23,93.33,50.0,83.33
-32,Harvard-Westlake,August Sone,1980.14,66.67,66.67,0.0,66.67
-33,Edgemont,Arjun Gupta,1975.13,63.64,80.95,50.0,66.67
-34,Lexington,Omar Obeidat,1965.48,62.5,100.0,50.0,100.0
-35,Isidore Newman,Dylan Carey,1962.98,75.0,58.82,57.14,40.0
-36,Strake Jesuit College Prep,Kevin Song,1935.7,66.67,54.55,40.0,28.57
-37,Flintridge Prep,Colin Xiang,1933.29,62.5,80.56,41.67,66.67
-38,Iowa City West,Faisal Hamzeh,1929.11,50.0,80.0,33.33,100.0
-39,Strath Haven,Noel Springer,1928.29,61.9,79.17,66.67,75.0
-40,Lynbrook,Vihaan Kandala,1926.25,50.0,78.95,0.0,66.67
-41,Strake Jesuit College Prep,Matthew Zong,1924.79,70.0,61.11,75.0,0.0
-42,Southlake Carroll,Aarav Bollini,1913.81,64.71,68.42,0.0,60.0
-43,American Heritage Broward,Conan Matos,1913.17,80.0,100.0,100.0,100.0
-44,Strake Jesuit College Prep,Jeffery Wei,1910.43,66.67,59.09,50.0,33.33
-45,Lynbrook,Shrihan Thangam,1906.48,64.71,64.29,50.0,50.0
-46,Peninsula,Stella Pellier,1895.17,60.0,60.87,37.5,66.67
-47,Sharks Independent,Kylin Wu,1885.05,77.78,66.67,66.67,100.0
-48,Dougherty Valley Independent,Pranav Narra,1884.01,53.33,81.25,33.33,66.67
-49,Brophy,Adrian Piel,1879.1,66.67,64.71,60.0,50.0
-50,Southlake Carroll,Ibraheem Mushtaq,1872.53,70.0,52.38,0.0,0.0
-51,Greenhill,Ali Naseem,1865.56,50.0,70.59,50.0,75.0
-52,Harrison,Sebastian Engle,1859.14,58.62,62.86,40.0,40.0
-53,Lynbrook,Jason Rong,1854.66,59.09,80.0,85.71,50.0
-54,Peninsula,Ayan Uppal,1854.6,56.52,80.0,40.0,50.0
-55,Harker,Ethan Xu,1847.93,65.22,77.78,20.0,88.89
-56,Strake Jesuit College Prep,Lucas Chritah,1842.57,45.45,83.33,50.0,66.67
-57,Little Rock Central,Gabrielle Torrence,1838.58,46.15,68.75,25.0,50.0
-58,Harvard-Westlake,Owen Fua,1834.0,63.16,76.92,57.14,0.0
-59,City Honors,Jacob Brace,1829.61,80.0,100.0,50.0,
-60,Harvard-Westlake,Elijah Yguado,1828.64,40.0,90.48,16.67,66.67
-61,Durham,Gabriel Whangbo-Olvera,1825.74,62.5,62.5,100.0,0.0
-62,Louis D. Brandeis,Siddharth Rao,1812.26,69.23,40.0,,0.0
-63,Harrison,Kevin Iwanski,1804.13,52.94,81.82,50.0,66.67
-64,Lynbrook,Rohin Saharoy,1797.43,66.67,58.33,,50.0
-65,Little Rock Central,Kaden Buckner,1796.84,50.0,83.33,66.67,100.0
-66,Greenhill,Owen Gao,1796.57,57.89,56.25,0.0,0.0
-67,Loyola,Youngwoong Min,1788.57,66.67,75.0,,50.0
-68,Mountain View,Andrea Wong,1788.2,60.0,66.67,50.0,50.0
-69,Wheatley,Ayan Mahajan,1786.46,66.67,66.67,80.0,
-70,Danville,David Nemoianu,1786.11,77.78,72.22,,66.67
-71,Pine View,Paul Buermann,1785.89,80.0,75.0,50.0,100.0
-72,Lake Highland Prep,Neel Aparanji,1783.39,58.33,77.78,0.0,0.0
-73,Palo Alto,Yihan Zhao,1780.63,66.67,70.0,0.0,0.0
-74,Bronx Science,Lili Sella,1764.01,63.64,69.23,0.0,100.0
-75,Harker,Tara Prem,1763.74,60.0,66.67,0.0,
-76,Harker,Jackson Yue,1761.93,60.0,54.55,0.0,25.0
-77,Marlborough,Daena Kim,1761.7,25.0,76.92,,
-78,Monta Vista,Steven Chi,1760.82,63.16,57.14,0.0,0.0
-79,Edgemont,Samrajya Singh,1756.02,38.46,64.29,0.0,100.0
-80,San Marino,Ethan Chow,1752.83,50.0,76.92,25.0,100.0
-81,Marlborough,Gia Clarke,1747.98,52.94,59.09,0.0,25.0
-82,Memorial,Brendan Liu,1747.82,64.29,70.59,50.0,50.0
-83,Lake Highland Prep,Amitav Dalal,1746.66,66.67,56.25,0.0,50.0
-84,American Heritage Broward,Cristina Alvarez,1746.62,80.0,100.0,100.0,100.0
-85,Phillips Exeter Independent,James Moon,1743.24,88.89,55.56,66.67,66.67
-86,Greenhill,Abhi Bhambri,1742.0,50.0,71.43,,
-87,Westwood,Ayushi Thakur,1733.71,52.63,60.0,33.33,0.0
-88,Lexington,Kevin Zhang,1733.12,42.86,69.23,0.0,
-89,Trinity Prep,Graham Paul,1729.67,64.71,71.43,50.0,50.0
-90,Meadows,Teighlor Bloyd,1726.6,50.0,69.23,0.0,0.0
-91,Strake Jesuit College Prep,Soluchi Aneji,1726.16,44.44,60.0,0.0,
-92,Dougherty Valley Independent,Matthew Jacob,1725.88,90.91,30.0,50.0,100.0
-93,Immaculate Heart,Audrey Eckert,1725.12,52.38,72.22,28.57,66.67
-94,Clear Lake,Cathryn Wu,1723.67,66.67,77.78,,80.0
-95,Gunn,Sophia Parang,1722.9,62.5,66.67,33.33,
-96,Harrison,Atharv Gandhi,1722.25,52.63,63.64,100.0,0.0
-97,Dougherty Valley Independent,Siddharth Vedam,1720.03,43.75,76.92,0.0,100.0
-98,Brophy,Vincent Wang,1705.42,50.0,80.0,50.0,66.67
-99,Ardsley,Naumika Naresh,1704.01,35.71,81.25,0.0,100.0
-100,Dreyfoos Arts,Elliott Wildman,1702.93,50.0,100.0,0.0,100.0
-101,Marlborough,Alisha Kim,1702.26,52.0,69.57,25.0,50.0
-102,Valley Christian,Vanessa Xu,1701.9,64.29,61.54,100.0,0.0
-103,Cary Acad,Riley Powell,1701.8,75.0,100.0,0.0,
-104,Harker,Ryan Lin,1701.0,46.67,69.23,0.0,100.0
-105,Southlake Carroll,Adhvay Thummalakunta,1700.83,52.94,58.82,0.0,100.0
-106,Loyola,Upton Ta-Beadle,1696.51,100.0,100.0,,
-107,McNeil,Joseph Lijoy,1695.51,42.86,85.71,0.0,100.0
-108,Hill,Sahith Mangu,1692.43,53.33,63.16,0.0,66.67
-109,Hamilton,Grace Jiao,1688.03,66.67,60.0,,0.0
-110,Holy Trinity Episcopal,Chance Hudson,1684.27,55.0,73.91,0.0,80.0
-111,Marlborough,Audrey Lohara,1681.45,50.0,62.5,50.0,66.67
-112,Marlborough,Elili Flore,1679.81,48.15,63.64,40.0,50.0
-113,Riverside Independent,Princeton Kang,1676.16,42.86,69.23,0.0,0.0
-114,Loyola,Ethan Dumper,1675.22,50.0,75.0,33.33,100.0
-115,Brearley,Izzy Lee,1673.47,62.5,57.14,0.0,100.0
-116,Southlake Carroll,Trevor Bean,1671.83,62.5,66.67,0.0,
-117,Strake Jesuit College Prep,Samuel Wawi,1671.48,55.56,50.0,,0.0
-118,Rock Hill,Tilak Datta Iyer,1668.39,50.0,80.0,0.0,100.0
-119,West HS SLC,Keshav Sainath - Iyengar,1667.88,50.0,66.67,,
-120,Grapevine,Isabella Hu,1666.3,44.44,60.0,,
-121,Harker,Rohan Goyal,1665.89,33.33,88.89,0.0,
-122,Peninsula,Gloria He,1659.41,55.56,47.62,,0.0
-123,Harker,Jonathan Sun,1655.72,57.14,66.67,0.0,66.67
-124,Research Triangle,Karan Parekh,1654.24,50.0,68.75,0.0,0.0
-125,Memorial,Ethan Wu,1651.68,42.86,66.67,,
-126,Bronx Science,Amira Miller,1651.68,50.0,66.67,0.0,
-127,Sehome,Ruby Simon,1651.5,25.0,100.0,0.0,
-128,Strake Jesuit College Prep,Eric Xiong,1646.6,50.0,64.71,33.33,50.0
-129,Danville Area,David Nemoianu,1645.71,75.0,75.0,0.0,100.0
-130,Pingry,Sophie Hao,1644.47,42.86,70.59,0.0,80.0
-131,Strake Jesuit College Prep,Diego Villareal,1644.21,41.18,76.47,0.0,50.0
-132,George Washington,Isaac Forstot,1643.22,57.14,62.5,100.0,0.0
-133,Huang Independent,Han Huang,1642.7,75.0,66.67,100.0,66.67
-134,Papaya Valley,Adit Agarwal,1642.41,80.0,75.0,50.0,100.0
-135,Lexington,Noah Perry,1641.44,75.0,75.0,0.0,100.0
-136,Strake Jesuit College Prep,Nathan Fan,1641.16,70.59,47.06,0.0,0.0
-137,Archbishop Mitty,Ayush Gupta,1632.1,61.54,57.14,100.0,0.0
-138,Avon,Santiago Jiménez,1628.22,66.67,50.0,,0.0
-139,Montgomery Blair,Olivia Ren,1627.97,30.77,61.54,,0.0
-140,Stuyvesant,Kiren Sitwala,1627.38,50.0,66.67,0.0,
-141,Dougherty Valley Independent,Stanley Liu,1625.72,57.14,71.43,0.0,0.0
-142,Iowa City West,Advita Arora,1622.99,38.46,69.23,,0.0
-143,Acton-Boxborough,Siddharth Deshmukh,1619.86,75.0,50.0,100.0,0.0
-144,Isidore Newman,Charlie Josephs,1619.73,33.33,71.43,,0.0
-145,Rawlinson Independent,Sebastian Rawlinson,1619.1,100.0,50.0,100.0,0.0
-146,Sage Hill,Sebastian Chang,1617.68,42.86,61.11,0.0,50.0
-147,Marlborough,Ella Pishva,1617.0,63.16,40.0,50.0,50.0
-148,Independent Hamilton,Grace Jiao,1616.53,50.0,100.0,0.0,100.0
-149,Hunter,Aditya Carter,1615.73,100.0,50.0,,0.0
-150,Lake Highland Prep,Adam Wayne,1614.41,53.33,61.54,50.0,0.0
-151,Lynbrook,Skanda Vasishta,1613.22,56.25,50.0,0.0,0.0
-152,St Andrew's Episcopal,Melissa Khadivi,1606.77,50.0,70.0,50.0,100.0
-153,Princeton Day,Maximus Wang,1604.21,60.0,37.5,,50.0
-154,Cypress Ranch,Michelle Lee,1601.45,16.67,66.67,,
-155,Alliance,Mohnish Naga Satya Sai Chintalapudi,1601.23,66.67,50.0,,
-156,New York State Independent,Avi Sawhney,1600.13,76.92,55.56,50.0,
-157,Northern Valley,Aaron Choi,1599.36,57.14,62.5,0.0,50.0
-158,West Des Moines Valley,Dannick Nzimi,1597.25,41.67,53.85,,
-159,Harrison,Gabriella Catanzariti,1596.97,44.44,50.0,,
-160,Collegiate,Alex Belman,1595.77,60.0,66.67,50.0,
-161,Cupertino,Ayeshwarya Sisodia,1595.51,46.67,52.94,,0.0
-162,Strake Jesuit College Prep,Franklin Barron,1587.92,50.0,57.14,,
-163,RFS Independent,Elliott Wildman,1586.48,66.67,80.0,,50.0
-164,Harker,Liam Lee,1585.67,71.43,33.33,0.0,
-165,Kinkaid,Chris Mo,1583.26,50.0,53.85,,
-166,Baedan Independent,Grace Jiao,1574.12,50.0,66.67,0.0,
-167,University,Shreyas Rajagopalan,1572.82,75.0,33.33,,
-168,Marlborough,Chloe Swidler,1564.12,56.25,43.75,0.0,
-169,Peninsula,Jack Erikson,1564.03,45.45,58.33,33.33,100.0
-170,Tom Glenn,Jackson Meekma,1561.99,33.33,80.0,,50.0
-171,Carlsbad,Graham Tipton,1558.39,58.33,46.67,,50.0
-172,Able2Shine,Mason Sterling,1558.15,50.0,64.29,50.0,50.0
-173,Fairmont Prep,Aaron Wang,1552.98,45.45,50.0,,0.0
-174,Trinity Prep,Sami Haddadin,1552.78,50.0,55.56,50.0,
-175,Bronx Science,Sarita Satynarayana,1550.62,50.0,57.14,,
-176,Concord Carlisle,John Chien,1546.92,50.0,66.67,,
-177,Harvard-Westlake,Jacob Waxman,1545.76,50.0,53.85,0.0,75.0
-178,Harker,Luke Xing,1545.56,77.78,45.45,,0.0
-179,Marlborough,Sophia Moreno,1544.52,66.67,50.0,,0.0
-180,Loyola,Michael Romero,1544.07,41.67,69.23,,
-181,Portola,Nesara Shetty,1543.32,33.33,83.33,,
-182,Pinewood,Claire Au,1541.31,60.0,52.94,,0.0
-183,Holy Trinity Episcopal,Shanvi Patel,1539.91,38.46,41.67,,
-184,LAMP,Jongwoo Lee,1538.48,38.46,66.67,,
-185,Harker,Jessie Cao,1538.31,50.0,50.0,0.0,100.0
-186,Strake Jesuit College Prep,Ayaan Yakoob,1536.85,43.75,57.14,,0.0
-187,Ridge,Amandeep Manda,1536.64,50.0,62.5,,50.0
-188,Lake Highland Prep,Aarav Bansal,1535.4,63.64,44.44,0.0,
-189,Fulton Science,Adhiyan Karthikeyan,1532.3,50.0,50.0,0.0,
-190,Trinity Prep,Shong Zheng,1530.7,33.33,75.0,,
-191,Immaculate Heart,Olivia Amir,1530.59,52.63,55.56,25.0,33.33
-192,Isidore Newman,Maxwell McBride,1529.74,46.15,33.33,,
-193,LAMP,Minjoo Kwak,1528.61,44.44,75.0,0.0,
-194,Cary Acad,Levin Ma,1526.94,42.86,71.43,0.0,0.0
-195,Bronx Science,Cooper Halpern,1525.76,66.67,50.0,,
-196,American Heritage Broward,Samay Arora,1523.28,25.0,100.0,0.0,100.0
-197,James Logan,Akhil Jalagam,1518.38,50.0,57.14,,
-198,Marlborough,Ceci Sanchez Gagerman,1516.78,44.44,55.0,,0.0
-199,Westlake,Miranda He,1512.52,33.33,60.0,,
-200,Millburn,Vidushi Sinha,1507.19,66.67,33.33,,
-201,Marlborough,Sami Shapiro,1506.91,63.64,55.56,50.0,
-202,Lake Highland Prep,Aayan Malik,1505.8,33.33,70.0,,
-203,Harker,Jay Agarwal,1505.54,40.0,66.67,0.0,
-204,Sunny Hills Independent,Jonah Kim,1505.22,62.5,57.14,50.0,0.0
-205,Coppell,Mezi Mbanugo,1504.74,33.33,66.67,,
-206,Lake Highland Prep,Zachary Morley,1501.4,54.55,66.67,0.0,
-207,Harvard-Westlake,Hattie Pfanschmidt,1498.13,42.86,66.67,0.0,
-208,Ridge,Himnish Koul,1498.12,100.0,25.0,,0.0
-209,Parkland,Rishi Ponda,1497.65,25.0,100.0,0.0,
-210,Pine View,Michael Ammirati,1497.64,50.0,66.67,0.0,
-211,Archbishop Mitty,Aryan Varma,1495.68,66.67,66.67,,
-212,Colorado,Hendrik Jordaan,1495.23,57.14,50.0,0.0,100.0
-213,Valley Christian,Yohaan Narayanan,1493.85,11.11,80.0,,
-214,American Heritage Broward,Roshni Nair,1493.65,63.64,50.0,50.0,
-215,Strake Jesuit College Prep,Benjamin Correa,1492.95,0.0,100.0,,
-216,Westwood,Dvaith Raghavan,1492.21,66.67,33.33,,
-217,Flower Mound,Krish Kulkarni,1489.84,100.0,25.0,,0.0
-218,Sharks Independent,Kevin Zhang,1488.41,33.33,80.0,,50.0
-219,Edgemont,Vivaan Shahani,1488.21,33.33,57.14,,
-220,Strath Haven,Michael Chen,1485.52,40.0,55.56,0.0,
-221,Durham,Shreya Joseph,1485.27,50.0,33.33,,
-222,Westminster,Hongrui Huang,1484.99,75.0,33.33,,
-223,University,Sam Streem,1481.57,50.0,66.67,0.0,
-224,ModernBrain,Daniel Lu,1481.28,66.67,50.0,,0.0
-225,Harrison,Jordan Blake,1476.84,27.27,61.54,,
-226,Immaculate Heart,Carson Mueller,1475.78,41.67,45.45,,
-227,Harker,Stephen Gao,1471.39,41.67,50.0,0.0,
-228,Phillips Exeter Independent,Amber Deng,1470.94,75.0,33.33,0.0,
-229,Belen Jesuit Prep,Lucas Conde,1469.82,66.67,75.0,,0.0
-230,Holy Trinity Episcopal,Austen Richardson,1469.75,55.56,50.0,50.0,
-231,Westwood,Aarya Patel,1468.44,41.67,53.85,,
-232,Portola,Jayden Lee,1466.15,46.15,61.54,0.0,0.0
-233,St John's,Daren Hu,1465.94,38.46,54.55,,
-234,Memorial,Evelyn Shao,1465.74,38.89,58.82,50.0,50.0
-235,Bronx Science,Zuri Yaw Costello,1462.74,50.0,50.0,,
-236,Stuyvesant,Elian Chan,1461.84,33.33,75.0,,0.0
-237,Cary Acad,Teagan Bolt,1461.24,40.0,70.0,0.0,100.0
-238,Loyola,James McMahon,1459.15,33.33,55.56,,
-239,Eagan,Nickole Lin,1458.37,40.0,66.67,0.0,
-240,Laurel,Claire Witalec,1457.02,70.0,36.36,100.0,0.0
-241,Peninsula,Adam Khaja,1454.88,66.67,33.33,,
-242,Cupertino,Andrew Kim,1454.84,50.0,57.14,50.0,
-243,George Washington,Noah Hodel,1453.96,66.67,33.33,,
-244,Marlborough,Mila Lanin,1453.25,53.33,40.0,,
-245,Canyon Crest,Calista Ding,1452.5,50.0,43.75,,0.0
-246,La Salle,Aiden Randolph,1452.29,50.0,66.67,0.0,
-247,Shipley Independent,Draco Ma,1451.94,33.33,100.0,,
-248,Harker,Aman Ahmed,1450.26,44.44,55.56,0.0,
-249,Greenhill,Anvitha Sagi,1449.99,25.0,66.67,,
-250,Sacred Heart,Derek Meng,1449.35,66.67,33.33,,
-251,Jericho Unaffiliated,Lori Li,1448.52,100.0,25.0,100.0,0.0
-252,Millburn,Saumya Katariya,1443.78,28.57,66.67,0.0,
-253,Awty International,Richard Yi,1443.31,42.86,50.0,0.0,
-254,JBS Law Magnet,Asher Fragapane,1442.99,50.0,50.0,,
-255,American Heritage Palm Beach,Nico Ignatowich,1440.94,50.0,66.67,,33.33
-256,Montgomery,Karan Daryanani,1439.06,66.67,33.33,,
-257,St John's,Wyatt Greenberg,1437.8,45.45,53.85,,50.0
-258,Edgemont,Anya Pathak,1434.81,57.14,25.0,0.0,0.0
-259,Mission San Jose,Siddharth Lagisetty,1433.92,66.67,50.0,,0.0
-260,Frazer,Leo Dudas,1433.72,28.57,80.0,0.0,
-261,Research Triangle,Yadhu Bharath,1432.78,23.08,63.64,,
-262,Marlborough,Kensi Renwick,1426.46,35.29,66.67,0.0,
-263,Stratford,Rhea Roy,1426.42,33.33,50.0,,
-264,Immaculate Heart,Camille Johns,1422.41,41.67,46.15,,0.0
-265,Commonwealth,Julian Bernhoft,1422.05,50.0,66.67,0.0,
-266,Bellaire,Ethan Reichek,1421.48,28.57,66.67,,
-267,Memorial,Anna Dong,1420.95,60.0,40.0,0.0,
-268,Marlborough,Maya Fischer,1418.85,41.67,57.69,,0.0
-269,Stuyvesant,Danny Chen,1416.4,66.67,33.33,,
-270,Eagan,Ethan Mann,1416.38,44.44,55.56,,
-271,Bronx Science,Bernadette Mahoney,1414.16,66.67,33.33,,
-272,Isidore Newman,Beauregard Dirks,1411.34,22.22,55.56,,
-273,Lake Travis,Annika Shah,1409.73,33.33,50.0,,
-274,Harker,Benjamin Fu,1408.65,33.33,66.67,,
-275,BASIS Silicon Valley,Nathan Mu,1407.17,33.33,50.0,,
-276,Dulles,Claire Zhou,1401.31,33.33,75.0,,0.0
-277,Millard North,Lucio Turco,1401.16,55.56,54.55,0.0,50.0
-278,Trinity Prep,Chloe Kang,1400.27,50.0,50.0,,0.0
-279,Harrison,Paige Bianchini,1398.6,45.0,47.37,0.0,0.0
-280,Westridge,Yuna Wu,1398.14,56.25,50.0,,0.0
-281,Acton-Boxborough,Arnav Dwivedi,1396.52,33.33,66.67,,
-282,Princeton,Jaden Zarate,1395.2,50.0,66.67,0.0,
-283,Phillips Exeter Independent,Gabriel Koh,1394.61,33.33,75.0,,0.0
-284,West Des Moines Valley,Judah Carpenter Hutchcroft,1393.13,21.43,43.75,,
-285,Archbishop Mitty,Yatharth Sathya,1389.78,77.78,33.33,,0.0
-286,Stuyvesant,Alexis Qian,1389.27,66.67,33.33,,
-287,Strake Jesuit College Prep,Jonathan Yang,1389.14,33.33,66.67,,
-288,Winston Churchill,Teague Cantey,1388.85,66.67,20.0,,
-289,Coppell,Jenani Sivamani,1387.85,66.67,33.33,,
-290,West Des Moines Valley,Linni Vo,1387.15,50.0,33.33,,
-291,LAMP,Rahaf Kunnibhavi,1383.25,44.44,50.0,,
-292,Ridge,Anaisha Goel,1383.01,42.86,50.0,,
-293,Phillips Exeter Independent,Tesu Ham,1382.51,66.67,50.0,,0.0
-294,Dougherty Valley Independent,NagaVikhyath Malineni,1381.57,25.0,71.43,,0.0
-295,DuPont Manual HS Youth Performing Arts,Aanya Veeranagoudar,1381.09,50.0,66.67,0.0,
-296,Scarsdale,Anushri Rana,1380.08,42.86,50.0,,
-297,Cypress,Aaron Mao,1374.84,33.33,44.44,,
-298,Baedan,Grace Jiao,1374.66,0.0,100.0,,
-299,St Mary's Hall,Veeraj Bajaj,1370.78,33.33,50.0,,
-300,Archbishop Mitty,Anika Goyal,1370.78,57.14,42.86,,0.0
-301,"Russellville HS - Russellville, AR",Madison Mckown,1369.08,55.56,36.36,,0.0
-302,Edgemont,Yuvraj Arora,1368.94,22.22,50.0,,
-303,Gunn HS Independent,Ira Tiwary,1365.62,66.67,42.86,,0.0
-304,Chapin,Amelia Fox,1363.37,66.67,33.33,,
-305,Stockdale,William Plank,1361.02,0.0,100.0,,
-306,West Des Moines Valley,Daniel Wang,1360.51,57.14,16.67,,
-307,McNeil,Kashyap Vadlamani,1360.07,66.67,33.33,,
-308,Honor,Aryan Sharma,1358.8,75.0,33.33,0.0,
-309,Montgomery,Duncan McInnes,1356.4,66.67,33.33,,
-310,Newark Science,Zoe Corporan-Pinto,1354.1,66.67,33.33,,
-311,Stanford OHS,Yi Jei Zhan,1353.5,33.33,57.14,,0.0
-312,Boerne Champion,Caleb Wells,1352.82,50.0,50.0,,
-313,San Marino,Caden Jin,1350.89,66.67,33.33,,
-314,Jordan,Annie Tan,1350.4,66.67,33.33,,
-315,Northwood,Natalie Chen,1349.7,33.33,66.67,,
-316,Pacific Collegiate,Jayden Xing,1347.18,66.67,33.33,,
-317,Canyon Crest,Jayden Yoon,1346.07,33.33,55.56,,
-318,Harker,Dhruv Sharma,1344.72,66.67,33.33,,
-319,Lexington,Arya Kodumuru,1344.37,22.22,50.0,,
-320,Newark Science,Stella Rodriguez,1343.7,53.85,50.0,0.0,
-321,Harker,Alvin Siamwalla,1343.64,33.33,50.0,,
-322,Mountain Brook,Sam Williams,1340.5,57.14,50.0,0.0,
-323,American Heritage Broward,Nelson Shi,1339.18,66.67,33.33,,
-324,Colorado Academy Independent,Hendrik Jordaan,1337.98,66.67,33.33,,
-325,Lynbrook,Rachel Tat,1333.05,14.29,83.33,,
-326,Eden Prairie,Isheen Gupta,1332.73,33.33,33.33,,
-327,Harker,Derek Ding,1332.59,66.67,33.33,,
-328,Marlborough,Sarah Kim,1332.44,40.0,40.0,0.0,
-329,Peninsula,Jiayu Tang,1328.75,41.67,58.33,,
-330,Evergreen Valley,Adit Agarwal,1328.55,42.86,50.0,0.0,
-331,University,Alex Huang,1326.56,25.0,100.0,50.0,
-332,BASIS Shavano,Esha Ashwath,1326.28,,,,
-333,Granite Bay,Karthik Kalyan,1326.28,,,,
-334,Midtown,Sloan Harrison,1326.28,,,,
-335,Marlborough,Julia Weiss,1326.28,,,,
-336,BASIS Shavano,Helen Liu,1326.28,,,,
-337,West Des Moines Valley,Seth Smith,1326.22,50.0,33.33,,
-338,Emerald,Advait Wankhede,1325.88,0.0,100.0,,
-339,Brophy,Adrish Gande,1323.84,50.0,33.33,,
-340,Saratoga,Soham Garg,1320.47,66.67,33.33,,
-341,All Saints Episcopal School - Tyler,Isaac Dale,1319.15,44.44,44.44,,
-342,Marlborough,Julia Kang,1318.89,27.78,61.11,0.0,
-343,Clark Advanced Learning Center,Michael Guffin,1318.08,50.0,50.0,,
-344,American Heritage Broward,Juley Guan,1318.05,33.33,50.0,,
-345,Marlborough,Joy Wei,1315.07,55.56,33.33,,
-346,Strake Jesuit College Prep,Nathan Qin,1312.91,33.33,50.0,,
-347,Walpole,Shaurya Panchal,1311.26,0.0,100.0,,
-348,Greenhill,Samy Santosh,1310.05,40.0,33.33,0.0,
-349,Immaculate Heart,Mercer Lavietes,1309.27,16.67,63.64,,
-350,RFS Independent,Jayveer Mehta,1309.0,33.33,66.67,,
-351,Suncoast,Viktor Huskanovic,1307.04,33.33,50.0,,
-352,Millard North,Alexis Jamal,1306.18,50.0,33.33,,
-353,Bishop Moore Catholic,Bronson Bisigni,1304.0,66.67,33.33,,
-354,Mountain Lakes,Ishaan Goyal,1299.91,33.33,66.67,,
-355,McNeil,Anshul Pancholi,1299.74,33.33,66.67,,
-356,Cypress Bay,Sage Stanley,1298.86,33.33,50.0,0.0,
-357,Marlborough,Sarah Meisel,1296.82,50.0,33.33,,
-358,Lake Highland Prep,Shanze Humayun,1296.03,42.86,40.0,,
-359,Valley Christian,Aarush Kamma,1295.26,30.0,44.44,,
-360,Harvard-Westlake,Trevor Kim,1294.8,66.67,33.33,,
-361,Stuyvesant,Emily Johnson,1292.56,33.33,66.67,,
-362,Harvard-Westlake,Ayla Rahmani,1292.27,38.46,38.46,,0.0
-363,Mountain Brook,Winston Rocque,1292.06,61.54,33.33,66.67,
-364,Peninsula,Khushee Totla,1290.55,66.67,33.33,,
-365,Park City,Mia Sawyer,1290.28,44.44,44.44,,
-366,Sacred Heart Atherton,Derek Meng,1288.75,33.33,66.67,,
-367,Marlborough,Clara Merchan,1288.29,46.67,37.5,,
-368,Immaculate Heart,Charlotte Obdrzalek-Souls,1287.92,23.08,57.14,,
-369,Lexington,Ethan Le,1287.18,30.77,50.0,,
-370,Harrison,Ashley Cho,1286.09,30.77,50.0,,
-371,RFS Independent,Ennis Elferrane,1284.25,33.33,66.67,,
-372,West Des Moines Valley,Lorelei Wemmie,1284.23,33.33,33.33,,
-373,Jackson County,Krish Patel,1283.8,40.0,28.57,,
-374,Brooklyn Technical,Sofia Peck,1283.39,66.67,33.33,,
-375,Mullen,Jack Simmons,1283.08,66.67,33.33,,
-376,Rye,Sahil Velamoor,1280.81,33.33,66.67,,
-377,Marlborough,Selvi Radia,1279.65,40.0,43.75,,
-378,Isidore Newman,Wyatt Conner,1279.26,14.29,50.0,,
-379,Stuyvesant,Mia Kan,1277.89,66.67,33.33,,
-380,American Heritage Broward,Jaxson Comess,1277.21,66.67,33.33,,
-381,Harvard-Westlake,Sydney Lee,1276.32,33.33,66.67,,
-382,Clark Advanced Learning Center,Graeme Lindeberg,1275.49,71.43,16.67,,
-383,Sage Hill,William Lin,1273.88,66.67,33.33,,
-384,Marlborough,Sophie Weiss,1273.84,44.44,30.0,,
-385,Lynbrook,Siqi Yuan,1272.6,33.33,50.0,,
-386,Ridge,Sehyun Park,1271.92,22.22,60.0,,
-387,Head-Royce,Emet Adereth,1271.84,57.14,0.0,,
-388,Southlake Carroll,Agasthya Akella,1271.5,66.67,33.33,,
-389,Harker,Leah Koo,1270.42,55.56,33.33,,
-390,Jericho Unaffiliated,Yifan Gao,1269.57,33.33,50.0,,
-391,Lake Highland Prep,Sanjana Mannepalli,1268.76,33.33,50.0,,
-392,Brophy,Kellan Lynn,1267.27,22.22,50.0,,
-393,Leland,Shivansh Sathya,1267.02,33.33,66.67,,
-394,Greenhill,Aditi Karthik,1264.68,33.33,50.0,,
-395,Harvard-Westlake,Sage Bonotto,1264.26,50.0,33.33,,
-396,Harker,Krish Arora,1263.52,33.33,55.56,,
-397,University,Avi Asur,1262.94,0.0,100.0,,
-398,Littleton,Maddie Kusner,1261.51,33.33,66.67,,
-399,Kapasi Independent,Milan Kapasi,1259.52,66.67,33.33,,
-400,Hawken,Evan Bai,1258.93,30.0,55.56,,0.0
-401,ModernBrain,Boyu (Tony) Li,1257.61,33.33,66.67,,
-402,ModernBrain,Grace Chen,1256.89,33.33,66.67,,
-403,Ridge,Aakash Mehta,1255.74,33.33,66.67,,
-404,OC Policy Association,Natalie Chen,1254.51,33.33,66.67,,
-405,Peninsula,Isaura Aguilar Valladares,1252.82,33.33,40.0,,
-406,Wayzata,Kieran Finnegan,1252.01,0.0,66.67,,
-407,Flintridge Prep,Ekam Dadwal,1251.14,41.67,50.0,,
-408,Sandy Independent,Olivia Sandy,1249.36,100.0,0.0,,
-409,Immaculate Heart,Miya Yamato,1248.83,33.33,44.44,,
-410,Loyola,Thomas Corcoran,1248.51,16.67,66.67,,
-411,Marlborough,Sofia Cwikla,1247.26,22.22,55.56,,
-412,Neenah,Dominic Conroy,1247.11,25.0,33.33,,
-413,Harvard-Westlake,Dylan Kaw,1245.57,33.33,66.67,,
-414,Equality Independent,Santiago Jimenez Butcher,1241.88,66.67,33.33,,
-415,Strake Jesuit College Prep,Owen Liu,1241.57,33.33,33.33,,
-416,West Des Moines Valley,Abbie Miller,1241.37,0.0,66.67,,
-417,Cupertino Independent,Aarini Chadha,1241.27,66.67,33.33,,
-418,Hawken,Kate Khramoy,1239.18,0.0,66.67,,
-419,Lexington,Claire Zhang,1238.33,28.57,20.0,,
-420,Needham Independent,Daniel Choi,1236.2,33.33,66.67,,
-421,Valley Christian,Ellie Mui,1236.13,66.67,33.33,,
-422,RFS Independent,Rishi Andhe,1235.17,33.33,66.67,,
-423,John Cooper,Tyler Xu,1234.61,6.67,46.67,0.0,
-424,American Heritage Broward,Emanuel Sasson,1234.53,25.0,33.33,,
-425,Jordan,Arnav Rao,1234.13,0.0,66.67,,
-426,Millburn,Svara Buch,1227.78,33.33,66.67,,
-427,Archbishop Mitty,Aadhya Mamillapalli,1224.97,33.33,66.67,,
-428,American Heritage Broward,Chaise Gary,1222.99,33.33,25.0,,
-429,Geffen Academy of UCLA,Josephine Park,1222.78,66.67,33.33,,
-430,Nova,Santana Smith,1222.15,33.33,66.67,,
-431,Bellevue Youth,Emma Lu,1220.88,66.67,33.33,,
-432,Plano West,Snehit Basu,1218.65,33.33,66.67,,
-433,Harker,Annie Yu,1217.97,33.33,33.33,,
-434,Coppell,Khushi Singla,1215.91,16.67,33.33,,
-435,Chaminade,Owen Sack,1215.14,66.67,33.33,,
-436,BASIS Phoenix,Vismai Nair,1213.76,33.33,33.33,,
-437,Westridge,Katherine Duan,1211.36,10.0,66.67,,
-438,Harker,Maggie Sun,1211.24,16.67,80.0,,
-439,Junipero Serra,Jayveer Mehta,1210.49,25.0,33.33,,
-440,Archbishop Mitty,Vaishant Mangalampalli,1210.33,0.0,50.0,,
-441,Boston Latin,Abrielle Huang,1209.82,33.33,66.67,,
-442,Peninsula,Wenxi Jiang,1208.0,25.0,40.0,0.0,0.0
-443,University,Karan Bahl,1206.11,66.67,33.33,,
-444,Theodore Roosevelt,Isabelle Raymer,1205.63,66.67,0.0,,
-445,Mountain Brook,James Burnette,1199.82,66.67,33.33,,
-446,Loyola,Cooper Kun,1198.57,0.0,62.5,0.0,0.0
-447,Ponte Vedra,Aarit Moolchandani,1197.91,50.0,33.33,,
-448,Jericho Unaffiliated,Sylvia Song,1197.43,33.33,66.67,,
-449,Westwood,Evan Martinez,1197.12,33.33,50.0,,
-450,Westwood,Jasmine Wang,1195.58,0.0,66.67,,
-451,Meadows,Cade Sylvain,1195.1,0.0,80.0,,
-452,American Heritage Broward,Melody Cheng,1194.53,33.33,33.33,,
-453,Jericho Independent,Avi Sawhney,1194.45,33.33,33.33,,
-454,Marlborough,Shani Shllaku,1193.77,57.14,26.67,,
-455,Golden State,Jayveer Mehta,1193.18,66.67,33.33,,
-456,Lake Mary,Carolyna Santos,1192.8,66.67,0.0,,
-457,Lake Highland Prep,Anoushka Shah,1191.67,33.33,33.33,,
-458,Meadows,Chase Park,1187.98,33.33,33.33,,
-459,Junipero Serra Independent,Jayveer Mehta,1187.06,33.33,33.33,,
-460,Iowa City West,Vivaan Dudeja,1185.46,33.33,33.33,,
-461,Lincoln East,Sachith Pondicherry,1181.77,0.0,50.0,,
-462,Gunn,Ira Tiwary,1179.07,33.33,28.57,,
-463,Millburn,Adyaan Kibria,1178.63,16.67,66.67,,
-464,Ridge,Aditya Bajaj,1177.95,50.0,33.33,,
-465,Bettendorf,Ellie Winkler,1176.34,33.33,33.33,,
-466,John Cooper,Kevin Liu,1175.49,33.33,33.33,,
-467,Westwood,Brady Monk,1174.91,33.33,33.33,,
-468,Newark Science,Elias Hodge,1174.18,25.0,25.0,,
-469,Marlborough,Elodie Lassere,1173.28,33.33,50.0,,
-470,Stuyvesant,Isaac Yeung,1172.81,33.33,33.33,,
-471,Strake Jesuit College Prep,Isaac Sinaga,1172.71,33.33,33.33,,
-472,Lexington,Chloe Wang,1172.37,50.0,16.67,,
-473,Leland,Alex Tang,1171.88,33.33,33.33,,
-474,Stuyvesant,Austin Guo,1170.57,33.33,33.33,,
-475,Lake Mary,Kailey Edwards,1170.28,33.33,33.33,,
-476,Trinity Prep,Srian Kondapalli,1167.49,42.86,42.86,,0.0
-477,Pingry,Ezra Price,1167.08,33.33,33.33,,
-478,Bellaire,Nathaniel Pate,1166.79,0.0,66.67,,
-479,Eagan,Niveditha Bethi,1166.73,40.0,33.33,,
-480,Bronx Science,Safwan Rahman,1166.22,66.67,0.0,,
-481,Apple Valley,Zachary Craig,1165.99,33.33,50.0,,
-482,Jasper,Ojas Sonawane,1164.62,33.33,33.33,,
-483,John I Leonard,Anthony Banegas,1161.47,33.33,33.33,,
-484,Notre Dame San Jose,Tara Balaji,1159.3,66.67,33.33,,
-485,Mission San Jose,Anirudh Balaji,1158.52,33.33,33.33,,
-486,Olympia,Andersen Liao,1156.42,33.33,33.33,,
-487,Dowling Catholic,Jackson Smith,1156.41,16.67,50.0,,
-488,Harvard-Westlake,Ellie Oh,1156.15,33.33,37.5,,
-489,Brearley,Irene Moon,1154.53,33.33,20.0,,
-490,St Michael Albertville,Zoey Day,1153.37,33.33,33.33,,
-491,BASIS Peoria,Reyansh Tummala,1153.33,25.0,33.33,,
-492,Marlborough,Carrara Ingersoll,1152.85,25.0,46.15,,
-493,Frazer,Aarnav Kandhiraju,1152.33,66.67,0.0,,
-494,Bronx Science,Cynthia Li,1150.94,0.0,66.67,,
-495,Westwood,Atharv Sondhi,1150.53,0.0,66.67,,
-496,Tom Glenn,Manvi Merothiya,1149.22,33.33,33.33,,
-497,Immaculate Heart,Madeleine De Leon-Wagner,1148.06,16.67,60.0,,
-498,Cary Acad,Kevin Jiang,1145.09,33.33,33.33,,
-499,Westwood,Meileen Bulger,1142.04,33.33,30.77,,
-500,Dripping Springs,Annika Gillella,1141.8,0.0,66.67,,
-501,Flintridge Prep,Connor Kao,1140.39,41.67,33.33,,50.0
-502,Lake Mary,Eleni Patounakis,1135.36,0.0,66.67,,
-503,Marlborough,Joey Snyder,1133.51,33.33,33.33,,
-504,Harvard-Westlake,Jaimee Lee,1133.42,22.22,44.44,,
-505,Greenhill,Gitanjali Agastya,1133.02,0.0,66.67,,
-506,Harvard-Westlake,Connor Hsieh,1131.66,0.0,66.67,,
-507,Homestead Independent,Neil Khandekar,1130.57,33.33,37.5,,
-508,Lake Highland Prep,Sebastian Adam,1129.76,33.33,33.33,,
-509,BASIS Silicon Valley,Lexie Liu,1127.45,33.33,42.86,,
-510,Clovis North,Isabelle D'Mello,1127.39,0.0,50.0,,
-511,Harker,Aleesa Karim,1126.88,22.22,44.44,,
-512,Carrollwood Day,Jaylen Dilkhush,1124.99,0.0,66.67,,
-513,Peninsula,Grace Yun,1124.32,45.45,16.67,,
-514,Edina,Asher Kaufman,1123.24,33.33,33.33,,
-515,Stuyvesant,Ethan Chen,1121.37,33.33,33.33,,
-516,American Heritage Broward,Aariv Chawla,1118.06,50.0,33.33,,
-517,Youth Development Resource Center,Jingcheng Wang,1116.48,33.33,33.33,,
-518,Plano West,Natalia Ryma Souvalian,1116.39,0.0,50.0,,
-519,Loyola,Agustya Karadkar,1116.34,33.33,50.0,,
-520,John Cooper,Ria Rapaka,1115.86,11.11,44.44,,
-521,Dougherty Valley,Vidir Vasa,1114.93,66.67,16.67,,
-522,James Logan,Eon Gu,1114.59,28.57,50.0,,
-523,Equality Independent,Vincent Melendez,1114.19,33.33,33.33,,
-524,Alonso,Katherine Lu,1111.96,50.0,33.33,,
-525,Iowa City West,Duru Akgun,1110.77,18.18,33.33,,
-526,Immaculate Heart,Athena Martinez,1110.48,22.22,44.44,,
-527,Dulles,Diya Ethiraj,1109.56,33.33,33.33,,
-528,Pine View,Rithvik Raya,1107.97,33.33,33.33,,
-529,Plano East,Julia Nash,1107.83,0.0,66.67,,
-530,Lake Mary,Hayden Branch,1105.56,66.67,0.0,,
-531,McDowell,Julia Rastatter,1104.35,50.0,0.0,,
-532,Marlborough,Sonya Tyrrell,1103.96,33.33,33.33,,
-533,Milpitas,Aarav Mathur,1102.44,33.33,42.86,,0.0
-534,Wildwood,Jacob Clayton,1102.09,33.33,33.33,,
-535,Harker,Om Hari,1101.4,22.22,14.29,,
-536,Jordan,Adam Salama,1099.18,0.0,66.67,,
-537,Iowa City West,Loren Barjis,1098.47,33.33,33.33,,
-538,Sharks Independent,Jacob Fu,1098.46,0.0,66.67,,
-539,Westwood,Ria Singh,1098.14,0.0,66.67,,
-540,Roslyn,Han Huang,1098.09,33.33,33.33,,
-541,Harker,Guhan Nagarajan,1096.61,33.33,28.57,,
-542,North Hollywood,Rose Lehrer,1096.36,33.33,33.33,,
-543,Sid Batchu Independent,Sid Batchu,1093.66,66.67,0.0,,
-544,Plano West,Tharon Lei,1091.0,33.33,33.33,,
-545,Calvert Hall,Hamza Safdar,1090.02,66.67,0.0,,
-546,Sage Hill,Isabella Huang,1090.01,20.0,25.0,0.0,0.0
-547,Denver East,Felix Nitczynski,1088.31,33.33,33.33,,
-548,Peninsula,Eva Christen,1088.2,33.33,33.33,,
-549,University,Andrew Noel,1087.11,33.33,33.33,,
-550,Marlborough,Sara Tateshima,1087.04,46.67,33.33,,
-551,Jasper,Ethan Xu,1085.05,0.0,66.67,,
-552,ModernBrain,Alex Huang,1084.77,0.0,66.67,,
-553,Stratford Prep,Ishaan Jain,1084.41,0.0,66.67,,
-554,Jericho Unaffiliated,Alice Liu,1081.53,33.33,33.33,,
-555,Arlington,Layla Chuaqui,1081.17,14.29,40.0,,
-556,Coppell,Vir Dubey,1080.65,16.67,33.33,,
-557,Immaculate Heart,Semiah Huang,1080.08,33.33,33.33,,
-558,Jasper,Joshua Shu,1079.22,33.33,33.33,,
-559,Lexington,Zihan Wang,1077.76,14.29,20.0,,
-560,Emerson,Ava Manning,1077.62,66.67,0.0,,
-561,Lynbrook,Nikhil Sahoo,1073.71,33.33,33.33,,
-562,Loyola,Eugene Kim,1069.39,33.33,33.33,,
-563,Able2Shine,Avery Feng,1069.11,33.33,33.33,,
-564,West Des Moines Valley,Reighlee Sowden,1064.15,0.0,60.0,,
-565,Neenah,Olivia Bushman,1060.19,50.0,50.0,,
-566,Fisher-Independent,Milana Lee,1056.21,66.67,0.0,,
-567,Immaculate Heart,Simone Pessah,1055.86,33.33,33.33,,
-568,Los Osos,Ethan Li,1053.73,0.0,66.67,,
-569,Minnetonka,Arnav Bahl,1052.33,22.22,22.22,,
-570,Lynbrook,Xinyue Cao,1051.94,50.0,16.67,,
-571,Able2Shine,Justin Xu,1051.28,33.33,33.33,,
-572,Coppell,Arnav Arora,1050.6,33.33,0.0,,
-573,Ramkumar Independent,Keerthana Ramkumar,1050.13,0.0,66.67,,
-574,Basis Scottsdale Independent,Aarnav Verma,1050.03,50.0,16.67,,
-575,Harvard-Westlake,Annabel Lin,1048.38,33.33,0.0,,
-576,Western,Layla Faris,1047.68,0.0,33.33,,
-577,Niles West,Afeefa Rahman,1047.62,66.67,0.0,,
-578,Sierra Canyon,Rena Zhuang,1046.3,20.0,35.71,,
-579,Westwood,Aashriya Vasamsetti,1044.94,33.33,33.33,,
-580,University,Nelson Kude,1042.87,16.67,33.33,,
-581,Geffen Academy of UCLA,Lydia Park,1042.77,33.33,33.33,,
-582,Lexington,Maanya Bhargava,1042.56,33.33,0.0,,
-583,San Marino,Sanah Hashimi,1038.63,33.33,0.0,,
-584,Southlake Carroll,Sneha Athipatla,1037.35,0.0,66.67,,
-585,Horizon,Amit Golberg,1035.53,33.33,0.0,,
-586,Lawson MS Independent,Vihan Rao,1033.51,33.33,33.33,,
-587,Harvard-Westlake,Emmanuel Canseco,1031.88,16.67,16.67,,
-588,Denver East,Penelope Baksa,1031.26,33.33,0.0,,
-589,Dougherty Valley,Oorja Harpale,1031.09,0.0,66.67,,
-590,Leland,Ananya Khandelwal,1029.78,0.0,66.67,,
-591,Walnut Grove Secondary,Chenyin Ye,1029.02,33.33,33.33,,
-592,Lake Highland Prep,Shiva Sambandam,1027.44,16.67,50.0,,
-593,Wylie,Nathan Shannon,1026.54,0.0,66.67,,
-594,Harker,Maya Chintalapoodi,1022.4,0.0,50.0,,
-595,Westwood,Diya Venkataragavan,1022.28,22.22,33.33,,
-596,Harvard-Westlake,Isabella Kwon,1020.31,33.33,33.33,,
-597,West Des Moines Valley,Kate Hoerr,1018.85,33.33,33.33,,
-598,Iowa City West,Vanya Dudeja,1017.41,33.33,33.33,,
-599,Seven Lakes,Vladislav Shumskiy,1016.64,33.33,33.33,,
-600,Lake Highland Prep,Sohum Mondal,1015.67,16.67,33.33,,
-601,Harrison,Jazlah Ahmed,1014.84,0.0,66.67,,
-602,Newark Science,Kevin Ramos,1012.93,20.0,33.33,,
-603,Cypress Bay,Chitra Rane,1008.46,33.33,33.33,,
-604,John I Leonard,Javi Francisco Perez,1006.41,33.33,0.0,,
-605,Wheatley,Ayman Mahajan,1005.64,0.0,33.33,,
-606,Lexington,Ray Cui,1003.83,16.67,33.33,,
-607,Klein,Gavi Siger,1002.87,33.33,0.0,,
-608,Theodore Roosevelt,Aspen Guanci,1002.43,0.0,33.33,,
-609,Edina,Divya Thamman,1001.72,0.0,33.33,,
-610,Tom Glenn,Holly O'Daniel,996.48,33.33,33.33,,
-611,Loyola,Derek Li,996.41,28.57,16.67,,
-612,American Heritage Broward,Shyam Muhunthan,994.76,0.0,66.67,,
-613,Newsome,Isabel Guevara,991.55,0.0,0.0,,
-614,Clark Advanced Learning Center,Ezekiel Liberty,991.44,0.0,40.0,,
-615,Cabot,Joshua Durand,991.28,33.33,0.0,,
-616,Myers Park,Isabella Lore,991.05,33.33,33.33,,
-617,Lake Travis,Brody Klopp,989.85,0.0,16.67,,
-618,Brophy,Aaditya Galaxy Shah,989.68,0.0,0.0,,
-619,Immaculate Heart,Cambria DesJardins,989.46,33.33,11.11,,
-620,Peninsula,Eytan Ek,989.24,20.0,37.5,,
-621,ModernBrain,Milana Lee,988.98,33.33,0.0,,
-622,Brearley,Alisa Sikander,988.67,33.33,0.0,,
-623,Dreyfoos Arts,Natalie Vidal,987.52,0.0,33.33,,
-624,Harker,Jason Kim,987.17,16.67,33.33,,
-625,San Marino,Cyrus So,986.16,33.33,0.0,,
-626,Harker,Jeffrey Zhu,984.46,0.0,33.33,,
-627,Peninsula,Noam Kail,983.34,14.29,33.33,,
-628,Lincoln-Sudbury,Alisa Paley,983.29,0.0,66.67,,
-629,Peninsula,Daniel Jo,978.52,0.0,55.56,,
-630,Marlborough,Miria Oshima,977.28,33.33,0.0,,
-631,Seven Lakes,Ella Embry,976.82,0.0,33.33,,
-632,Bronx Science,Saide Feliz,975.01,20.0,33.33,,
-633,Immaculate Heart,Vivian Molina,974.57,20.0,33.33,,
-634,Youth Development Resource Center,Justin Li,972.3,66.67,0.0,,
-635,Westwood,Emma Casco-Arias Gunz,971.82,0.0,33.33,,
-636,Webb,Lloyd Shin,969.18,33.33,20.0,,
-637,Wayzata,Diya Subramanian,968.71,0.0,33.33,,
-638,Lexington,Sanjana Devarajan,968.34,33.33,33.33,,
-639,Honor,Leslie Choi,964.08,33.33,33.33,,
-640,Westwood,Trisha Mehta,962.2,33.33,16.67,,
-641,Eagan,Myan Ly,962.1,0.0,50.0,,
-642,Edgemont,Zion Wang,961.97,0.0,25.0,,
-643,Lovett,Rhys Stieglitz,959.27,16.67,28.57,,
-644,Harrison,Oviya Gandhi,958.81,33.33,0.0,,
-645,Okeechobee,McKaylnn Hatfield,958.34,66.67,0.0,,
-646,Timber Creek,Macy Gluzerman,956.72,33.33,0.0,,
-647,Brooklyn Technical,Andrii Gubenko,954.41,0.0,33.33,,
-648,Immaculate Heart,Nellie Owens,952.45,0.0,33.33,,
-649,Trinity Prep,David Guzman,950.82,0.0,33.33,,
-650,Alonso,Lakshya Agarwal,948.86,33.33,0.0,,
-651,Shipley,Draco Ma,947.34,0.0,33.33,,
-652,Dulles,Sanvi Kankatala,946.44,33.33,33.33,,
-653,Marlborough,Ella Bailey-Eisenberg,944.87,33.33,16.67,,
-654,Harvard-Westlake,Max Ellenbogen,942.55,0.0,33.33,,
-655,Loyola,Daniel Lopez Aybarth,940.53,0.0,33.33,,
-656,Loyola,Isaac Kwon,939.54,0.0,25.0,,
-657,Harker,Harker SL,938.29,0.0,50.0,,
-658,Basis Fremont Independent,Chantal Ruan,933.67,0.0,33.33,,
-659,Iowa City West,Lucius Coriglione,932.26,33.33,0.0,,
-660,Premier Debate Academy LLC,Ilaria Allan,931.99,0.0,0.0,,
-661,Newark Science,Nalayna Bunion,931.78,50.0,0.0,,
-662,Stockdale,Andrew Noel,931.36,0.0,33.33,,
-663,Harvard-Westlake,Shaan Doshi,928.82,0.0,33.33,,
-664,Hawken,Wesley Hallett,928.14,0.0,33.33,,
-665,Lexington,Rithvik Iyer,927.38,10.0,33.33,,
-666,American Heritage Broward,Sophia Casas,926.13,33.33,0.0,,
-667,Jordan,Adam Sultan,925.04,0.0,33.33,,
-668,Chapin,Adeola Olorunfunmi,923.93,0.0,33.33,,
-669,Archbishop Mitty,Ayaan Mathur,923.43,33.33,0.0,,
-670,Belen Jesuit Prep,Jacob Biggs,919.97,33.33,0.0,,
-671,Suncoast,Daniel Levins,917.9,33.33,0.0,,
-672,Edina,Eli James,915.62,0.0,33.33,,
-673,Lakehill Prep,Radu Udrea,910.26,0.0,33.33,,
-674,University,Nathen Mathew,909.41,33.33,0.0,,
-675,Immaculate Heart,Bellamy Burke,904.96,36.36,8.33,,
-676,Harker,Aayan Pujari,904.68,0.0,33.33,,
-677,Cheyenne East,Jared Haynes,904.03,33.33,0.0,,
-678,Jordan,Angela Yang,902.13,0.0,33.33,,
-679,Gulf Breeze,Kevin Stephens,901.28,33.33,0.0,,
-680,Dripping Springs,Liyana Ahmed,898.33,33.33,0.0,,
-681,Hopkins MS Independent,Lin Luo,890.95,0.0,33.33,,
-682,Dougherty Valley,Noah Zhang,889.83,33.33,0.0,,
-683,South Fork,Finley Murray,889.68,33.33,0.0,,
-684,Adrian Wilcox Independent,Tvishaa Shreyas,889.13,33.33,0.0,,
-685,Calvert Hall,Sohan Gupta,888.04,33.33,0.0,,
-686,Westwood,Evan Kim,880.03,33.33,0.0,,
-687,Loyola,Luokang Zhou,877.07,33.33,0.0,,
-688,American Heritage Palm Beach,Cai Rudikoff,876.68,0.0,33.33,,
-689,Dripping Springs,Amani Ahmed,873.02,0.0,33.33,,
-690,Southlake Carroll,Gatik Senthil,856.8,33.33,0.0,,
-691,St John's,Victor Avramidis,854.35,25.0,0.0,,
-692,Thousand Oaks,Beckett Jacobs-Bieley,843.05,20.0,0.0,,
-693,Irma Rangel YWLS,Daniella Rodriguez,839.41,0.0,0.0,,
-694,Jericho Independent,Yifan Gao,839.1,0.0,33.33,,
-695,Newark Science,Adachi Chukwuemeka,830.88,0.0,33.33,,
-696,Crespi Carmelite,Rene Negrete Jr.,828.89,0.0,33.33,,
-697,Northwood,Mia Velazquez,827.95,0.0,33.33,,
-698,Saratoga,Dhruv Narayan,825.26,0.0,33.33,,
-699,Lake Mary,Reyna Patel,824.28,33.33,0.0,,
-700,Oxbridge,Chloe Caraffa,823.22,33.33,0.0,,
-701,Bettendorf,Lyla Raygoza,822.81,0.0,0.0,,
-702,Bellevue Youth,Corinne Song,817.61,33.33,0.0,,
-703,Meadows,Max Cupersmith,808.86,0.0,16.67,,
-704,Carlsbad,Autumn Perlman,808.3,16.67,16.67,,
-705,Newark Science,Eli Myers-Muhammad,807.55,16.67,16.67,,
-706,Lakehill Prep,Grace Chown,800.31,0.0,0.0,,
-707,Gainesville (FL),Anandhi Matura,799.85,33.33,0.0,,
-708,Bettendorf,Mary Newman,796.39,0.0,0.0,,
-709,Meadows,Mark Winkler,794.28,0.0,16.67,,
-710,Immaculate Heart,Julianna Duckett,793.76,11.11,12.5,,
-711,Andrews,Colbrin Middlebrooks,778.39,0.0,0.0,,
-712,Millard North,Tamil Kumar,771.78,16.67,0.0,,
-713,Westwood,Mia Shetty,768.21,0.0,0.0,,
-714,Jordan,Yusuf Zaidi,762.98,0.0,0.0,,
-715,Valley Christian,Gordon Li,756.01,16.67,0.0,,
-716,Immaculate Heart,Ace Parra-Christie,754.39,11.11,11.11,,
-717,Keller,Kaitlyn Izquierdo,750.92,0.0,0.0,,
-718,Theodore Roosevelt,Vihaan Koganti,747.55,0.0,0.0,,
-719,Millard North,Srihaas Yeluri,743.3,0.0,0.0,,
-720,Montgomery,Finn Daniel,742.56,0.0,0.0,,
-721,Minnetonka,Mithun Raj Senthil Kumar,740.54,0.0,0.0,,
-722,Crespi Carmelite,Mateo Negrete,737.39,0.0,0.0,,
-723,Sethia Independent,Kiaan Sethia,732.62,0.0,0.0,,
-724,Highlands,Marshall Ta-Beadle,729.83,0.0,0.0,,
-725,McDowell,Andrew Hu,726.76,0.0,0.0,,
-726,Montgomery,Jack Daniels,723.73,0.0,0.0,,
-727,Seattle,Sabir Thapar,716.28,0.0,0.0,,
-728,Marvin Ridge,Anya Agarwal,714.48,0.0,0.0,,
-729,Lassiter,Haran Anand,714.25,0.0,0.0,,
-730,Horner Independent,Snikitha Gollapudi,712.0,0.0,0.0,,
-731,Jordan,Twisha Karthik,710.49,0.0,0.0,,
-732,Bellaire,Lucas Nanny,706.25,0.0,0.0,,
-733,Notre Dame Academy of Los Angeles,Lila Darnault,696.04,0.0,0.0,,
-734,Keller,Ali Al-Daffaie,692.4,0.0,0.0,,
-735,Timber Creek,Max Cortez,684.28,0.0,0.0,,
-736,Marlborough,Olive Huang,682.93,0.0,0.0,,
-737,Rancho Milpitas Independent,Ethan Nguyen,677.68,0.0,0.0,,
-738,McDowell,Caleb Zhou,667.16,0.0,0.0,,
-739,Union Independent,Dhuni Ganaganoor,663.74,0.0,0.0,,
-740,Newark Science,Momina Riasat,648.7,0.0,0.0,,
-741,Marlborough,Nima Walker,647.93,0.0,0.0,,
-742,Lake Mary,Ella Pietenpol,642.04,0.0,0.0,,
-743,Greene,Lelia Mundt,630.64,0.0,0.0,,
-744,Trinity Prep,Cary McCaghren,605.15,0.0,0.0,,
+1,Harker,Siddhartha Daswani,2597.02,95.45,94.74,88.89,100.0
+2,Memorial,Erin Jia,2534.87,80.65,90.91,76.92,78.57
+3,Harrison,Flynn Williams,2273.96,83.33,87.8,66.67,89.47
+4,Harvard-Westlake,Michael Reola,2257.52,93.33,80.95,50.0,87.5
+5,Plano West,Skanda Gopikannan,2256.76,66.67,88.46,54.55,81.82
+6,Clear Lake,Roger Zhen,2211.12,81.82,89.29,80.0,80.0
+7,Harker,Sanjith Senthil,2196.8,62.5,90.91,50.0,75.0
+8,Lexington,Omar Obeidat,2190.58,76.92,94.12,75.0,100.0
+9,Loyola,Thatcher Hartman,2150.21,78.57,79.31,80.0,60.0
+10,Harker,Lucas Cao,2136.4,63.64,76.92,20.0,66.67
+11,Plano West,Zayd Mahmud,2116.3,70.59,79.17,0.0,75.0
+12,Rock Hill,Tilak Datta Iyer,2112.22,70.0,87.5,50.0,100.0
+13,San Marino,Kaihann Hashimi,2112.06,84.62,85.71,75.0,80.0
+14,Marlborough,Rory Baskin,2110.52,61.9,75.86,0.0,60.0
+15,Greenhill,Eric Xing,2101.3,79.31,72.73,72.73,33.33
+16,BASIS Silicon Valley,Jason Kuo,2095.0,65.38,82.14,62.5,77.78
+17,Greenhill,Vivek Thankavel,2086.55,59.09,80.0,66.67,60.0
+18,Marlborough,Lucia Sanchez Gagerman,2077.45,68.75,84.85,53.85,93.33
+19,Memorial,Adrienne Wang,2068.12,62.07,78.26,36.36,83.33
+20,Harker,Ishaan Dhillon-Patel,2061.74,57.69,75.0,40.0,50.0
+21,Riverside Independent,Shiwen Huang,2060.01,66.67,90.0,66.67,75.0
+22,Horace Greeley,Chris Correia,2045.13,62.5,81.25,0.0,75.0
+23,BASIS Silicon Valley,Vihaan Patel,2034.35,63.16,92.31,33.33,100.0
+24,BASIS Chandler,Wareesha Islam,2022.15,76.47,86.67,25.0,100.0
+25,West HS SLC,Luka Mishchenko,2022.1,80.0,70.0,66.67,75.0
+26,Ridge,Himnish Koul,2013.15,90.0,42.86,75.0,0.0
+27,Lynbrook,Angeline Su,2010.17,72.73,71.43,33.33,83.33
+28,Harvard-Westlake,Kaison Maruyama,2003.86,70.37,84.85,62.5,80.0
+29,Dougherty Valley Independent,Matthew Jacob,2003.67,86.67,46.15,33.33,100.0
+30,Vestavia Hills,Veronica Zhang,1997.79,80.0,100.0,60.0,100.0
+31,OCSA,Iva Liu,1991.28,80.0,100.0,100.0,100.0
+32,Harker,Arush Savla,1987.92,47.06,82.35,40.0,75.0
+33,Mountain View,Christopher Shin,1979.03,69.23,93.33,50.0,83.33
+34,St Thomas,Craig O'Sullivan,1975.09,62.5,75.86,40.0,50.0
+35,Edgemont,Arjun Gupta,1973.28,63.64,80.95,50.0,66.67
+36,Harker,Nikhil Bawa,1969.26,61.11,81.25,66.67,66.67
+37,Harvard-Westlake,August Sone,1963.87,66.67,66.67,0.0,66.67
+38,Lexington,Noah Perry,1963.33,87.5,77.78,50.0,66.67
+39,Isidore Newman,Dylan Carey,1954.84,75.0,58.82,57.14,40.0
+40,Strake Jesuit College Prep,Kevin Song,1942.31,70.83,53.85,40.0,25.0
+41,Memorial,Brendan Liu,1942.22,68.42,72.73,50.0,66.67
+42,Flintridge Prep,Colin Xiang,1930.96,62.5,80.56,41.67,66.67
+43,Southlake Carroll,Aarav Bollini,1922.33,61.9,72.73,0.0,60.0
+44,Strake Jesuit College Prep,Diego Villareal,1919.97,45.45,80.0,33.33,66.67
+45,Dougherty Valley Independent,Pranav Narra,1918.99,47.37,85.0,25.0,80.0
+46,Iowa City West,Faisal Hamzeh,1918.54,50.0,80.0,33.33,100.0
+47,Sharks Independent,Kylin Wu,1916.45,75.0,69.23,71.43,100.0
+48,Strath Haven,Noel Springer,1914.29,61.9,79.17,66.67,75.0
+49,American Heritage Broward,Conan Matos,1910.81,80.0,100.0,100.0,100.0
+50,Lynbrook,Vihaan Kandala,1906.38,52.17,80.77,20.0,85.71
+51,Harrison,Atharv Gandhi,1900.63,56.52,70.37,100.0,40.0
+52,Strake Jesuit College Prep,Jeffery Wei,1892.65,66.67,59.26,50.0,50.0
+53,Greenhill,Ali Naseem,1889.81,50.0,72.73,44.44,83.33
+54,Harrison,Sebastian Engle,1886.55,56.25,64.1,40.0,36.36
+55,Baedan,Grace Jiao,1885.9,42.86,90.91,100.0,100.0
+56,Durham,Gabriel Whangbo-Olvera,1884.83,69.23,63.64,75.0,0.0
+57,Lynbrook,Shrihan Thangam,1884.75,64.71,64.29,50.0,50.0
+58,Strake Jesuit College Prep,Matthew Zong,1883.86,69.57,59.09,75.0,0.0
+59,Brophy,Vincent Wang,1877.31,57.14,76.19,50.0,83.33
+60,Peninsula,Stella Pellier,1874.59,60.0,60.87,37.5,66.67
+61,Lake Highland Prep,Neel Aparanji,1870.51,68.75,73.33,33.33,50.0
+62,Strake Jesuit College Prep,Samuel Wawi,1865.04,66.67,50.0,,0.0
+63,Louis D. Brandeis,Siddharth Rao,1862.77,64.71,47.37,0.0,25.0
+64,Chapin,Amelia Fox,1852.01,57.14,75.0,0.0,100.0
+65,Harker,Ethan Xu,1847.51,65.22,77.78,20.0,88.89
+66,Grapevine,Isabella Hu,1843.86,50.0,69.23,50.0,
+67,Lynbrook,Jason Rong,1842.98,59.09,80.0,85.71,50.0
+68,Tom Glenn,Jackson Meekma,1839.14,66.67,66.67,,33.33
+69,RFS Independent,Elliott Wildman,1838.86,71.43,80.0,100.0,50.0
+70,Peninsula,Ayan Uppal,1838.11,56.52,80.0,40.0,50.0
+71,Brophy,Adrian Piel,1837.76,60.0,70.0,50.0,50.0
+72,McNeil,Joseph Lijoy,1832.07,45.45,81.82,50.0,50.0
+73,Harvard-Westlake,Elijah Yguado,1831.78,40.0,90.48,16.67,66.67
+74,Awty International,Richard Yi,1829.64,54.55,54.55,50.0,50.0
+75,Harvard-Westlake,Owen Fua,1826.84,63.16,76.92,57.14,0.0
+76,Little Rock Central,Gabrielle Torrence,1825.55,46.15,68.75,25.0,50.0
+77,Wheatley,Ayan Mahajan,1824.94,68.42,69.23,83.33,0.0
+78,City Honors,Jacob Brace,1821.05,80.0,100.0,50.0,
+79,Southlake Carroll,Ibraheem Mushtaq,1814.91,62.5,60.0,0.0,25.0
+80,Millburn,Sahana Iyer,1814.77,100.0,60.0,,50.0
+81,Jasper,Arush Sunil,1814.77,50.0,100.0,0.0,100.0
+82,Trinity Prep,Graham Paul,1814.7,66.67,72.22,40.0,66.67
+83,Dougherty Valley Independent,Stanley Liu,1807.59,58.33,70.0,33.33,0.0
+84,Dougherty Valley Independent,Siddharth Vedam,1805.96,45.0,75.0,0.0,100.0
+85,Research Triangle,Karan Parekh,1801.28,54.55,73.68,0.0,0.0
+86,Lynbrook,Rohin Saharoy,1797.92,66.67,58.33,,50.0
+87,Mountain View,Andrea Wong,1787.18,60.0,66.67,50.0,50.0
+88,Loyola,Youngwoong Min,1785.51,66.67,75.0,,50.0
+89,Danville,David Nemoianu,1784.68,77.78,72.22,,66.67
+90,Pine View,Paul Buermann,1784.48,80.0,75.0,50.0,100.0
+91,Southlake Carroll,Adhvay Thummalakunta,1783.15,52.38,65.0,0.0,100.0
+92,Strake Jesuit College Prep,Eric Xiong,1781.19,47.62,66.67,33.33,50.0
+93,Syosset,Anabella Pisapia De Marco,1779.83,75.0,60.0,100.0,50.0
+94,Little Rock Central,Kaden Buckner,1775.2,50.0,83.33,66.67,100.0
+95,Strake Jesuit College Prep,Nathan Fan,1773.1,66.67,57.14,0.0,33.33
+96,Strake Jesuit College Prep,Lucas Chritah,1769.95,46.67,80.0,33.33,66.67
+97,Able2Shine,Mason Sterling,1767.63,50.0,73.68,33.33,75.0
+98,Harker,Tara Prem,1764.5,60.0,66.67,0.0,
+99,Valley Christian,Vanessa Xu,1757.48,66.67,61.11,100.0,33.33
+100,Harker,Jackson Yue,1757.38,60.0,54.55,0.0,25.0
+101,Monta Vista,Steven Chi,1757.07,63.16,57.14,0.0,0.0
+102,Bronx Science,Sarita Satynarayana,1756.56,60.0,66.67,0.0,100.0
+103,Marlborough,Gia Clarke,1756.05,52.94,59.09,0.0,25.0
+104,Southlake Carroll,Trevor Bean,1754.79,63.64,63.64,0.0,50.0
+105,Flower Mound,Krish Kulkarni,1753.31,71.43,42.86,0.0,0.0
+106,Marlborough,Daena Kim,1748.59,25.0,76.92,,
+107,Lake Highland Prep,Amitav Dalal,1747.58,66.67,56.25,0.0,50.0
+108,Bronx Science,Lili Sella,1747.51,53.33,75.0,0.0,100.0
+109,Strake Jesuit College Prep,Soluchi Aneji,1745.95,40.91,66.67,0.0,
+110,Westwood,Ayushi Thakur,1745.8,52.63,60.0,33.33,0.0
+111,American Heritage Broward,Cristina Alvarez,1745.21,80.0,100.0,100.0,100.0
+112,University,Shreyas Rajagopalan,1743.47,81.82,33.33,75.0,
+113,San Marino,Ethan Chow,1741.64,50.0,76.92,25.0,100.0
+114,New York State Independent,Avi Sawhney,1740.18,70.59,66.67,40.0,
+115,Greenhill,Abhi Bhambri,1730.23,50.0,71.43,,
+116,Meadows,Teighlor Bloyd,1727.23,50.0,69.23,0.0,0.0
+117,Clear Lake,Cathryn Wu,1724.74,66.67,77.78,,80.0
+118,Archbishop Mitty,Ayush Gupta,1724.25,58.82,63.16,100.0,33.33
+119,Immaculate Heart,Audrey Eckert,1722.68,52.38,72.22,28.57,66.67
+120,Montgomery Blair,Olivia Ren,1722.08,38.89,62.5,50.0,0.0
+121,St Andrew's Episcopal,Melissa Khadivi,1718.29,63.16,61.54,66.67,100.0
+122,Gunn,Sophia Parang,1717.53,62.5,66.67,33.33,
+123,Memorial,Evelyn Shao,1715.31,40.91,66.67,33.33,66.67
+124,Greenhill,Owen Gao,1714.36,52.17,63.16,0.0,0.0
+125,Phillips Exeter Independent,James Moon,1712.1,76.92,58.33,50.0,66.67
+126,Loyola,Upton Ta-Beadle,1711.66,100.0,100.0,,
+127,Millburn,Saumya Katariya,1707.5,45.45,66.67,0.0,
+128,Ardsley,Naumika Naresh,1706.57,35.71,81.25,0.0,100.0
+129,Marlborough,Alisha Kim,1706.41,52.0,69.57,25.0,50.0
+130,Dreyfoos Arts,Elliott Wildman,1705.88,50.0,100.0,0.0,100.0
+131,Cary Acad,Riley Powell,1696.71,75.0,100.0,0.0,
+132,Harker,Ryan Lin,1694.16,46.67,69.23,0.0,100.0
+133,Strake Jesuit College Prep,Ayaan Yakoob,1689.51,47.37,55.56,,0.0
+134,Palo Alto,Yihan Zhao,1684.71,60.0,69.23,0.0,0.0
+135,Edgemont,Vivaan Shahani,1679.49,44.44,66.67,,50.0
+136,Holy Trinity Episcopal,Chance Hudson,1679.26,55.0,73.91,0.0,80.0
+137,Riverside Independent,Princeton Kang,1679.23,42.86,69.23,0.0,0.0
+138,Alliance,Mohnish Naga Satya Sai Chintalapudi,1678.69,42.86,75.0,0.0,100.0
+139,Marlborough,Audrey Lohara,1675.37,50.0,62.5,50.0,66.67
+140,Brearley,Izzy Lee,1674.22,62.5,57.14,0.0,100.0
+141,Lexington,Kevin Zhang,1673.57,47.06,62.5,0.0,
+142,Strake Jesuit College Prep,Nathan Qin,1673.24,42.86,71.43,0.0,
+143,West HS SLC,Keshav Sainath - Iyengar,1672.08,50.0,66.67,,
+144,Harker,Rohan Goyal,1672.0,33.33,88.89,0.0,
+145,Harrison,Kevin Iwanski,1671.74,50.0,80.0,50.0,66.67
+146,Peninsula,Gloria He,1668.96,55.56,47.62,,0.0
+147,McNeil,Nishan Vense,1668.23,50.0,75.0,0.0,100.0
+148,Marlborough,Elili Flore,1665.24,48.15,63.64,40.0,50.0
+149,Loyola,Ethan Dumper,1664.36,50.0,75.0,33.33,100.0
+150,Memorial,Ethan Wu,1663.86,40.0,66.67,,
+151,Hamilton,Grace Jiao,1663.6,66.67,60.0,,0.0
+152,George Washington,Isaac Forstot,1662.39,57.14,62.5,100.0,0.0
+153,Millburn,Adyaan Kibria,1659.47,44.44,70.0,,0.0
+154,Lake Highland Prep,Adam Wayne,1657.22,55.56,58.82,50.0,0.0
+155,Montville,Meryl Patel,1656.8,100.0,25.0,,0.0
+156,Belen Jesuit Prep,Lucas Conde,1655.48,50.0,75.0,,0.0
+157,Harker,Jonathan Sun,1653.19,57.14,66.67,0.0,66.67
+158,Danville Area,David Nemoianu,1650.61,75.0,75.0,0.0,100.0
+159,Stratford Prep Blackford,Aarna Banuli,1650.17,100.0,50.0,,0.0
+160,Hill,Sahith Mangu,1649.93,55.56,59.09,0.0,66.67
+161,Bronx Science,Saide Feliz,1649.65,45.45,44.44,66.67,
+162,Bronx Science,Amira Miller,1649.53,50.0,66.67,0.0,
+163,Pingry,Sophie Hao,1648.21,42.86,70.59,0.0,80.0
+164,Westlake,Miranda He,1647.99,41.67,57.14,,0.0
+165,Huang Independent,Han Huang,1645.33,75.0,66.67,100.0,66.67
+166,Parkland,Rishi Ponda,1645.13,50.0,75.0,50.0,50.0
+167,Sehome,Ruby Simon,1643.79,25.0,100.0,0.0,
+168,Pennsbury,Adhum Shaaban,1643.52,100.0,25.0,100.0,0.0
+169,Papaya Valley,Adit Agarwal,1641.06,80.0,75.0,50.0,100.0
+170,Lynbrook,Skanda Vasishta,1640.57,56.25,50.0,0.0,0.0
+171,James Logan,Tanishka Ramkumar,1639.42,75.0,66.67,0.0,
+172,Harrison,Gabriella Catanzariti,1638.79,46.15,53.85,0.0,
+173,Hunter,Aditya Carter,1638.7,100.0,50.0,,0.0
+174,Strake Jesuit,Strake Jesuit FB,1638.01,66.67,66.67,,
+175,Iowa City West,Advita Arora,1635.86,38.46,69.23,,0.0
+176,Avon,Santiago Jiménez,1630.1,66.67,50.0,,0.0
+177,BASIS Silicon Valley,Arya Khajuria,1625.5,100.0,50.0,,0.0
+178,Cupertino,Ayeshwarya Sisodia,1624.78,46.67,52.94,,0.0
+179,Hawken,Evan Bai,1624.69,46.15,57.14,,33.33
+180,Stuyvesant,Kiren Sitwala,1623.53,50.0,66.67,0.0,
+181,Marlborough,Ella Pishva,1621.34,63.16,40.0,50.0,50.0
+182,Rawlinson Independent,Sebastian Rawlinson,1621.13,100.0,50.0,100.0,0.0
+183,Acton-Boxborough,Siddharth Deshmukh,1620.54,75.0,50.0,100.0,0.0
+184,Scarsdale,Anushri Rana,1618.3,41.67,66.67,50.0,
+185,Lake Highland Prep,Zachary Morley,1616.96,62.5,61.54,25.0,100.0
+186,Isidore Newman,Charlie Josephs,1613.91,33.33,71.43,,0.0
+187,Sharks Independent,Kevin Zhang,1613.77,57.14,66.67,0.0,66.67
+188,Strake Jesuit College Prep,Benjamin Correa,1610.32,11.11,88.89,,
+189,Westwood,Dvaith Raghavan,1606.27,60.0,44.44,0.0,
+190,Stanford OHS,Yi Jei Zhan,1601.5,40.0,70.0,0.0,0.0
+191,Harker,Liam Lee,1599.35,71.43,33.33,0.0,
+192,Northern Valley,Aaron Choi,1597.91,63.64,58.33,50.0,33.33
+193,Independent Hamilton,Grace Jiao,1596.52,50.0,100.0,0.0,100.0
+194,Stuyvesant,Emily Johnson,1596.28,33.33,75.0,0.0,100.0
+195,Mountain Lakes,Ishaan Goyal,1594.7,50.0,57.14,,0.0
+196,Lexington,Leroy Li,1593.53,66.67,33.33,,
+197,Trinity Prep,Sami Haddadin,1592.8,50.0,55.56,50.0,
+198,Boston Latin,Abrielle Huang,1592.66,33.33,71.43,,0.0
+199,West Des Moines Valley,Dannick Nzimi,1591.89,41.67,53.85,,
+200,Needham Independent,Daniel Choi,1591.78,57.14,50.0,0.0,
+201,Winston Churchill,Teague Cantey,1587.87,60.0,37.5,0.0,
+202,Trinity Prep,Shong Zheng,1577.7,42.86,71.43,0.0,
+203,Tom Glenn,Holly O'Daniel,1577.35,42.86,50.0,0.0,
+204,Concord Carlisle,John Chien,1573.57,50.0,66.67,,
+205,Strake Jesuit College Prep,Franklin Barron,1573.36,50.0,57.14,,
+206,Colorado,Hendrik Jordaan,1572.12,60.0,50.0,0.0,100.0
+207,Strath Haven,Michael Chen,1568.82,50.0,50.0,0.0,
+208,Edgemont,Samrajya Singh,1566.25,37.5,62.5,0.0,100.0
+209,Pearl Independent,Ruby Simon,1565.35,50.0,100.0,0.0,
+210,Edgemont,Yuvraj Arora,1563.41,33.33,50.0,,0.0
+211,Carlsbad,Graham Tipton,1563.36,58.33,46.67,,50.0
+212,Baedan Independent,Grace Jiao,1561.99,50.0,66.67,0.0,
+213,Strake Jesuit College Prep,Isaac Sinaga,1561.69,28.57,66.67,0.0,
+214,Washington International,Sheridan Henneberg,1560.19,75.0,33.33,0.0,
+215,Jordan,Annie Tan,1559.17,50.0,62.5,,50.0
+216,Harker,Jessie Cao,1557.38,50.0,50.0,0.0,100.0
+217,Roslyn,Han Huang,1555.44,28.57,71.43,0.0,100.0
+218,Marlborough,Chloe Swidler,1554.95,56.25,43.75,0.0,
+219,Harker,Luke Xing,1554.02,77.78,45.45,,0.0
+220,Harvard-Westlake,Jacob Waxman,1553.16,50.0,53.85,0.0,75.0
+221,Ridge,Anaisha Goel,1551.71,54.55,50.0,0.0,100.0
+222,Marlborough,Sophia Moreno,1551.51,66.67,50.0,,0.0
+223,Montville,Ansh Shamdasani,1547.6,100.0,25.0,,0.0
+224,Peninsula,Jack Erikson,1546.2,45.45,58.33,33.33,100.0
+225,Bronx Science,Cooper Halpern,1546.04,66.67,42.86,,
+226,Westlake,Siyona Biswas,1544.09,75.0,33.33,0.0,
+227,Pinewood,Claire Au,1543.98,60.0,52.94,,0.0
+228,American Heritage Broward,Shyam Muhunthan,1542.2,16.67,77.78,,66.67
+229,Fairmont Prep,Aaron Wang,1542.05,45.45,50.0,,0.0
+230,LAMP,Jongwoo Lee,1538.72,38.46,66.67,,
+231,Loyola,Michael Romero,1538.66,41.67,69.23,,
+232,Immaculate Heart,Olivia Amir,1535.98,52.63,55.56,25.0,33.33
+233,Holy Trinity Episcopal,Shanvi Patel,1535.74,38.46,41.67,,
+234,Acton-Boxborough,Aneesh Angadi,1535.29,50.0,66.67,0.0,
+235,Lake Highland Prep,Aarav Bansal,1534.88,63.64,44.44,0.0,
+236,American Heritage Broward,Samay Arora,1531.95,25.0,100.0,0.0,100.0
+237,Ridge,Amandeep Manda,1531.58,50.0,62.5,,50.0
+238,Bronx Science,Raniero Fouskas,1530.25,66.67,50.0,,0.0
+239,Ridge,Thomas Li,1530.02,50.0,66.67,0.0,
+240,La Salle,Aiden Randolph,1529.76,57.14,57.14,0.0,0.0
+241,Harrison,Jordan Blake,1529.62,26.67,68.75,0.0,
+242,Cary Acad,Levin Ma,1528.07,42.86,71.43,0.0,0.0
+243,James Logan,Akhil Jalagam,1524.89,55.56,50.0,,
+244,Sage Hill,Sebastian Chang,1523.82,41.18,61.9,0.0,50.0
+245,Portola,Nesara Shetty,1522.98,33.33,77.78,,
+246,Cypress Ranch,Michelle Lee,1522.93,22.22,66.67,,
+247,LAMP,Minjoo Kwak,1522.63,44.44,75.0,0.0,
+248,Pennsbury,Corinna Perkins,1521.5,33.33,75.0,,0.0
+249,Marlborough,Ceci Sanchez Gagerman,1517.84,44.44,55.0,,0.0
+250,American Heritage Broward,Roshni Nair,1517.38,63.64,50.0,50.0,
+251,Harker,Jay Agarwal,1517.13,40.0,66.67,0.0,
+252,Isidore Newman,Maxwell McBride,1515.5,46.15,33.33,,
+253,William Tennent,Oleksiy Derzhko,1512.75,66.67,33.33,,
+254,Lake Highland Prep,Aayan Malik,1512.38,33.33,70.0,,
+255,Valley Christian,Yohaan Narayanan,1511.78,11.11,80.0,,
+256,All Saints Episcopal School - Tyler,Isaac Dale,1510.61,50.0,41.67,,
+257,Strake Jesuit College Prep,Jonathan Yang,1508.51,44.44,55.56,,
+258,Pine View,Michael Ammirati,1506.48,50.0,66.67,0.0,
+259,Coppell,Mezi Mbanugo,1505.71,33.33,66.67,,
+260,Marlborough,Sami Shapiro,1505.35,63.64,55.56,50.0,
+261,Sunny Hills Independent,Jonah Kim,1500.62,62.5,57.14,50.0,0.0
+262,Archbishop Mitty,Aryan Varma,1499.56,66.67,66.67,,
+263,Stratford Prep Blackford,Ishaan Jain,1499.35,50.0,66.67,0.0,
+264,Greenhill,Rishaan Jain,1499.33,50.0,66.67,0.0,
+265,Stuyvesant,Danny Chen,1497.37,83.33,28.57,,0.0
+266,Harvard-Westlake,Hattie Pfanschmidt,1496.52,42.86,66.67,0.0,
+267,BASIS Silicon Valley,Lexie Liu,1494.11,45.45,60.0,50.0,
+268,Collegiate,Alex Belman,1492.77,50.0,66.67,50.0,
+269,University,Sam Streem,1491.71,50.0,66.67,0.0,
+270,Millburn,Vidushi Sinha,1489.07,83.33,16.67,,
+271,Golden State,Jason Zhu,1488.89,50.0,75.0,100.0,0.0
+272,Kinkaid,Chris Mo,1487.14,53.33,50.0,,
+273,Half Hollow Hills HS East,Spencer Tell,1485.58,66.67,50.0,,0.0
+274,Holy Trinity Episcopal,Austen Richardson,1483.34,55.56,50.0,50.0,
+275,Greenhill,Anvitha Sagi,1482.34,42.86,50.0,,
+276,Dougherty Valley,Vikhyath Malineni,1481.85,0.0,100.0,,
+277,Hawken,Wesley Hallett,1481.02,33.33,42.86,,0.0
+278,ModernBrain,Daniel Lu,1480.58,66.67,50.0,,0.0
+279,McNeil,Anshul Pancholi,1479.05,50.0,50.0,,
+280,Portola,Jayden Lee,1477.92,46.15,61.54,0.0,0.0
+281,Westminster,Hongrui Huang,1475.25,75.0,33.33,,
+282,George Washington,Noah Hodel,1475.05,66.67,33.33,,
+283,Phillips Exeter Independent,Amber Deng,1474.91,75.0,33.33,0.0,
+284,Immaculate Heart,Carson Mueller,1473.61,41.67,45.45,,
+285,Harker,Stephen Gao,1471.62,41.67,50.0,0.0,
+286,Princeton Day,Maximus Wang,1470.9,62.5,36.36,,50.0
+287,Eagan,Nickole Lin,1468.98,40.0,66.67,0.0,
+288,Coppell,Vir Dubey,1468.02,33.33,33.33,,
+289,Acton-Boxborough,Arnav Dwivedi,1467.01,50.0,50.0,,
+290,Loyola,James McMahon,1466.78,33.33,55.56,,
+291,Laurel,Claire Witalec,1466.19,70.0,36.36,100.0,0.0
+292,American Heritage Palm Beach,Nico Ignatowich,1466.06,50.0,66.67,,33.33
+293,Ridge,Sehyun Park,1465.96,25.0,61.54,,
+294,Cary Acad,Teagan Bolt,1465.27,40.0,70.0,0.0,100.0
+295,RFS Independent,Jayveer Mehta,1465.09,50.0,50.0,,
+296,Plano West,Tharon Lei,1464.43,33.33,50.0,,
+297,Phillips Exeter,Jack Manganis,1460.48,50.0,66.67,0.0,
+298,Frazer,Leo Dudas,1459.87,27.27,87.5,0.0,
+299,Stuyvesant,Elian Chan,1458.9,33.33,75.0,,0.0
+300,St John's,Daren Hu,1458.06,38.46,54.55,,
+301,Westwood,Aarya Patel,1456.75,40.0,56.25,,
+302,Harker,Aman Ahmed,1456.05,44.44,55.56,0.0,
+303,Alamo Heights,Anthony Lee,1455.56,100.0,0.0,,
+304,Sacred Heart,Derek Meng,1454.5,66.67,33.33,,
+305,Canyon Crest,Calista Ding,1454.16,50.0,43.75,,0.0
+306,Jericho Unaffiliated,Lori Li,1453.58,100.0,25.0,100.0,0.0
+307,Cupertino,Andrew Kim,1453.02,50.0,57.14,50.0,
+308,Harrison,Paige Bianchini,1449.53,43.48,50.0,0.0,0.0
+309,Chaminade,Maurice McElligott,1449.08,100.0,0.0,,
+310,Bellaire,Ethan Reichek,1448.7,28.57,66.67,,
+311,Peninsula,Adam Khaja,1448.33,66.67,33.33,,
+312,James Logan,Mia Dzoan,1446.59,50.0,66.67,0.0,
+313,St John's,Wyatt Greenberg,1446.09,45.45,53.85,,50.0
+314,JBS Law Magnet,Asher Fragapane,1446.01,50.0,50.0,,
+315,Durham,Shreya Joseph,1443.8,44.44,44.44,,
+316,Stuyvesant,Isaac Yeung,1443.19,50.0,33.33,,
+317,Marlborough,Mila Lanin,1442.63,53.33,40.0,,
+318,Rouse,Rishi Andhe,1440.62,33.33,66.67,,
+319,Marvin Ridge,Sebastian Rawlinson,1440.07,50.0,66.67,0.0,
+320,Edgemont,Anya Pathak,1436.97,57.14,25.0,0.0,0.0
+321,Research Triangle,Yadhu Bharath,1435.06,23.08,63.64,,
+322,Montgomery,Karan Daryanani,1434.9,66.67,33.33,,
+323,BASIS Shavano,Deetya Mallikarjun,1434.65,66.67,33.33,,
+324,Trinity Prep,Chloe Kang,1433.98,50.0,50.0,,0.0
+325,Able2Shine,Avery Feng,1433.7,42.86,50.0,0.0,
+326,Fulton Science,Adhiyan Karthikeyan,1433.62,52.94,46.67,0.0,
+327,Stratford,Rhea Roy,1433.18,33.33,50.0,,
+328,Melissa,Aden Cruse,1432.19,66.67,33.33,,
+329,Syosset,Sofia Chen,1432.12,33.33,66.67,,
+330,Marlborough,Maya Fischer,1431.85,41.67,57.69,,0.0
+331,Montville,Joshika Agnel Bestus,1431.8,66.67,50.0,,
+332,Equality Independent,Vismai Nair,1431.2,0.0,100.0,,
+333,BASIS Chandler,Aaroosh Reddy,1429.83,66.67,33.33,,
+334,BASIS Shavano,Helen Liu,1429.55,0.0,100.0,,
+335,Bronx Science,Zuri Yaw Costello,1429.34,44.44,55.56,,
+336,Isidore Newman,Beauregard Dirks,1423.89,22.22,55.56,,
+337,Immaculate Heart,Camille Johns,1423.68,41.67,46.15,,0.0
+338,Lake Travis,Annika Shah,1421.34,33.33,50.0,,
+339,Commonwealth,Julian Bernhoft,1420.88,50.0,66.67,0.0,
+340,Marlborough,Kensi Renwick,1418.98,35.29,66.67,0.0,
+341,Strake Jesuit College Prep,Jonas Mendoza,1418.94,66.67,33.33,,
+342,Memorial,Anna Dong,1418.86,60.0,40.0,0.0,
+343,Eagan,Ethan Mann,1417.72,44.44,55.56,,
+344,Harrison,Oviya Gandhi,1414.96,33.33,42.86,,0.0
+345,Oak Ridge,Evan Garrett,1413.88,66.67,33.33,,
+346,Millard North,Lucio Turco,1411.62,55.56,54.55,0.0,50.0
+347,Scarsdale,Katherine Lin,1411.51,66.67,33.33,,
+348,Dulles,Claire Zhou,1411.19,33.33,71.43,,0.0
+349,Bronx Science,Bernadette Mahoney,1411.19,66.67,33.33,,
+350,Westwood,Jayan Patel,1410.71,33.33,66.67,,
+351,Chaminade,Owen Sack,1409.39,50.0,50.0,,
+352,Princeton,Jaden Zarate,1409.32,50.0,66.67,0.0,
+353,McNeil,Kashyap Vadlamani,1407.11,50.0,50.0,,
+354,Harker,Benjamin Fu,1405.75,33.33,66.67,,
+355,Phillips Exeter,Gabriel Koh,1402.79,33.33,75.0,,0.0
+356,"Russellville HS - Russellville, AR",Madison Mckown,1402.27,55.56,36.36,,0.0
+357,St Mary's Hall,Veeraj Bajaj,1400.31,22.22,66.67,,
+358,Archbishop Mitty,Yatharth Sathya,1400.19,77.78,33.33,,0.0
+359,North Hollywood,Rose Lehrer,1399.7,42.86,57.14,0.0,100.0
+360,Archbishop Mitty,Anika Goyal,1399.69,57.14,42.86,,0.0
+361,Eden Prairie,Isheen Gupta,1398.56,33.33,33.33,,
+362,LAMP,Rahaf Kunnibhavi,1398.47,44.44,50.0,,
+363,Stuyvesant,Alexis Qian,1397.83,66.67,33.33,,
+364,Westridge,Yuna Wu,1397.57,56.25,50.0,,0.0
+365,Stuyvesant,Iha Bauskar,1397.27,66.67,33.33,,
+366,Phillips Exeter Independent,Gabriel Koh,1397.01,33.33,75.0,,0.0
+367,BASIS Silicon Valley,Nathan Mu,1396.97,20.0,57.14,,
+368,Greenhill,Aditi Karthik,1396.29,33.33,57.14,,
+369,CR North,Edward Logue,1392.42,0.0,100.0,,
+370,Mission San Jose,Siddharth Lagisetty,1391.47,50.0,57.14,,0.0
+371,West Des Moines Valley,Judah Carpenter Hutchcroft,1390.78,21.43,43.75,,
+372,Phillips Exeter Independent,Tesu Ham,1390.22,66.67,50.0,,0.0
+373,Dulles,Rishaan Chanana,1387.78,66.67,33.33,,
+374,Dougherty Valley Independent,NagaVikhyath Malineni,1386.23,25.0,71.43,,0.0
+375,Cypress,Aaron Mao,1386.16,33.33,44.44,,
+376,DuPont Manual HS Youth Performing Arts,Aanya Veeranagoudar,1385.92,50.0,66.67,0.0,
+377,West Des Moines Valley,Linni Vo,1383.88,50.0,33.33,,
+378,Amador Valley HS Independent,Leroy Qu,1383.77,66.67,33.33,,
+379,Millburn,Svara Buch,1379.57,33.33,66.67,,
+380,Gunn HS Independent,Ira Tiwary,1375.4,66.67,42.86,,0.0
+381,Elkins,Yuheng Ju,1373.55,33.33,66.67,,
+382,Honor,Aryan Sharma,1371.98,75.0,33.33,0.0,
+383,Plano West,Natalia Souvalian,1371.22,66.67,33.33,,
+384,West Des Moines Valley,Daniel Wang,1366.9,57.14,16.67,,
+385,Newark Science,Stella Rodriguez,1361.63,53.85,50.0,0.0,
+386,Stockdale,William Plank,1360.52,0.0,100.0,,
+387,Mountain Lakes,Vihan Deore,1360.26,33.33,33.33,,
+388,Westwood,Meileen Bulger,1359.88,26.67,43.75,,
+389,Cypress Falls,Daniel Perlaza,1356.4,33.33,66.67,,
+390,"Young Genius, Bay Area",Austin Wu,1355.21,100.0,0.0,,
+391,Plano East,Julia Nash,1353.89,16.67,66.67,,
+392,Northwood,Natalie Chen,1353.01,33.33,66.67,,
+393,Bridgewater Raritan,Arnav Dham,1352.74,33.33,66.67,,
+394,Boerne Champion,Caleb Wells,1352.29,50.0,50.0,,
+395,American Heritage Broward,Chaise Gary,1351.49,57.14,28.57,0.0,
+396,Ridge,Aakash Mehta,1350.77,33.33,66.67,,
+397,Montgomery,Duncan McInnes,1350.22,66.67,33.33,,
+398,San Marino,Caden Jin,1349.1,66.67,33.33,,
+399,Canyon Crest,Jayden Yoon,1348.3,33.33,55.56,,
+400,American Heritage Broward,Nelson Shi,1346.46,66.67,33.33,,
+401,Harker,Dhruv Sharma,1345.81,66.67,33.33,,
+402,Dougherty Valley,Vidir Vasa,1345.64,55.56,33.33,,
+403,Pacific Collegiate,Jayden Xing,1345.07,66.67,33.33,,
+404,Azle,Riley Rahim,1344.44,33.33,50.0,,
+405,Harker,Alvin Siamwalla,1342.88,33.33,50.0,,
+406,Harrison,Ashley Cho,1342.31,33.33,46.67,,
+407,Park City,Mia Sawyer,1340.79,44.44,44.44,,
+408,Newark Science,Zoe Corporan-Pinto,1340.45,66.67,33.33,,
+409,Bridgewater Raritan,Laasya Pothuru,1339.35,66.67,33.33,,
+410,RFS Independent,Ennis Elferrane,1337.79,33.33,66.67,,
+411,Westwood,Evan Martinez,1336.92,33.33,57.14,,
+412,Mountain Brook,Sam Williams,1335.69,57.14,50.0,0.0,
+413,Half Hollow Hills HS East,Sophia Pane,1334.27,33.33,66.67,,
+414,Grand Oaks,Conan Woermbke,1333.34,66.67,33.33,,
+415,John Cooper,Kevin Liu,1332.12,33.33,44.44,,
+416,Marlborough,Sarah Kim,1331.72,40.0,40.0,0.0,
+417,Wheatley,Ayman Mahajan,1331.69,33.33,33.33,,
+418,Colorado Academy Independent,Hendrik Jordaan,1331.55,66.67,33.33,,
+419,Immaculate Heart,Mercer Lavietes,1331.16,16.67,63.64,,
+420,University,Alex Huang,1330.88,33.33,66.67,50.0,
+421,Bridgeland,Sidh Kasliwal,1330.01,66.67,33.33,,
+422,Skeptical Indepedent,Armaan Seth,1327.7,33.33,66.67,,
+423,West Des Moines Valley,Seth Smith,1327.14,50.0,33.33,,
+424,BASIS Shavano,Esha Ashwath,1326.28,,,,
+425,Granite Bay,Karthik Kalyan,1326.28,,,,
+426,Marlborough,Julia Weiss,1326.28,,,,
+427,Midtown,Sloan Harrison,1326.28,,,,
+428,Lake Highland Prep,Shanze Humayun,1325.67,42.86,40.0,,
+429,Harker,Derek Ding,1325.43,66.67,33.33,,
+430,Peninsula,Jiayu Tang,1324.36,41.67,58.33,,
+431,Emerald,Advait Wankhede,1321.45,0.0,100.0,,
+432,Marlborough,Joy Wei,1321.41,55.56,33.33,,
+433,Evergreen Valley,Adit Agarwal,1320.86,42.86,50.0,0.0,
+434,Marlborough,Julia Kang,1320.62,27.78,61.11,0.0,
+435,RFS Independent,Nico Ignatowich,1320.45,100.0,25.0,,0.0
+436,Marlborough,Sarah Meisel,1318.79,50.0,33.33,,
+437,Clark Advanced Learning Center,Michael Guffin,1315.49,50.0,50.0,,
+438,CR North,Anisha Mishra,1315.43,66.67,33.33,,
+439,James Logan,Jordyn Rubiano,1315.41,33.33,66.67,,
+440,Saratoga,Soham Garg,1315.38,66.67,33.33,,
+441,Strath Haven,Patrick Keefe,1315.08,33.33,66.67,,
+442,Peninsula,Khushee Totla,1312.82,66.67,33.33,,
+443,Marlborough,Sophie Weiss,1311.36,44.44,30.0,,
+444,Kinkaid,Zora Watts,1309.97,0.0,66.67,,
+445,Millard North,Alexis Jamal,1308.97,50.0,33.33,,
+446,Walpole,Shaurya Panchal,1308.7,0.0,100.0,,
+447,Marlborough,Clara Merchan,1307.69,46.67,37.5,,
+448,Suncoast,Viktor Huskanovic,1307.17,33.33,50.0,,
+449,Syosset,Lucas Lin,1307.09,66.67,0.0,,
+450,James Logan,Harjot Kaur,1306.29,33.33,66.67,,
+451,American Heritage Broward,Juley Guan,1305.57,33.33,50.0,,
+452,Greenhill,Samy Santosh,1303.89,40.0,33.33,0.0,
+453,Lake Travis,Brody Klopp,1303.68,28.57,22.22,,
+454,Harvard-Westlake,Ayla Rahmani,1303.63,38.46,38.46,,0.0
+455,James Logan,Eon Gu,1302.22,36.36,55.56,0.0,
+456,Cypress Bay,Sage Stanley,1301.08,33.33,50.0,0.0,
+457,Coppell,Khushi Singla,1300.99,22.22,44.44,,
+458,Mountain Brook,Winston Rocque,1300.96,61.54,33.33,66.67,
+459,Flower Mound,Kaviya Vinothkumar,1300.96,33.33,66.67,,
+460,Nandi Independent,Anika Nandi,1300.38,100.0,0.0,,
+461,Valley Christian,Aarush Kamma,1299.19,30.0,44.44,,
+462,Russellville,Madison Mckown,1297.58,66.67,33.33,,
+463,Bishop Moore Catholic,Bronson Bisigni,1296.6,66.67,33.33,,
+464,Immaculate Heart,Charlotte Obdrzalek-Souls,1294.54,23.08,57.14,,
+465,Lynbrook,Siqi Yuan,1294.23,33.33,55.56,,
+466,Mullen,Jack Simmons,1294.03,66.67,33.33,,
+467,Sacred Heart Atherton,Derek Meng,1293.8,33.33,66.67,,
+468,Brophy,Kellan Lynn,1293.34,22.22,50.0,,
+469,Southlake Carroll,Agasthya Akella,1293.2,66.67,33.33,,
+470,Harvard-Westlake,Trevor Kim,1293.19,66.67,33.33,,
+471,Lexington,Ethan Le,1291.72,37.5,40.0,,
+472,Stuyvesant,Mia Kan,1291.32,50.0,50.0,,
+473,Jackson County,Krish Patel,1289.38,40.0,28.57,,
+474,American Heritage Broward,Jaxson Comess,1288.27,66.67,33.33,,
+475,Head-Royce,Benjamin Le,1287.8,66.67,33.33,,
+476,West Des Moines Valley,Lorelei Wemmie,1287.31,33.33,33.33,,
+477,Webb,Lloyd Shin,1286.71,44.44,25.0,,
+478,Marvin Ridge,Reya Kumar,1283.95,33.33,66.67,,
+479,Gunn,Ira Tiwary,1282.18,33.33,40.0,,
+480,Clark Advanced Learning Center,Graeme Lindeberg,1278.95,71.43,16.67,,
+481,Westwood,Trisha Mehta,1277.67,44.44,22.22,,
+482,Marlborough,Selvi Radia,1276.78,40.0,43.75,,
+483,Harvard-Westlake,Sydney Lee,1275.57,33.33,66.67,,
+484,Sage Hill,William Lin,1273.93,66.67,33.33,,
+485,Jericho Unaffiliated,Yifan Gao,1273.81,33.33,50.0,,
+486,Hawken,Kate Khramoy,1272.87,0.0,66.67,,
+487,Lexington,Arya Kodumuru,1270.83,16.67,50.0,,
+488,Lynbrook,Rachel Tat,1270.57,20.0,66.67,,
+489,Leland,Shivansh Sathya,1268.55,33.33,66.67,,
+490,Harker,Leah Koo,1268.46,55.56,33.33,,
+491,Sandy Independent,Olivia Sandy,1267.28,100.0,0.0,,
+492,Crossings Christian,Samuel Schmidt,1266.96,66.67,0.0,,
+493,Rye,Sahil Velamoor,1265.27,33.33,66.67,,
+494,Harker,Krish Arora,1264.0,33.33,55.56,,
+495,Lake Highland Prep,Sanjana Mannepalli,1261.93,33.33,46.15,,
+496,Isidore Newman,Wyatt Conner,1261.45,14.29,50.0,,
+497,Bellaire,Moriah Thomas,1261.22,0.0,66.67,,
+498,Harvard-Westlake,Sage Bonotto,1261.02,50.0,33.33,,
+499,Littleton,Maddie Kusner,1261.01,33.33,66.67,,
+500,Peninsula,Isaura Aguilar Valladares,1260.75,33.33,40.0,,
+501,Brooklyn Technical,Sofia Peck,1259.9,33.33,50.0,,
+502,ModernBrain,Boyu (Tony) Li,1257.76,33.33,66.67,,
+503,Bridgeland,Aiden Serratt,1257.45,33.33,66.67,,
+504,Neenah,Dominic Conroy,1256.65,25.0,33.33,,
+505,Wayzata,Kieran Finnegan,1254.37,0.0,66.67,,
+506,Harrison,Jazlah Ahmed,1253.02,33.33,50.0,,
+507,Kapasi Independent,Milan Kapasi,1252.99,66.67,33.33,,
+508,Marlborough,Sofia Cwikla,1252.97,22.22,55.56,,
+509,Bridgewater Raritan,Advik Narasimhan,1252.81,33.33,33.33,,
+510,Al-Hadi,Aliza Naqvi,1252.75,66.67,33.33,,
+511,Flintridge Prep,Ekam Dadwal,1252.47,41.67,50.0,,
+512,ModernBrain,Grace Chen,1251.71,33.33,66.67,,
+513,Brophy,Adrish Gande,1251.65,38.46,41.67,,
+514,OC Policy Association,Natalie Chen,1251.22,33.33,66.67,,
+515,Half Hollow Hills HS East,Olivia Rimpel,1250.57,33.33,33.33,,
+516,Jordan,Angela Yang,1249.29,16.67,40.0,,
+517,Grapevine,Liam McGall,1249.03,33.33,66.67,,
+518,Lexington,Claire Zhang,1249.01,28.57,20.0,,
+519,Immaculate Heart,Miya Yamato,1246.47,33.33,44.44,,
+520,Harvard-Westlake,Dylan Kaw,1245.31,33.33,66.67,,
+521,Loyola,Thomas Corcoran,1244.63,16.67,66.67,,
+522,RFS Independent,Rishi Andhe,1243.91,33.33,66.67,,
+523,University,Avi Asur,1243.53,0.0,100.0,,
+524,Westlake,Max Rozek,1242.31,33.33,50.0,,
+525,Head-Royce,Emet Adereth,1241.06,50.0,0.0,,
+526,Valley Christian,Ellie Mui,1240.07,66.67,33.33,,
+527,Cupertino Independent,Aarini Chadha,1239.93,66.67,33.33,,
+528,John Cooper,Tyler Xu,1239.09,6.67,46.67,0.0,
+529,Equality Independent,Santiago Jimenez Butcher,1239.07,66.67,33.33,,
+530,Jordan,Arnav Rao,1239.07,0.0,66.67,,
+531,Strake Jesuit College Prep,Benjamin Khreiche,1238.31,66.67,0.0,,
+532,Westridge,Katherine Duan,1238.15,10.0,66.67,,
+533,Seven Lakes,Han Mai,1236.24,33.33,33.33,,
+534,Riverside Independent,Elina Lee,1235.83,33.33,33.33,,
+535,West Des Moines Valley,Abbie Miller,1233.01,0.0,66.67,,
+536,Lexington,Zihan Wang,1230.9,20.0,37.5,,
+537,Bettendorf,Ellie Winkler,1227.23,33.33,33.33,,
+538,Harker,Annie Yu,1225.11,33.33,33.33,,
+539,Geffen Academy of UCLA,Josephine Park,1223.97,66.67,33.33,,
+540,Junipero Serra,Jayveer Mehta,1223.8,25.0,33.33,,
+541,American Heritage Broward,Emanuel Sasson,1223.54,25.0,33.33,,
+542,Acton-Boxborough,Nishant Bhardwaj,1221.12,66.67,0.0,,
+543,Archbishop Mitty,Aadhya Mamillapalli,1220.61,33.33,66.67,,
+544,Archbishop Mitty,Ayaan Mathur,1220.31,50.0,16.67,,
+545,Riverside Independent,Zoe Fulay,1220.07,33.33,33.33,,
+546,Nova,Santana Smith,1219.07,33.33,66.67,,
+547,Golden State,Chantal Ruan,1218.22,66.67,33.33,,
+548,Acton-Boxborough,Akshita Nannapaneni,1217.84,33.33,33.33,,
+549,BASIS Phoenix,Vismai Nair,1215.95,33.33,33.33,,
+550,Tompkins,Nitish Polura,1213.54,33.33,33.33,,
+551,Harker,Maggie Sun,1210.97,16.67,80.0,,
+552,Peninsula,Wenxi Jiang,1208.27,25.0,40.0,0.0,0.0
+553,Marlborough,Shani Shllaku,1207.67,57.14,26.67,,
+554,University,Karan Bahl,1206.95,66.67,33.33,,
+555,Westwood,Brady Monk,1205.24,33.33,50.0,,
+556,BASIS Bellevue,Haoling Yang,1205.22,33.33,33.33,,
+557,McNeil,Kheerthan Thandu,1203.99,0.0,66.67,,
+558,Mission San Jose,Anirudh Balaji,1203.85,33.33,33.33,,
+559,Plano West,Snehit Basu,1202.52,33.33,66.67,,
+560,Lake Highland Prep,Anoushka Shah,1202.19,33.33,33.33,,
+561,Theodore Roosevelt,Isabelle Raymer,1200.79,66.67,0.0,,
+562,Ponte Vedra,Aarit Moolchandani,1200.46,50.0,33.33,,
+563,Jericho Unaffiliated,Sylvia Song,1198.84,33.33,66.67,,
+564,Archbishop Mitty,Vaishant Mangalampalli,1198.83,0.0,50.0,,
+565,Mountain Brook,James Burnette,1198.0,66.67,33.33,,
+566,Meadows,Cade Sylvain,1197.54,0.0,80.0,,
+567,Junipero Serra Independent,Jayveer Mehta,1197.5,33.33,33.33,,
+568,Loyola,Cooper Kun,1197.15,0.0,62.5,0.0,0.0
+569,American Heritage Broward,Melody Cheng,1196.0,33.33,33.33,,
+570,Bronx Science,Safwan Rahman,1194.81,66.67,0.0,,
+571,Jericho Independent,Avi Sawhney,1194.4,33.33,33.33,,
+572,Westlake,Rachel Anand,1194.37,33.33,33.33,,
+573,Westwood,Jasmine Wang,1192.48,0.0,66.67,,
+574,Golden State,Jayveer Mehta,1192.02,66.67,33.33,,
+575,Hill,Iris Tan,1191.85,33.33,33.33,,
+576,Lake Mary,Carolyna Santos,1189.65,66.67,0.0,,
+577,St Mary's Hall,Ary Gyani,1186.93,66.67,33.33,,
+578,Iowa City West,Vivaan Dudeja,1186.86,33.33,33.33,,
+579,Brooklyn Technical,Nathaniel Georges,1184.41,33.33,33.33,,
+580,Ridge,Aditya Bajaj,1184.22,50.0,33.33,,
+581,Meadows,Chase Park,1182.11,33.33,33.33,,
+582,Acton-Boxborough,Akshara Shewalkar,1181.9,66.67,33.33,,
+583,Newark Science,Elias Hodge,1181.74,25.0,25.0,,
+584,Leland,Alex Tang,1180.98,33.33,33.33,,
+585,Dougherty Valley,Ananya Malineni,1180.92,33.33,33.33,,
+586,Lincoln East,Sachith Pondicherry,1180.72,0.0,50.0,,
+587,Eagan,Niveditha Bethi,1179.35,40.0,33.33,,
+588,American Heritage Broward,Aariv Chawla,1176.11,40.0,33.33,,
+589,Apple Valley,Zachary Craig,1175.23,33.33,50.0,,
+590,Stuyvesant,Austin Guo,1174.97,33.33,33.33,,
+591,Bellaire,Nathaniel Pate,1174.27,0.0,66.67,,
+592,Lexington,Chloe Wang,1172.65,50.0,16.67,,
+593,Ridge,Isabella Philips,1171.65,0.0,66.67,,
+594,Marlborough,Elodie Lassere,1170.65,33.33,50.0,,
+595,Bridgewater Raritan,Arihaan Mallick,1170.3,0.0,66.67,,
+596,Lake Mary,Kailey Edwards,1168.13,33.33,33.33,,
+597,Claudia Taylor Johnson,Abhi Mondi,1167.58,66.67,0.0,,
+598,Immaculate Heart,Madeleine De Leon-Wagner,1167.16,16.67,60.0,,
+599,Brearley,Irene Moon,1167.06,33.33,20.0,,
+600,McCallum,Jack Formby,1164.85,33.33,33.33,,
+601,Thomas Edison EnergySmart Charter,Suma Evany,1162.35,33.33,33.33,,
+602,Herricks,Saheb Kakar,1161.91,33.33,33.33,,
+603,Notre Dame San Jose,Tara Balaji,1161.75,66.67,33.33,,
+604,Cypress Falls,Reginae Amoako-Boadu,1160.93,0.0,66.67,,
+605,Stuyvesant,Allie Wong,1160.76,33.33,33.33,,
+606,Dowling Catholic,Jackson Smith,1159.35,16.67,50.0,,
+607,Jasper,Ojas Sonawane,1159.04,33.33,33.33,,
+608,BASIS Peoria,Reyansh Tummala,1158.46,25.0,33.33,,
+609,Minnetonka,Arnav Bahl,1158.41,16.67,33.33,,
+610,Marlborough,Carrara Ingersoll,1158.11,25.0,46.15,,
+611,Bronx Science,Cynthia Li,1156.88,0.0,66.67,,
+612,Coppell,Ishan Mittal,1156.25,33.33,33.33,,
+613,Strake Jesuit College Prep,Micah Rubinstein,1155.95,0.0,66.67,,
+614,Olympia,Andersen Liao,1154.71,33.33,33.33,,
+615,Byram Hills,Naman Iyengar,1154.11,66.67,0.0,,
+616,Coppell,Jenani Sivamani,1153.37,50.0,33.33,,
+617,St Michael Albertville,Zoey Day,1152.31,33.33,33.33,,
+618,Harvard-Westlake,Ellie Oh,1152.25,33.33,37.5,,
+619,Tom Glenn,Manvi Merothiya,1151.79,33.33,33.33,,
+620,John I Leonard,Anthony Banegas,1150.67,33.33,33.33,,
+621,Westwood,Atharv Sondhi,1150.41,0.0,66.67,,
+622,Coppell,Arnav Arora,1149.26,50.0,0.0,,
+623,Trinity Prep,Anoushka Desai,1148.75,50.0,33.33,,
+624,Flintridge Prep,Connor Kao,1148.19,41.67,33.33,,50.0
+625,John Cooper,Ria Rapaka,1148.13,11.11,44.44,,
+626,Frazer,Aarnav Kandhiraju,1147.85,66.67,0.0,,
+627,Strath Haven,Hilary Glasson,1147.66,33.33,33.33,,
+628,Boerne Champion,Aldo Gonzalez,1146.07,33.33,33.33,,
+629,Lynbrook,Xinyue Cao,1143.05,55.56,11.11,,
+630,Cary Acad,Kevin Jiang,1142.07,33.33,33.33,,
+631,Round Rock,Karthik Mallu,1141.81,100.0,0.0,,
+632,Chapin,Arin Lee,1141.12,33.33,33.33,,
+633,Harker,Aleesa Karim,1136.46,22.22,44.44,,
+634,Harvard-Westlake,Jaimee Lee,1134.54,22.22,44.44,,
+635,Calvert Hall,Hamza Safdar,1134.27,66.67,0.0,,
+636,Lake Mary,Eleni Patounakis,1132.16,0.0,66.67,,
+637,Gulf Breeze,Kevin Stephens,1132.08,33.33,22.22,,
+638,Cypress Falls,Marcos Guevara,1130.43,66.67,0.0,,
+639,Harvard-Westlake,Connor Hsieh,1130.16,0.0,66.67,,
+640,Duchesne Academy of the Sacred Heart,Emma Bulk,1129.09,33.33,33.33,,
+641,Hill,Mia Meulen,1127.86,0.0,33.33,,
+642,Edina,Asher Kaufman,1127.73,33.33,33.33,,
+643,Marlborough,Joey Snyder,1127.23,33.33,33.33,,
+644,Iowa City West,Duru Akgun,1126.6,18.18,33.33,,
+645,Bellevue Youth,Emma Lu,1126.1,66.67,16.67,,
+646,Clovis North,Isabelle D'Mello,1125.55,0.0,50.0,,
+647,Stuyvesant,Ethan Chen,1125.26,33.33,33.33,,
+648,Abilene Christian,Gable Heflin,1124.36,33.33,33.33,,
+649,Carrollwood Day,Jaylen Dilkhush,1122.88,0.0,66.67,,
+650,Trinity Prep,Srian Kondapalli,1121.49,30.0,50.0,,0.0
+651,Sharks Independent,Jacob Fu,1120.77,0.0,66.67,,
+652,Pine View,Rithvik Raya,1119.92,33.33,33.33,,
+653,Peninsula,Grace Yun,1119.8,45.45,16.67,,
+654,Lake Highland Prep,Sebastian Adam,1118.55,33.33,33.33,,
+655,Immaculate Heart,Athena Martinez,1117.84,22.22,44.44,,
+656,Youth Development Resource Center,Jingcheng Wang,1117.36,33.33,33.33,,
+657,Homestead Independent,Neil Khandekar,1116.3,33.33,36.36,,
+658,Strake Jesuit College Prep,Daniel Liu,1115.65,0.0,66.67,,
+659,Azle,Levi Hinckley,1115.37,33.33,33.33,,
+660,Milpitas,Aarav Mathur,1113.88,33.33,42.86,,0.0
+661,Iowa City West,Loren Barjis,1113.55,33.33,33.33,,
+662,Debate Oasis,Keshav Arun,1113.46,33.33,33.33,,
+663,Loyola,Agustya Karadkar,1113.3,33.33,50.0,,
+664,Plano West,Natalia Ryma Souvalian,1112.88,0.0,50.0,,
+665,Equality Independent,Vincent Melendez,1112.87,33.33,33.33,,
+666,Stratford Prep,Ishaan Jain,1112.21,0.0,66.67,,
+667,Arlington,Layla Chuaqui,1111.98,14.29,40.0,,
+668,Harker,Om Hari,1110.92,22.22,14.29,,
+669,Alonso,Katherine Lu,1109.66,50.0,33.33,,
+670,McCallum,Everest King,1109.16,33.33,33.33,,
+671,Greenhill,Mariel Salim-Gomez,1108.02,33.33,33.33,,
+672,Lake Mary,Hayden Branch,1102.87,66.67,0.0,,
+673,McDowell,Julia Rastatter,1102.37,50.0,0.0,,
+674,Cardinal Gibbons,Jozepha Yultyev,1101.62,33.33,33.33,,
+675,Harker,Guhan Nagarajan,1101.58,33.33,28.57,,
+676,Sid Batchu Independent,Sid Batchu,1101.21,66.67,0.0,,
+677,Strake Jesuit College Prep,Owen Liu,1100.79,33.33,20.0,,
+678,Chaminade,Jack Carey,1099.65,66.67,0.0,,
+679,Wildwood,Jacob Clayton,1097.87,33.33,33.33,,
+680,Caddo Magnet,Maeve Morgan,1097.69,0.0,33.33,,
+681,Shipley Independent,Draco Ma,1094.08,33.33,40.0,,
+682,Sierra Canyon,Rena Zhuang,1092.87,22.22,35.29,,
+683,Marlborough,Sonya Tyrrell,1091.96,33.33,33.33,,
+684,Acton-Boxborough,Sid Deshmukh,1091.59,0.0,66.67,,
+685,Westwood,Ria Singh,1091.54,0.0,66.67,,
+686,Carnegie Vanguard,Jack Brooks,1090.61,66.67,0.0,,
+687,Denver East,Felix Nitczynski,1090.58,33.33,33.33,,
+688,Pingry,Ezra Price,1088.99,33.33,16.67,,
+689,Sage Hill,Isabella Huang,1088.87,20.0,25.0,0.0,0.0
+690,Carnegie Vanguard,Andrew Yin,1087.67,0.0,66.67,,
+691,Acton-Boxborough,Aashritha Palaparthi,1086.92,33.33,33.33,,
+692,University,Andrew Noel,1086.07,33.33,33.33,,
+693,Peninsula,Eva Christen,1085.92,33.33,33.33,,
+694,Jordan,Twisha Karthik,1084.31,40.0,0.0,,
+695,Stuyvesant,Valerie Yiu,1083.83,66.67,0.0,,
+696,Lynbrook,Nikhil Sahoo,1083.61,33.33,33.33,,
+697,Lake Highland Prep,Shiva Sambandam,1083.42,16.67,50.0,,
+698,ModernBrain,Alex Huang,1082.75,0.0,66.67,,
+699,Marlborough,Sara Tateshima,1082.63,46.67,33.33,,
+700,Lynbrook,Raina Wang,1082.54,33.33,33.33,,
+701,Jericho Unaffiliated,Alice Liu,1080.64,33.33,33.33,,
+702,Immaculate Heart,Semiah Huang,1080.09,33.33,33.33,,
+703,Jasper,Joshua Shu,1077.52,33.33,33.33,,
+704,Jasper,Ethan Xu,1076.48,0.0,66.67,,
+705,Emerson,Ava Manning,1075.74,66.67,0.0,,
+706,Coppell,Muze Dai,1075.26,0.0,66.67,,
+707,Jordan,Adam Salama,1074.18,16.67,50.0,,
+708,Golden State,Prisha Upadhyay,1073.85,33.33,0.0,,
+709,John I Leonard,Javi Francisco Perez,1073.7,33.33,0.0,,
+710,Ridge,Pranav Murali,1067.62,33.33,0.0,,
+711,Loyola,Eugene Kim,1066.92,33.33,33.33,,
+712,Bronx Science,Aidan King,1066.74,33.33,0.0,,
+713,West Des Moines Valley,Reighlee Sowden,1065.55,0.0,60.0,,
+714,Pennsbury,Finley Hamski,1063.15,66.67,0.0,,
+715,Neenah,Olivia Bushman,1059.78,50.0,50.0,,
+716,Edgemont,Zion Wang,1059.55,16.67,28.57,,
+717,University,Nelson Kude,1056.69,16.67,33.33,,
+718,Los Osos,Ethan Li,1055.63,0.0,66.67,,
+719,Lexington,Maanya Bhargava,1054.12,33.33,0.0,,
+720,Immaculate Heart,Simone Pessah,1053.5,33.33,33.33,,
+721,Harvard-Westlake,Emmanuel Canseco,1052.2,16.67,16.67,,
+722,Basis Scottsdale Independent,Aarnav Verma,1051.58,50.0,16.67,,
+723,Southlake Carroll,Sneha Athipatla,1051.38,0.0,66.67,,
+724,Able2Shine,Justin Xu,1050.91,33.33,33.33,,
+725,Western,Layla Faris,1049.51,0.0,33.33,,
+726,Niles West,Afeefa Rahman,1048.73,66.67,0.0,,
+727,Bellevue Youth,Corinne Song,1048.17,16.67,33.33,,
+728,Cypress Woods,Sharanya Sharma,1047.59,33.33,33.33,,
+729,Lexington,Arush Duggal,1047.58,0.0,33.33,,
+730,Jordan,Adam Sultan,1047.03,16.67,33.33,,
+731,Fisher-Independent,Milana Lee,1046.58,66.67,0.0,,
+732,Ramkumar Independent,Keerthana Ramkumar,1045.84,0.0,66.67,,
+733,Iowa City West,Vanya Dudeja,1045.23,33.33,33.33,,
+734,Lovett,Rhys Stieglitz,1044.67,11.11,40.0,,
+735,Harvard-Westlake,Annabel Lin,1044.13,33.33,0.0,,
+736,West Des Moines Valley,Kate Hoerr,1042.29,33.33,33.33,,
+737,Geffen Academy of UCLA,Lydia Park,1041.89,33.33,33.33,,
+738,Bellevue Youth,Francis Chen,1041.77,33.33,33.33,,
+739,Westwood,Aashriya Vasamsetti,1041.01,33.33,33.33,,
+740,Horizon,Amit Golberg,1037.05,33.33,0.0,,
+741,Wylie,Nathan Shannon,1037.01,0.0,66.67,,
+742,Dripping Springs,Liyana Ahmed,1036.35,33.33,16.67,,
+743,Dripping Springs,Annika Gillella,1035.41,16.67,33.33,,
+744,San Marino,Sanah Hashimi,1032.29,33.33,0.0,,
+745,Brooklyn Technical,Andrii Gubenko,1032.09,0.0,33.33,,
+746,Dougherty Valley,Oorja Harpale,1032.01,0.0,66.67,,
+747,Westwood,Evan Kim,1030.99,50.0,0.0,,
+748,Lawson MS Independent,Vihan Rao,1030.25,33.33,33.33,,
+749,Seven Lakes,Vladislav Shumskiy,1030.0,33.33,33.33,,
+750,Walnut Grove Secondary,Chenyin Ye,1027.94,33.33,33.33,,
+751,Westwood,Diya Venkataragavan,1026.52,22.22,33.33,,
+752,Leland,Ananya Khandelwal,1026.4,0.0,66.67,,
+753,Denver East,Penelope Baksa,1026.23,33.33,0.0,,
+754,Klein,Gavi Siger,1023.48,33.33,0.0,,
+755,Harrison,Eli Resnick,1021.11,0.0,50.0,,
+756,Dulles,Ifza Falak,1018.99,0.0,33.33,,
+757,Harvard-Westlake,Isabella Kwon,1018.32,33.33,33.33,,
+758,Golden State,Kayvon Behboodian,1018.04,0.0,33.33,,
+759,Harker,Maya Chintalapoodi,1016.65,0.0,50.0,,
+760,Cypress Bay,Chitra Rane,1013.69,33.33,33.33,,
+761,Westmoore,Anaya Peery,1012.82,33.33,0.0,,
+762,Newark Science,Kevin Ramos,1011.35,20.0,33.33,,
+763,Myers Park,Isabella Lore,1011.08,33.33,33.33,,
+764,Loyola,Derek Li,1006.93,28.57,16.67,,
+765,Dougherty Valley,Atharva Kudethur,1006.61,50.0,0.0,,
+766,Lexington,Sanjana Devarajan,1003.55,33.33,33.33,,
+767,Edina,Divya Thamman,1001.1,0.0,33.33,,
+768,Lake Highland Prep,Sohum Mondal,1000.63,16.67,33.33,,
+769,Clark Advanced Learning Center,Ezekiel Liberty,1000.17,0.0,40.0,,
+770,Brearley,Alisa Sikander,999.32,33.33,0.0,,
+771,Lincoln-Sudbury,Alisa Paley,996.91,0.0,66.67,,
+772,Peninsula,Eytan Ek,995.98,20.0,37.5,,
+773,Immaculate Heart,Nellie Owens,995.04,0.0,33.33,,
+774,Cabot,Joshua Durand,994.88,33.33,0.0,,
+775,Dreyfoos Arts,Natalie Vidal,993.47,0.0,33.33,,
+776,Hill,Sonali Sahai,992.54,33.33,0.0,,
+777,Lassiter,Haran Anand,992.28,25.0,16.67,,
+778,Theodore Roosevelt,Aspen Guanci,992.23,0.0,33.33,,
+779,Immaculate Heart,Cambria DesJardins,988.6,33.33,11.11,,
+780,San Marino,Cyrus So,988.23,33.33,0.0,,
+781,Dulles,Diya Ethiraj,987.63,40.0,16.67,,
+782,Newsome,Isabel Guevara,987.53,0.0,0.0,,
+783,ModernBrain,Milana Lee,986.81,33.33,0.0,,
+784,Brophy,Aaditya Galaxy Shah,984.95,0.0,0.0,,
+785,Peninsula,Noam Kail,984.3,14.29,33.33,,
+786,Harker,Jason Kim,982.88,16.67,33.33,,
+787,Harker,Jeffrey Zhu,982.22,0.0,33.33,,
+788,Seven Lakes,Ella Embry,981.03,0.0,33.33,,
+789,Okeechobee,McKaylnn Hatfield,979.8,66.67,0.0,,
+790,Seven Lakes,Aruzhan Baizhan,979.25,0.0,33.33,,
+791,Peninsula,Daniel Jo,977.06,0.0,55.56,,
+792,Greenhill,Gitanjali Agastya,976.61,16.67,33.33,,
+793,Stuyvesant,Madeleine Hustad,976.4,33.33,0.0,,
+794,Marlborough,Miria Oshima,975.86,33.33,0.0,,
+795,Youth Development Resource Center,Justin Li,974.08,66.67,0.0,,
+796,Immaculate Heart,Vivian Molina,969.96,20.0,33.33,,
+797,Seven Lakes,Jayden Kwon,969.72,33.33,0.0,,
+798,Westwood,Emma Casco-Arias Gunz,968.72,0.0,33.33,,
+799,Trinity Prep,David Guzman,965.72,0.0,33.33,,
+800,Eagan,Myan Ly,964.19,0.0,50.0,,
+801,Honor,Leslie Choi,963.99,33.33,33.33,,
+802,Cypress Falls,Celia Gonzalez,963.36,0.0,33.33,,
+803,Dulles,Sanvi Kankatala,963.17,33.33,33.33,,
+804,Edina,Eli James,961.4,0.0,33.33,,
+805,American,Amyra Manghwani,960.82,33.33,0.0,,
+806,Timber Creek,Macy Gluzerman,957.6,33.33,0.0,,
+807,Shipley,Draco Ma,954.02,0.0,33.33,,
+808,Cheyenne East,Jared Haynes,953.94,33.33,0.0,,
+809,Keystone,Ahmed Barsi,953.77,0.0,33.33,,
+810,Golden State,Kavish Singh,949.16,33.33,0.0,,
+811,Alonso,Lakshya Agarwal,948.71,33.33,0.0,,
+812,Loyola,Isaac Kwon,946.47,0.0,25.0,,
+813,Wayzata,Diya Subramanian,945.67,0.0,33.33,,
+814,Newark Science,Nalayna Bunion,944.6,50.0,0.0,,
+815,Irvington,Chris Wang,943.55,0.0,33.33,,
+816,Lakehill Prep,Radu Udrea,942.92,0.0,33.33,,
+817,Marlborough,Ella Bailey-Eisenberg,941.87,33.33,16.67,,
+818,Harvard-Westlake,Max Ellenbogen,941.08,0.0,33.33,,
+819,Jordan,Advita Mathur,940.42,33.33,0.0,,
+820,Melissa,Akshay Mootakoduru,939.49,0.0,33.33,,
+821,Loyola,Daniel Lopez Aybarth,935.37,0.0,33.33,,
+822,Harker,Aayan Pujari,934.42,0.0,33.33,,
+823,Lexington,Rithvik Iyer,933.88,10.0,33.33,,
+824,American Heritage Broward,Sophia Casas,933.31,33.33,0.0,,
+825,Basis Fremont Independent,Chantal Ruan,930.87,0.0,33.33,,
+826,Harker,Harker SL,928.47,0.0,50.0,,
+827,Carnegie Vanguard,Anhad Singh,927.54,0.0,33.33,,
+828,Iowa City West,Lucius Coriglione,926.92,33.33,0.0,,
+829,Chapin,Adeola Olorunfunmi,925.59,0.0,33.33,,
+830,Stockdale,Andrew Noel,925.55,0.0,33.33,,
+831,Premier Debate Academy LLC,Ilaria Allan,925.49,0.0,0.0,,
+832,Harvard-Westlake,Shaan Doshi,925.29,0.0,33.33,,
+833,University,Nathen Mathew,922.62,33.33,0.0,,
+834,Pieper,Pieper MC,919.58,0.0,0.0,,
+835,Golden State,Emma Yao,916.9,33.33,0.0,,
+836,Seven Lakes,Boyd Zhang,916.33,0.0,33.33,,
+837,Belen Jesuit Prep,Jacob Biggs,916.29,33.33,0.0,,
+838,Suncoast,Daniel Levins,914.56,33.33,0.0,,
+839,BASIS Bellevue,Youwan Ma,908.09,33.33,0.0,,
+840,Immaculate Heart,Bellamy Burke,903.01,36.36,8.33,,
+841,Hopkins MS Independent,Lin Luo,902.49,0.0,33.33,,
+842,Dougherty Valley,Noah Zhang,893.5,16.67,16.67,,
+843,McCallum,Mia Foster,892.58,33.33,0.0,,
+844,Adrian Wilcox Independent,Tvishaa Shreyas,890.74,33.33,0.0,,
+845,South Fork,Finley Murray,889.94,33.33,0.0,,
+846,Calvert Hall,Sohan Gupta,884.05,33.33,0.0,,
+847,Southlake Carroll,Gatik Senthil,876.18,33.33,0.0,,
+848,American Heritage Palm Beach,Cai Rudikoff,875.85,0.0,33.33,,
+849,Chaminade,Stavros Nikolakakos,872.14,0.0,0.0,,
+850,St John's,Victor Avramidis,871.9,25.0,0.0,,
+851,Loyola,Luokang Zhou,870.8,33.33,0.0,,
+852,CR North,Shreya Krishnakumar,870.23,0.0,0.0,,
+853,Hallsville,Layla Brown,868.14,0.0,33.33,,
+854,Dripping Springs,Amani Ahmed,856.7,16.67,16.67,,
+855,Elkins,Gabriel Galletti,853.16,0.0,33.33,,
+856,Newark Science,Adachi Chukwuemeka,844.27,0.0,33.33,,
+857,Bettendorf,Lyla Raygoza,842.38,0.0,0.0,,
+858,Roslyn,Medolyn Chen,841.52,0.0,0.0,,
+859,Saratoga,Dhruv Narayan,840.99,0.0,33.33,,
+860,Jericho Independent,Yifan Gao,840.75,0.0,33.33,,
+861,Irma Rangel YWLS,Daniella Rodriguez,840.53,0.0,0.0,,
+862,Thousand Oaks,Beckett Jacobs-Bieley,835.27,20.0,0.0,,
+863,Bronx Science,Alexander Maese,832.67,0.0,0.0,,
+864,Lake Mary,Reyna Patel,831.46,33.33,0.0,,
+865,Lexington,Ray Cui,828.98,11.11,25.0,,
+866,Crespi Carmelite,Rene Negrete Jr.,827.86,0.0,33.33,,
+867,Gainesville (FL),Anandhi Matura,826.7,33.33,0.0,,
+868,Northwood,Mia Velazquez,824.53,0.0,33.33,,
+869,Oxbridge,Chloe Caraffa,823.86,33.33,0.0,,
+870,Newark Science,Eli Myers-Muhammad,816.77,16.67,16.67,,
+871,Carlsbad,Autumn Perlman,812.39,16.67,16.67,,
+872,Meadows,Max Cupersmith,802.5,0.0,16.67,,
+873,Meadows,Mark Winkler,798.34,0.0,16.67,,
+874,Immaculate Heart,Julianna Duckett,797.5,11.11,12.5,,
+875,Bettendorf,Mary Newman,796.61,0.0,0.0,,
+876,Lakehill Prep,Grace Chown,796.54,0.0,0.0,,
+877,ADL,Elias Man,795.51,0.0,0.0,,
+878,Millard North,Tamil Kumar,778.35,16.67,0.0,,
+879,Brooklyn Technical,Evaline Yuel,774.12,0.0,0.0,,
+880,Valley Christian,Gordon Li,766.59,16.67,0.0,,
+881,Immaculate Heart,Ace Parra-Christie,765.32,11.11,11.11,,
+882,Westwood,Mia Shetty,764.42,0.0,0.0,,
+883,Jordan,Yusuf Zaidi,762.47,0.0,0.0,,
+884,Andrews,Colbrin Middlebrooks,761.0,0.0,0.0,,
+885,Theodore Roosevelt,Vihaan Koganti,758.86,0.0,0.0,,
+886,Millard North,Srihaas Yeluri,743.84,0.0,0.0,,
+887,Minnetonka,Mithun Raj Senthil Kumar,740.81,0.0,0.0,,
+888,Keller,Kaitlyn Izquierdo,740.77,0.0,0.0,,
+889,Bellbrook,Daksh Agrawal,738.77,0.0,0.0,,
+890,Winston Churchill,Caroline Davis,736.37,0.0,0.0,,
+891,Montgomery,Finn Daniel,735.68,0.0,0.0,,
+892,Crespi Carmelite,Mateo Negrete,733.62,0.0,0.0,,
+893,Sethia Independent,Kiaan Sethia,731.77,0.0,0.0,,
+894,Highlands,Marshall Ta-Beadle,726.34,0.0,0.0,,
+895,Montgomery,Jack Daniels,723.18,0.0,0.0,,
+896,Bellaire,Lucas Nanny,722.38,0.0,0.0,,
+897,McDowell,Andrew Hu,717.87,0.0,0.0,,
+898,Marvin Ridge,Anya Agarwal,717.3,0.0,0.0,,
+899,Horner Independent,Snikitha Gollapudi,717.09,0.0,0.0,,
+900,Timber Creek,Max Cortez,710.41,0.0,0.0,,
+901,Seattle,Sabir Thapar,709.92,0.0,0.0,,
+902,Azle,Christian Fillmore,706.89,0.0,0.0,,
+903,Lynbrook,Sara Lekhwani,700.81,0.0,0.0,,
+904,Round Rock,Aryan Sharma,696.29,0.0,0.0,,
+905,Cypress Falls,Benjamin Rojas,695.32,0.0,0.0,,
+906,Keller,Ali Al-Daffaie,690.87,0.0,0.0,,
+907,Notre Dame Academy of Los Angeles,Lila Darnault,690.64,0.0,0.0,,
+908,Marlborough,Olive Huang,680.21,0.0,0.0,,
+909,McDowell,Caleb Zhou,677.61,0.0,0.0,,
+910,Rancho Milpitas Independent,Ethan Nguyen,676.39,0.0,0.0,,
+911,Lake Mary,Ella Pietenpol,663.06,0.0,0.0,,
+912,Union Independent,Dhuni Ganaganoor,656.09,0.0,0.0,,
+913,Newark Science,Momina Riasat,651.61,0.0,0.0,,
+914,Marlborough,Nima Walker,645.05,0.0,0.0,,
+915,Greene,Lelia Mundt,634.62,0.0,0.0,,
+916,Trinity Prep,Cary McCaghren,629.9,0.0,0.0,,
