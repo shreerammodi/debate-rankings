@@ -26,10 +26,13 @@ BETA = 1.0
 PRIOR_MU = 0.0
 PRIOR_SIGMA = 1.5
 # Skill drift per day. Variance grows by GAMMA**2 per day between tournaments.
-# Tuned with src/evaluate_models.py on LD (Blue Key through Damus held out):
-# held-out log loss 0.576 at 0.02, 0.561 at 0.08, 0.557 at 0.12, 0.556 at
-# 0.16. 0.12 keeps most of the gain without discounting older rounds as hard.
-GAMMA = 0.12
+# 0.06 is about 12.5 rating points per day, 33 per week.
+# Tuned with src/evaluate_models.py on all four formats (last four
+# tournaments of each held out, 5968 rounds pooled): log loss 0.5983 at 0.03,
+# 0.5981 at 0.0454, 0.5980 at 0.06, 0.5980 at 0.075, all within noise of each
+# other; 0.12 was worse in every format. 0.06 sits mid-plateau and lets recent
+# form count more than slower settings do.
+GAMMA = 0.06
 # Days assumed between an undated archived season's last tournament and this
 # season's first. Seasons with dates use the real gap instead.
 OFFSEASON_DAYS = 100
