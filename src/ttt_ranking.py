@@ -34,6 +34,11 @@ PRIOR_SIGMA = 1.5
 # 0.03 to 0.06 for debaters with a new partner. 1.0 did as well overall, but 0.75
 # keeps more uncertainty on pairs that have hardly debated together.
 DEBATER_SHARE = 0.75
+# How far below last season's debaters a debater first seen this season starts.
+# With last season included, 1.2 (about 250 rating points) beat 0, 0.4 and 0.8 in
+# LD, PF and college policy backtests; 1.2 was the largest value tried. It covers
+# both returners improving over the summer and newcomers being less experienced.
+HEAD_START = 1.2
 # Skill drift per day. Variance grows by GAMMA**2 per day between tournaments.
 # 0.06 is about 12.5 rating points per day, 33 per week.
 # Tuned with src/evaluate_models.py on all four formats (last four
@@ -47,6 +52,8 @@ GAMMA = 0.06
 OFFSEASON_DAYS = 100
 # Archived configs list tournaments in order without dates; space them a week apart.
 ARCHIVE_SPACING_DAYS = 7
+# Marks last season's tournaments in the comparisons.
+PREVIOUS_PREFIX = "previous:"
 # Hidden player on the aff team of every debate. Its skill is the aff side advantage.
 AFF_PLAYER = "__AFF_SIDE__"
 # Convert a skill difference on this model's probit scale to the logit scale
@@ -108,6 +115,7 @@ class TTTRankingSystem(RankingSystem):
         self.prior_sigma = prior_sigma
         self.debater_share = debater_share
         self.previous = None
+        self.returning = set()
         self.history = None
         self._day = 0
 
@@ -145,7 +153,7 @@ class TTTRankingSystem(RankingSystem):
             previous.update_from_tournament(tournament)
             for comparison in previous.comparisons[start:]:
                 comparison["day"] = days[tournament] + offset
-                comparison["tournament"] = f"previous:{tournament}"
+                comparison["tournament"] = f"{PREVIOUS_PREFIX}{tournament}"
             comparisons.extend(previous.comparisons[start:])
         self.previous = previous
         return comparisons
@@ -186,6 +194,15 @@ class TTTRankingSystem(RankingSystem):
             return 1.0
         return 1 - self.debater_share if player == entry else self.debater_share / 2
 
+    def _starting_mu(self, entry: str, player: str) -> float:
+        """Mean skill of a player with no earlier results."""
+        size = len(self.lineup[entry])
+        mu = PRIOR_MU * self._variance_share(entry, player)
+        is_pairing = size > 1 and player == entry
+        if not self.returning or player in self.returning or is_pairing:
+            return mu
+        return mu - HEAD_START / min(size, 2)
+
     def entry_skill(self, latest: dict, entry: str, day: int) -> tuple[float, float]:
         """An entry's (mean, variance) on a day, summed over its players.
 
@@ -200,7 +217,7 @@ class TTTRankingSystem(RankingSystem):
                 mu += posterior.mu
                 variance += posterior.sigma**2 + max(day - last_day, 0) * share * self.gamma**2
             else:
-                mu += PRIOR_MU * share
+                mu += self._starting_mu(entry, player)
                 variance += share * self.prior_sigma**2
         return mu, variance
 
@@ -216,6 +233,14 @@ class TTTRankingSystem(RankingSystem):
 
     def fit_history(self, comparisons: list):
         """Fits TrueSkill Through Time to comparisons (dicts with aff, neg, day, ballots)."""
+        # Players with rounds last season. Empty when only this season is fitted.
+        self.returning = {
+            player
+            for comparison in comparisons
+            if comparison["tournament"].startswith(PREVIOUS_PREFIX)
+            for side in ("aff", "neg")
+            for player in self.lineup[comparison[side]]
+        }
         composition, results, times = [], [], []
         for comparison in comparisons:
             # A panel counts as a win for the side that took the decision.
@@ -239,7 +264,10 @@ class TTTRankingSystem(RankingSystem):
                     # Round-to-round noise comes from the debaters, not the pairing.
                     noise = 0 if len(players) > 1 and player == entry else 1 / min(len(players), 2)
                     priors[player] = ttt.Player(
-                        ttt.Gaussian(PRIOR_MU * share, math.sqrt(share) * self.prior_sigma),
+                        ttt.Gaussian(
+                            self._starting_mu(entry, player),
+                            math.sqrt(share) * self.prior_sigma,
+                        ),
                         beta=math.sqrt(noise) * BETA,
                         gamma=math.sqrt(share) * self.gamma,
                     )
@@ -270,11 +298,13 @@ class TTTRankingSystem(RankingSystem):
         # someone who hasn't competed lately carries the extra drift uncertainty.
         season_end = max(c["day"] for c in self.comparisons) if self.comparisons else 0
         latest = {player: curve[-1] for player, curve in curves.items()}
+        # Newcomers start at RATING_BASE whether or not last season is included.
+        offset = HEAD_START if self.returning else 0.0
         rows = {}
         for entry in {c[side] for c in comparisons for side in ("aff", "neg")}:
             mu, variance = self.entry_skill(latest, entry, season_end)
             rows[entry] = {
-                "ability": LOGIT_PER_SKILL * mu,
+                "ability": LOGIT_PER_SKILL * (mu + offset),
                 "se": LOGIT_PER_SKILL * math.sqrt(variance),
             }
         self.skills = pd.DataFrame.from_dict(rows, orient="index")

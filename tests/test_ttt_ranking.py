@@ -163,6 +163,28 @@ class TTTRankingTest(unittest.TestCase):
         # Win-rate statistics cover this season only.
         self.assertEqual(rankings.loc["Bob", "Matches"], 1)
 
+    def test_returners_start_ahead_of_newcomers(self):
+        # Bob and Cara split last season. This season Cara and Alice, who is
+        # new, each beat Bob once.
+        write_tournament(
+            self.root / "archive" / "tournaments" / "fmt",
+            "old",
+            [("Beta B", "Gamma C", "Aff"), ("Gamma C", "Beta B", "Aff")],
+        )
+        (self.root / "archive" / "config.json").write_text(json.dumps({"tournaments": ["old"]}))
+        write_tournament(
+            self.root / "tournaments" / "fmt",
+            "new",
+            [("Alpha A", "Beta B", "Aff"), ("Gamma C", "Beta B", "Aff")],
+        )
+        (self.root / "config.json").write_text(json.dumps({"tournaments": {"new": "2026-09-01"}}))
+
+        previous = ("archive/config.json", "archive/tournaments")
+        TTTRankingSystem("config.json", "fmt", previous_season=previous).run("seeded_")
+
+        rankings = pd.read_csv("output/seeded_full_rankings.csv").set_index("Name")
+        self.assertGreater(rankings.loc["Cara", "Rating"], rankings.loc["Alice", "Rating"])
+
 
 if __name__ == "__main__":
     unittest.main()

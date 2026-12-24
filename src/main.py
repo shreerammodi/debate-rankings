@@ -509,13 +509,16 @@ def partition_tournaments_by_topic(
 
 def main():
     from resume import build_resume
-    from ttt_ranking import TTTRankingSystem
+    from ttt_ranking import TTTRankingSystem, previous_season_for
 
     def run_format(format_dir: str) -> None:
         print(f"\nStarting {format_dir} ranking system")
-        # This season only. To seed with last season's results, pass
-        # previous_season=previous_season_for(format_dir).
-        system = TTTRankingSystem(f"config/{format_dir}-config.json", format_dir)
+        # Debaters start from last season's results where we have them (not hscx).
+        system = TTTRankingSystem(
+            f"config/{format_dir}-config.json",
+            format_dir,
+            previous_season=previous_season_for(format_dir),
+        )
         system.run(f"{format_dir}_")
         build_resume(system, f"{format_dir}_")
         print(f"\n{format_dir} ranking generation complete!")
@@ -524,7 +527,7 @@ def main():
     ld_format_dir = "hsld"
     run_format(ld_format_dir)
 
-    # Topic-specific LD rankings: each topic's rounds alone, same TTT model.
+    # Topic-specific LD rankings: each topic's rounds alone, without last season.
     ld_config = load_config(ld_config_path)
     all_tournaments = ld_config.get("tournaments", [])
     boundaries = ld_config.get("topic_boundaries", {})

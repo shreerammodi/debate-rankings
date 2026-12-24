@@ -1,1520 +1,1520 @@
 Rank,School,Name,Rating,Aff Win Rate,Neg Win Rate,Aff Elim Win Rate,Neg Elim Win Rate
-1,College Prep,Falk & Sabnani,2297.82,90.0,92.0,100.0,91.67
-2,Fairmont Prep,Lunde & Shah,2161.06,80.65,88.46,84.62,88.89
-3,Strake Jesuit College Prep,Magon & Murthy,2137.2,77.78,85.0,85.71,70.0
-4,Emerald,Gabada & Karur-Parekh,2136.51,84.62,84.85,80.0,84.62
-5,Lincoln-Sudbury,Ayala & Chen,2111.99,80.0,83.33,66.67,75.0
-6,Seven Lakes,Chen & Lin,2076.86,85.71,100.0,100.0,100.0
-7,Oakwood,Turk & Turk,2076.16,83.33,80.95,87.5,71.43
-8,Acton-Boxborough,Eadala & Kozlov,2069.67,85.71,79.17,63.64,50.0
-9,Palm Harbor,Lawrence & Mrkva,2060.84,76.47,77.78,50.0,80.0
-10,Fairmont Prep,Park & Seth,2059.07,80.0,76.67,80.0,55.56
-11,Arlington,Carman & Potere,2052.14,50.0,92.86,50.0,80.0
-12,Millburn,Kapur & Sinha,2048.39,79.31,79.17,58.33,83.33
-13,BASIS Phoenix,Grabel & Pehkonen,2046.6,73.91,75.0,83.33,54.55
-14,Oakwood,Harmon & Rosenfelt,2039.67,70.37,100.0,70.0,100.0
-15,Dougherty Valley,Kummariguntla & Thacker,2034.25,57.14,100.0,50.0,100.0
-16,Taipei American,Chao & Chen,2017.19,75.0,83.33,50.0,66.67
-17,Acton-Boxborough,Ebbin & Shang,2012.54,75.86,81.82,75.0,66.67
-18,Bellaire,Ahmed & Cheng,1990.85,78.95,80.0,80.0,80.0
-19,Pittsburgh Central Catholic,Dassanaike-Perera & Nagrath,1986.51,68.0,76.47,66.67,42.86
-20,Fairmont Prep,Ji & Kang,1985.31,53.33,86.36,57.14,80.0
-21,Newton South,Ai & Wang,1965.71,78.57,78.57,80.0,60.0
-22,University,Chan & Chhabra,1962.13,71.43,81.82,54.55,100.0
-23,Harker,Le & Luo,1960.51,80.0,82.35,50.0,85.71
-24,Richard Montgomery,Wei & Yuan,1959.65,100.0,50.0,100.0,66.67
-25,National Debate Club (NDC),Bose & Peddibhotla,1956.58,95.0,69.57,87.5,60.0
-26,Marist,Mastella & Scherrer,1956.06,70.59,80.77,66.67,70.0
-27,BASIS Peoria,Kusurkar & Sumesh,1951.78,66.67,80.0,,0.0
-28,Nueva,D'Agostino & Yang,1942.56,76.47,75.76,75.0,55.56
-29,Stuyvesant,Bovenzi & Devery Michaelson,1938.28,75.0,72.73,0.0,62.5
-30,Mission San Jose,Bhutoria & Pan,1934.11,71.43,83.33,66.67,75.0
-31,Millburn,Chung & Tyagi,1930.83,70.37,84.62,55.56,100.0
-32,Ridge,Li & Olesnyckyj,1929.73,74.07,80.0,71.43,66.67
-33,Eden Prairie,Deep & Virdi,1915.51,80.95,75.0,66.67,100.0
-34,Christopher Columbus,Caram & Ross,1908.11,52.38,80.0,60.0,60.0
-35,Arlington,Potere & Zaganjori,1901.27,63.64,100.0,33.33,100.0
-36,Hunter,Chisholm & Deng,1900.58,70.59,74.19,40.0,62.5
-37,Blake,Padmanabhan & Vora,1896.94,73.91,65.38,77.78,40.0
-38,Nueva,Iyer & Rong,1895.16,76.19,75.0,75.0,85.71
-39,Robinson,Borunda & Vidrine,1891.75,69.44,71.43,62.5,33.33
-40,Walton,Kalra & Leger,1891.45,68.75,70.59,40.0,66.67
-41,Summit,Arora & Au-Yeung,1889.96,100.0,83.33,,0.0
-42,Bergen,Song & Wadhera,1880.15,58.33,87.5,66.67,100.0
-43,Interlake,Li & Wang,1865.34,80.0,58.33,80.0,50.0
-44,Strake Jesuit College Prep,Hill & Segraves,1862.41,90.0,60.0,80.0,50.0
-45,Newton South,Liang & Pang,1858.62,83.33,75.0,75.0,
-46,Plano West,Zhang & Zhao,1858.49,80.0,61.54,100.0,0.0
-47,Iowa City West,Abudagga & El-Fadil,1856.12,70.0,83.33,50.0,50.0
-48,Durham,Estigarribia & Hechema,1854.52,68.75,83.33,0.0,50.0
-49,Dougherty Valley,Barodawala & Thacker,1848.25,87.5,64.29,100.0,75.0
-50,Delbarton,Sardar & Sebastian,1845.26,57.14,66.67,,50.0
-51,Cambridge,Kim & Yang,1844.69,100.0,60.0,,0.0
-52,Campbell Hall,Bart & Kosloff,1842.63,100.0,63.64,,50.0
-53,Horace Mann,Subramanian & Yao,1842.26,68.0,77.27,80.0,71.43
-54,Arlington,Potere & Thapar,1841.81,57.14,100.0,50.0,
-55,Emerald,Ramalingam & Saravanan,1838.98,62.5,100.0,75.0,
-56,Horace Mann,Pande & Venkateswaran,1836.07,69.23,77.78,16.67,
-57,Emerald,Liao & Wankhede,1833.29,0.0,85.71,,50.0
-58,Horace Mann,Chang & Ergin,1832.3,64.29,77.27,0.0,50.0
-59,Archbishop Mitty,Chakravarthy & Kwok,1828.83,78.95,50.0,57.14,
-60,Plano West,Harika & Liang,1825.92,56.25,80.0,75.0,50.0
-61,Nueva,Cedar & Wojin,1820.76,66.67,75.0,,0.0
-62,Milpitas,Damaraju & Nguyen,1820.73,50.0,83.33,66.67,100.0
-63,Harker,Ahuja & Miduthuri,1818.51,62.5,73.33,,40.0
-64,Lawrenceville,Chidambaram & Miao,1818.01,70.0,70.0,60.0,40.0
-65,Ivy,Ding & Lou,1817.08,87.5,,50.0,
-66,Milpitas,Partha & Xie,1815.38,50.0,73.33,50.0,80.0
-67,Acton-Boxborough,Marimuthu & Potluri,1814.76,47.06,86.67,50.0,85.71
-68,Marist,Findley & Thakur,1813.86,61.54,69.7,100.0,25.0
-69,Leland,Madhav & Rao,1810.53,100.0,80.0,,50.0
-70,Ridge,Ginsberg & Ostapczuk,1806.58,75.0,62.96,50.0,87.5
-71,Seven Lakes,Otieno & Wu,1806.13,71.43,61.11,75.0,40.0
-72,Bronx Science,Gu & Yi,1805.42,72.73,85.71,75.0,66.67
-73,National Debate Club (NDC),Hong & Paul,1802.79,33.33,79.31,,90.91
-74,Stockdale,Deleon & Woodman,1801.78,88.89,62.5,66.67,50.0
-75,Lexington,Li & Xia,1801.03,54.55,71.43,25.0,100.0
-76,Bergen,Ren & Zhang,1799.18,100.0,66.67,100.0,50.0
-77,VDA - Vancouver,Tu & Zhou,1798.1,50.0,76.47,25.0,50.0
-78,BASIS Peoria,Cho & Kusurkar,1797.92,75.0,61.54,85.71,50.0
-79,College Prep,Beamer & Dhillon,1796.45,58.82,68.75,80.0,50.0
-80,Newton South,Shraytah & Ziv Petreanu,1792.05,66.67,68.42,100.0,33.33
-81,Regis,Moszuti & Tomeo,1790.03,61.11,72.73,60.0,0.0
-82,Archbishop Mitty,Huang & Kwok,1786.02,33.33,100.0,50.0,100.0
-83,Plano West,Wang & Xie,1785.53,66.67,60.0,66.67,33.33
-84,Fairmont Prep,Patel & Patel,1785.2,65.79,76.47,60.0,50.0
-85,Dougherty Valley,Kummariguntla & Wu,1781.05,66.67,63.64,0.0,66.67
-86,McLean,Kang & Rucker,1780.1,47.37,68.42,33.33,75.0
-87,Khôra,Panwar & Varada,1777.24,100.0,83.33,,50.0
-88,Emerald,Liao & Xu,1776.38,70.0,75.0,50.0,100.0
-89,Miramonte,Chen & Chung,1775.56,73.33,70.0,66.67,66.67
-90,Head-Royce,Ahn & Bauer-Kahan,1774.63,72.73,60.0,100.0,0.0
-91,Acton-Boxborough,Ji & Misro,1772.74,68.18,62.5,66.67,33.33
-92,Strake Jesuit College Prep,Hadi & Kirichenko,1772.04,65.22,61.54,50.0,0.0
-93,Emerald,Agrawal & Ramalingam,1769.56,50.0,80.0,,0.0
-94,Blake,Deng & Sosseh,1768.98,69.23,62.07,66.67,44.44
-95,Christopher Columbus,Gell & Gonzalez,1764.68,58.82,66.67,0.0,100.0
-96,Millburn,Dholakia & Huang,1759.64,63.64,62.5,25.0,50.0
-97,McLean,Lowe & Thomas,1758.67,64.29,75.0,100.0,33.33
-98,Lexington,Hassan & Hosamani,1758.66,73.33,42.86,0.0,0.0
-99,Fairmont Prep,Milik & Ngo,1758.55,80.0,20.0,50.0,0.0
-100,East Ridge,Namgung & Vijayakumar,1758.27,38.1,82.14,0.0,40.0
-101,James Logan,Nair & Sandhu,1757.5,69.57,55.56,66.67,100.0
-102,Bronx Science,Advani & Bermudez,1750.49,57.14,75.0,50.0,
-103,College Prep,Boscardin & Rees,1750.42,40.0,83.33,0.0,100.0
-104,Taipei American,Bate Agborsangaya & Lin,1749.49,71.43,33.33,60.0,
-105,Theodore Roosevelt,Baruri & Hollis,1749.11,68.18,58.33,60.0,60.0
-106,Theodore Roosevelt,Chilongo & McIver,1748.17,61.54,58.33,0.0,0.0
-107,Iowa City West,Ahmad & El-Fadil,1743.89,66.67,100.0,0.0,
-108,Hamilton,Duan & Grewal,1743.14,63.16,64.71,33.33,
-109,Bronx Science,Sweet & Vora,1742.29,76.92,46.67,50.0,0.0
-110,Westwood,Lim & Tran,1740.29,52.94,65.38,0.0,50.0
-111,College Prep,Jhaveri & Lee,1739.89,62.5,70.59,83.33,50.0
-112,Winston Churchill,Fan & Kella,1738.65,57.89,83.33,60.0,50.0
-113,McLean,Glass & Li,1737.71,66.67,66.67,0.0,50.0
-114,Acton-Boxborough,Gupta & Wu,1737.09,100.0,50.0,,50.0
-115,Syosset,Meng & Zhao,1735.0,75.0,40.0,66.67,50.0
-116,Nueva,Cedar & Cofino,1734.97,46.15,66.67,33.33,
-117,Nexus,Choudhury & Kapoor,1734.95,59.09,76.47,42.86,50.0
-118,Nueva,Kulkarni & Zhang,1734.92,53.33,69.23,0.0,40.0
-119,St Mary's Hall,Jafferali & Manso,1733.27,69.23,0.0,0.0,0.0
-120,Ridge,Arora & Janani,1733.04,30.0,85.71,,83.33
-121,Plano Senior,Garg & Shankar,1732.65,66.67,66.67,50.0,0.0
-122,Boston Latin,Li & Parsi,1730.7,71.43,42.86,50.0,
-123,Newton South,Paltrowitz & Wang,1725.92,50.0,75.0,50.0,50.0
-124,Strake Jesuit College Prep,Higgins & Villareal,1725.77,100.0,66.67,100.0,
-125,Winchester,Han & Yang,1725.53,68.75,64.71,66.67,66.67
-126,Cambridge,Kim & Tang,1724.85,100.0,60.0,,50.0
-127,Lexington,Raythatha & Revankar,1723.65,53.33,69.23,0.0,0.0
-128,Cambridge,D'Souza & Lee,1720.21,40.0,76.92,25.0,100.0
-129,Harker,Lin & Yuan,1719.78,78.57,50.0,50.0,100.0
-130,Olympia,Meyers & Patel,1712.35,60.0,100.0,0.0,
-131,Livingston,Shah & Zhang,1711.98,66.67,80.0,100.0,0.0
-132,Dougherty Valley,Mehta & Rawal,1710.3,66.67,54.55,100.0,0.0
-133,Fairmont Prep,Ngo & To,1710.18,75.0,75.0,,50.0
-134,Nueva,McLaughlin & Wojin,1709.44,33.33,76.92,50.0,50.0
-135,Strake Jesuit College Prep,Davis & Pruneda Hernandez,1708.85,70.0,50.0,0.0,
-136,Mission San Jose,Pala & Sethuraman,1705.57,100.0,83.33,,50.0
-137,Dougherty Valley,Kiran & Kummariguntla,1704.62,66.67,50.0,50.0,
-138,Newton South,Lu & Song,1704.42,75.0,75.0,66.67,0.0
-139,Fairmont Prep,Kan & To,1702.8,100.0,60.0,,0.0
-140,American,Jindal & Sinu,1702.15,71.43,,0.0,
-141,Gabrielino,Chung & Fern,1699.38,71.43,100.0,0.0,100.0
-142,Strake Jesuit College Prep,Li & Wang,1699.13,80.0,52.0,100.0,0.0
-143,James Bowie,Ozgun & Verghese,1699.12,83.33,54.55,100.0,75.0
-144,Bridgewater Raritan,Khanna & Sankar,1699.11,50.0,80.0,0.0,
-145,Livingston,Bhatt & Rao,1698.62,58.33,66.67,66.67,33.33
-146,Newton South,Thomas & Wang,1698.47,56.25,69.23,25.0,50.0
-147,Cranbrook,Feng & Zhou,1698.01,55.56,61.11,,0.0
-148,Bergen,Singh & Song,1693.17,50.0,80.0,,0.0
-149,University,Anwar & Samuels,1689.85,66.67,61.11,33.33,100.0
-150,Livingston,Baijal & Heifetz,1688.89,72.73,55.56,50.0,66.67
-151,Awty Honors,Brace & Xu,1685.41,77.78,42.86,100.0,0.0
-152,Archbishop Mitty,Huang & Shim,1685.08,42.86,90.0,50.0,100.0
-153,Cambridge,Kuo & Shen,1684.94,70.0,60.0,100.0,0.0
-154,Bob Jones,Edwards & Francis,1684.46,100.0,75.0,,100.0
-155,Bronx Science,Branch & Isaacs,1683.71,63.64,44.44,0.0,
-156,Legacy Prep,Brace & Volkov,1682.64,80.0,66.67,50.0,
-157,Summit,Arora & Huang,1681.88,50.0,60.0,100.0,50.0
-158,Colorado,Iyengar & Miller,1680.08,66.67,70.0,100.0,50.0
-159,Bergen,Hoshovsky & Zhang,1679.64,50.0,75.0,0.0,100.0
-160,Regis,Feldman & Picciano,1679.54,54.55,66.67,100.0,60.0
-161,Canyon Crest,Goel & Shi,1676.87,75.0,75.0,50.0,
-162,Acton-Boxborough,Senani & Vatsa,1676.09,54.55,64.71,50.0,0.0
-163,Ridge,Narang & Pyloore,1674.38,44.44,100.0,0.0,100.0
-164,Mustang,Gokaraju & Shamdasani,1673.98,0.0,85.71,,50.0
-165,Horace Mann,Ergin & Hussain,1673.43,0.0,80.0,,0.0
-166,Lexington,Kasi & Roy,1673.18,50.0,69.57,0.0,0.0
-167,Scarsdale,Auerbach & Pascutti,1672.99,56.25,69.23,50.0,0.0
-168,Newton North,Aneja & Zheng,1672.12,61.11,61.54,33.33,60.0
-169,Lincoln East,Jangala & Sathish,1671.28,60.0,75.0,,75.0
-170,Bronx Science,Malyukova & Rempe-Hiam,1670.24,75.0,75.0,100.0,0.0
-171,Delbarton,Kapp & Leidl,1668.46,38.46,66.67,,50.0
-172,Palm Harbor,Gupta & Popuri,1668.13,66.67,53.85,0.0,33.33
-173,Carrollton,Brodsky & Quinonez,1666.54,71.43,66.67,,50.0
-174,Summit,Mudgal & Tham,1665.93,58.82,66.67,40.0,
-175,Marist,Baldwin & Mastella,1664.95,100.0,60.0,,
-176,Bellaire,Khadse & Korampally,1664.5,52.63,77.78,100.0,100.0
-177,Oakwood,Birnbaum & Kreilkamp,1664.29,57.89,83.33,,0.0
-178,Stuyvesant,Chanda & Xu,1661.77,55.0,60.0,100.0,50.0
-179,Potomac,Ai & Lennard,1660.52,75.0,0.0,66.67,
-180,Bronx Science,Tan & Tsao,1660.21,40.0,68.75,0.0,50.0
-181,McLean,Cai & Liu,1660.16,69.23,55.56,50.0,50.0
-182,Flintridge Prep,Liu & Rathi,1659.42,100.0,66.67,,0.0
-183,Paul Laurence Dunbar,Mardini & Vaish,1659.41,58.33,75.0,50.0,50.0
-184,Hunter,Celestin & Schonfeld,1655.99,100.0,66.67,,0.0
-185,Olympia,Cumberbatch & Parikh,1655.2,50.0,68.18,0.0,71.43
-186,Bellaire,Hurtado & Rahman,1654.77,46.15,69.23,,100.0
-187,Emerald,Garg & Wankhede,1654.43,45.45,73.33,0.0,
-188,Canyon Crest,Peng & Yoon,1654.13,,71.43,,0.0
-189,Bergen County Academies,Lee & Park,1653.74,50.0,85.71,0.0,100.0
-190,Strake Jesuit College Prep,Kyle & Saini,1653.18,46.67,72.73,50.0,
-191,Horace Mann,Minervini & Shah,1652.65,80.0,58.82,100.0,33.33
-192,Frist Institute,Chen & Ganesh,1650.34,63.64,61.54,0.0,100.0
-193,Regis,Anderson & Keller,1650.09,50.0,66.67,50.0,0.0
-194,American,Jyothis & Parikh,1649.25,42.86,77.78,,50.0
-195,Bishop Moore Catholic,Brewer & Nadeau,1647.31,0.0,66.67,,0.0
-196,CR North,Kulshrestha & Ye,1645.98,61.11,52.94,33.33,50.0
-197,Acton-Boxborough,Pandey & Walia,1645.28,50.0,69.57,50.0,33.33
-198,Lincoln East,Neamu & Ng,1645.06,66.67,50.0,50.0,
-199,Thomas Jefferson HSST Independent,Tian & Wang,1642.19,50.0,75.0,0.0,0.0
-200,CR North,Acereda & Acereda,1641.83,33.33,63.64,,0.0
-201,Bergen County Academies,Chung & Pak,1640.39,,71.43,,0.0
-202,Marist,Powell & Zeigler,1640.28,50.0,70.0,33.33,0.0
-203,Acton-Boxborough,Dibya & Nambiar,1640.25,52.94,65.22,0.0,66.67
-204,Madison West,Benish & Colbert,1638.19,60.0,66.67,50.0,
-205,Langley,Kumar & Skvortsov,1637.79,100.0,50.0,100.0,50.0
-206,Robinson,Mulay & Walker,1637.64,62.5,66.67,66.67,0.0
-207,Ridge,Pant & Pyloore,1637.52,80.0,0.0,,
-208,Lexington,Sawant & Zhao,1636.73,70.59,48.28,,22.22
-209,McLean,Cai & Lowe,1636.23,100.0,40.0,,
-210,Madison West,Benish & Bernstein,1635.01,53.33,61.54,0.0,50.0
-211,Oxbridge,Bruneau & Vining,1633.67,50.0,62.5,0.0,
-212,Scarsdale,Papazoglu & Wong,1632.0,0.0,83.33,0.0,100.0
-213,Valley Christian,Chen & Jadhav,1629.99,31.25,81.25,0.0,66.67
-214,Potomac,Mankovsky & Shanmugam,1628.17,41.67,63.64,50.0,50.0
-215,Awty International,Lo & Xu,1627.98,46.15,77.78,50.0,100.0
-216,Lake Highland Prep,Armoghan & Muppala,1627.94,11.11,76.92,0.0,100.0
-217,Bellarmine College Prep,Ekanth & Khurana,1627.4,66.67,60.0,0.0,
-218,Eagan,Bonthala & Victor,1627.19,66.67,45.45,66.67,0.0
-219,Lexington,Babcock & Biswas,1627.19,60.0,42.11,0.0,0.0
-220,Plano West,Jiang & Park,1625.02,50.0,58.33,,0.0
-221,Durham,Desai & Rudolph,1623.42,66.67,33.33,,
-222,Emerald,Haile & Ramalingam,1623.12,51.72,64.29,0.0,40.0
-223,Ransom Everglades,Dewan & Mosse,1622.34,66.67,100.0,0.0,
-224,Strake Jesuit College Prep,Gadin & Shatby,1621.15,80.0,62.5,0.0,
-225,Grace Church,Chin & Tanjga,1620.78,46.15,54.55,75.0,33.33
-226,Round Rock Independent,Puvvada & Tang,1620.74,0.0,83.33,0.0,
-227,New York State Independent,Chan & Tae,1620.6,55.56,80.0,0.0,0.0
-228,Stuyvesant,Advani & Shahbaz,1619.55,50.0,54.55,,0.0
-229,Lambert,Paul & Sun,1617.64,58.33,60.0,50.0,0.0
-230,Durham,Desai & Nanda,1617.38,50.0,80.0,,100.0
-231,Mira Loma,Gargas & Singh,1617.04,75.0,50.0,50.0,50.0
-232,Bergen,Hoshovsky & Hoshovsky,1616.97,62.5,,50.0,
-233,Richland,Chalamalasetty & Hernandez,1616.33,60.0,45.45,0.0,
-234,Harbinger,Abulikemu & Zou,1614.09,50.0,100.0,50.0,
-235,Lakeville North,Kosobud & Wells,1613.33,64.29,57.14,25.0,0.0
-236,Plano West,Bhakkad & Kim,1612.91,71.43,46.15,,0.0
-237,Southlake Carroll,Farooqi & Golla,1612.37,50.0,62.5,0.0,
-238,Plano West,Lee & Yang,1611.87,53.33,60.0,0.0,
-239,Ardrey Kell,Sureneni & Venkatachalam,1609.61,62.5,66.67,50.0,
-240,Bergen,Li & Yang,1609.18,50.0,62.5,,50.0
-241,Hunter,Arora & Shah,1606.7,66.67,56.0,,0.0
-242,Strake Jesuit College Prep,Donovan & Sadare,1603.39,50.0,61.11,0.0,
-243,Westwood,Annamreddy & Guduru,1600.21,70.0,52.63,66.67,50.0
-244,Notre Dame San Jose,Baul & Parikh,1599.96,47.37,61.54,0.0,
-245,JR Masterman,Kelberg-Gross & Kelberg-Gross,1599.64,46.15,85.71,33.33,
-246,Horace Mann,Mandelli-Valla & Park,1598.88,50.0,75.0,,0.0
-247,Vista Del Lago,Cheruku & Srivallaba,1598.52,0.0,85.71,0.0,100.0
-248,Southlake Carroll,Hussain & Reddy,1598.36,50.0,62.5,0.0,
-249,Bronx Science,Qin & Surat,1596.54,53.85,62.5,33.33,100.0
-250,Summit,Borkar & Sood,1594.59,40.0,80.0,,33.33
-251,Strake Jesuit College Prep,Brooks & Higgins,1594.53,50.0,63.64,,0.0
-252,Grace Church,Fennessey & Fiszel,1594.2,55.56,52.94,100.0,50.0
-253,Arlington,Carman & Munoz Broder,1593.74,54.55,55.56,0.0,0.0
-254,Lambert,Paul & Sood,1593.71,50.0,66.67,0.0,
-255,Fairmont Prep,Cho & Kan,1593.42,71.43,33.33,0.0,
-256,Scarsdale,Chen & Wang,1593.29,60.0,41.67,100.0,0.0
-257,Langley,Killian & Shi,1592.02,45.45,75.0,100.0,0.0
-258,Legacy Prep,Volkov & Zhao,1591.06,70.0,40.0,50.0,0.0
-259,Princeton Independent,Chen & Huang,1589.46,50.0,100.0,33.33,
-260,Cranbrook,Qian & Zhang,1589.14,33.33,70.0,,0.0
-261,Lexington,Pokharna & Revankar,1585.55,50.0,100.0,0.0,100.0
-262,Chaska,Ray & Stoebner,1585.36,36.36,73.33,50.0,
-263,East Ridge,Gan & Mahajan,1585.35,50.0,66.67,,50.0
-264,Phoenix Country Day,Aggarwal & Geyser,1583.98,0.0,66.67,,
-265,Windward,Patwardhan & Rahemtulla,1583.72,63.64,66.67,100.0,0.0
-266,McLean,Lowe & Studart,1583.11,33.33,80.0,,50.0
-267,Bonita Vista,Garnica Chavez & Navarrete,1582.4,66.67,50.0,50.0,
-268,Saratoga,Chen & Zhao,1581.29,80.0,53.33,100.0,0.0
-269,Bronx Science,Leem & Pasman,1579.06,77.78,50.0,100.0,0.0
-270,Durham,Bass & Rudolph,1577.36,61.54,50.0,0.0,
-271,Browning,Brodlieb & Sadowski,1576.69,50.0,100.0,50.0,
-272,Archbishop Mitty,Nair & Venkatraman,1576.41,66.67,58.33,33.33,66.67
-273,Fort Collins,Cribelli & Tremblay,1576.14,36.36,62.5,50.0,0.0
-274,Paul J. Hagerty,Abdi & Davidowitz,1576.06,33.33,80.0,100.0,0.0
-275,Equality Independent,Davidowitz & Nabi,1575.42,0.0,80.0,0.0,
-276,Delbarton,Thomas & Thomas,1574.95,25.0,72.73,,0.0
-277,Lakeville North,Menon & Shao,1572.16,51.85,56.25,0.0,33.33
-278,Strake Jesuit College Prep,Davis & Srinivas,1571.83,80.0,42.86,,
-279,Cupertino,Gudala & Xiong,1568.06,57.14,66.67,,0.0
-280,Magnolia,Nguyen & Xu,1566.48,50.0,60.0,66.67,100.0
-281,American Heritage Palm Beach,Guan & Zhen,1565.91,50.0,57.14,,0.0
-282,Brentwood,Marassa & Wang,1565.31,66.67,50.0,0.0,
-283,Delbarton,Dufner & Qiao,1564.31,50.0,66.67,,0.0
-284,Lambert School Independent,Baddela & Sood,1563.48,50.0,100.0,0.0,
-285,Theodore Roosevelt,Larson & Narayanan,1563.2,37.5,63.16,100.0,0.0
-286,Millburn,Choi & Dave,1562.91,71.43,55.56,50.0,50.0
-287,Magnolia,Huynh & Julakanti,1561.82,57.14,57.14,0.0,33.33
-288,Nightingale Bamford,Berggrun & Spiridakis,1561.2,60.0,50.0,,0.0
-289,Thomas Wootton Independent,Lee & Parmar,1560.74,100.0,50.0,100.0,0.0
-290,Strake Jesuit College Prep,Hasan & Jumalon,1560.52,61.9,40.0,60.0,100.0
-291,Newsome,Mane & Surapuraju,1559.47,70.0,33.33,,0.0
-292,Fairmont Prep,Li & Ngo,1558.68,66.67,50.0,,
-293,Plano West,Chakravarty & Shah,1557.72,66.67,100.0,100.0,
-294,Stratford Prep Blackford,Jhawar & Venthan,1557.07,,66.67,,0.0
-295,American Heritage Broward,Matos & Xia,1557.01,60.0,66.67,,50.0
-296,Stratford,Wang & Wu,1556.64,60.0,54.55,50.0,50.0
-297,Fairmont Prep,Ahuja & Chiu,1556.61,80.0,33.33,50.0,
-298,Lake Highland Prep,Mondal & Sambandam,1556.35,57.14,40.0,,0.0
-299,Delbarton,Caravello & Dufner,1555.25,66.67,50.0,100.0,0.0
-300,McLean,Kim & Sandhu,1554.64,57.69,46.67,,0.0
-301,McLean,Hu & Lee,1553.82,53.85,60.0,33.33,0.0
-302,Westwood,Travkin & Vemula,1553.58,60.0,44.44,,25.0
-303,Mountain View,Huang & Kim,1551.6,57.14,66.67,66.67,0.0
-304,Westlake,Cheema & Siraj,1551.42,54.55,45.45,50.0,100.0
-305,La Salle College Prep,Lee & Petrosyan,1551.15,80.0,50.0,66.67,
-306,Dougherty Valley,Kiran & Ramanna,1549.24,46.15,45.45,,
-307,Delbarton,Amin & Sardar,1548.56,33.33,57.14,,0.0
-308,Oakwood,Fischer & Light,1547.68,69.23,44.44,66.67,0.0
-309,Livingston,Gupta & Li,1547.63,71.43,50.0,100.0,0.0
-310,Jellyfish Independent,Fan & Yadav,1547.45,25.0,100.0,0.0,100.0
-311,Strake Jesuit College Prep,Barron & Xiong,1546.62,80.0,50.0,0.0,
-312,ModernBrain,Lu & Zhang,1546.01,54.55,50.0,0.0,
-313,Cambridge,Lee & Yang,1545.34,100.0,50.0,100.0,0.0
-314,Windward,Kung & Nelson,1545.11,50.0,66.67,0.0,
-315,Cary Acad,Kim & Parekh,1544.91,30.0,70.59,0.0,0.0
-316,Unionville,Cai & Mohapatra,1542.72,66.67,0.0,0.0,
-317,Thomas S. Wootton,Parmar & Wu,1542.68,100.0,45.45,,33.33
-318,Stuyvesant,Harrington & Rajda,1542.26,66.67,20.0,100.0,0.0
-319,Buhler,Bradley & Harriman,1541.24,66.67,50.0,,
-320,Ransom Everglades,Geronemus & Sirinyan,1540.54,66.67,50.0,,0.0
-321,Hunter,Rodriguez & Snodgrass,1536.75,50.0,52.63,,0.0
-322,Millburn,Dai & Liu,1535.86,33.33,70.59,,66.67
-323,Delbarton,Hosler & Sardar,1535.81,57.14,40.0,,
-324,Carrollton,Berg & Stuart,1535.36,71.43,,100.0,
-325,Lexington,Basu & Gillen,1534.88,80.0,50.0,100.0,
-326,Mira Loma,Gundimeda & Kate,1532.89,,57.14,,0.0
-327,Richard Montgomery,Madia & Yu,1532.52,44.44,45.45,0.0,0.0
-328,Bronx Science,Advani & Park,1532.07,0.0,80.0,0.0,
-329,Cary Acad,Campbell & Shyamal,1531.51,45.45,66.67,0.0,
-330,Cary Acad,Thomas & Xia,1531.14,40.0,100.0,0.0,
-331,Dougherty Valley,Jiang & Ramanna,1530.49,33.33,75.0,0.0,
-332,Brother Rice,Barbat & Szura,1529.76,0.0,80.0,,0.0
-333,Southlake Carroll,Subhash & Tamirisa,1528.43,50.0,57.14,0.0,100.0
-334,Basis Arlington,Burke & Varada,1525.02,40.0,100.0,0.0,100.0
-335,CR North,Seto-Basse & Sitapara,1524.85,33.33,75.0,0.0,
-336,American Heritage Palm Beach,Shleifer & Wang,1524.45,50.0,66.67,,0.0
-337,Syosset,Huang & Sahu,1523.57,25.0,100.0,,
-338,Dougherty Valley,Cheng & Jiang,1522.92,41.67,61.54,,
-339,Strake Jesuit College Prep,Chaffin & Moore,1522.72,47.62,46.15,0.0,100.0
-340,Leland,Sathya & Tsai,1522.24,60.0,50.0,0.0,
-341,Ridge,Huang & Singh,1521.35,42.86,66.67,0.0,100.0
-342,Germantown Friends,Jun & Park,1521.24,50.0,66.67,0.0,
-343,Oxbridge,Poikane & Vining,1520.42,33.33,75.0,0.0,
-344,National Debate Club (NDC),Rahemtulla & St. John,1519.07,0.0,83.33,0.0,100.0
-345,Bellarmine College Prep,Ekanth & Jilani,1518.32,57.14,50.0,,0.0
-346,Awty International,Joshi & Xu,1518.09,66.67,33.33,,
-347,Horace Mann,Gupta & Paksima,1516.93,60.0,57.14,0.0,
-348,Summit,Patel & Shen,1516.5,75.0,33.33,0.0,
-349,Nueva,Chen & Hui,1514.32,50.0,54.55,,
-350,William Fremd,Dandekar & Iyengar,1513.84,46.67,61.54,50.0,50.0
-351,Honor,Bang & Park,1512.62,57.14,,0.0,
-352,Cary Acad,Kantor & Rao,1512.38,50.0,55.56,,0.0
-353,Unionville,Chen & Fan,1512.18,75.0,50.0,,0.0
-354,Riverdale Country,Hadar & Hadar,1510.97,66.67,60.0,100.0,0.0
-355,Fairmont Prep,Harrison & Li,1509.51,60.0,50.0,,0.0
-356,Carrollton,Long & Yancey,1509.27,50.0,60.0,,0.0
-357,Valley Christian,Chen & Ma,1508.51,100.0,50.0,,0.0
-358,Delbarton,Dufner & Hosler,1508.29,57.14,50.0,,0.0
-359,Lexington,Chen & Liu,1505.05,50.0,50.0,0.0,
-360,Bergen,Chen & Lee,1504.95,40.0,66.67,50.0,
-361,Leland,Harsh & Yin,1504.45,37.5,61.54,100.0,0.0
-362,Golden State,Goel & Kronenberg,1503.99,100.0,50.0,,50.0
-363,Summit,Sood & Zahtila,1502.57,33.33,75.0,0.0,
-364,BASIS Peoria,Cho & Kim,1502.22,48.0,44.44,100.0,0.0
-365,BASIS Scottsdale,Balint & Chintakuntlawar,1500.96,60.0,50.0,50.0,
-366,Bergen,Bekkerman & Kim,1500.86,40.0,100.0,,
-367,Taipei American,Lee & Lee,1500.2,71.43,14.29,100.0,0.0
-368,Archbishop Mitty,Nair & Yang,1499.09,66.67,33.33,,
-369,Horace Mann,Hussain & Minervini,1495.82,0.0,75.0,,
-370,Head-Royce,Le & Wong,1495.29,33.33,71.43,,
-371,Premier Independent,Lal & Saha,1493.75,60.0,50.0,,0.0
-372,Lexington,Gillen & Kim,1493.38,45.83,44.44,0.0,
-373,Acton-Boxborough,Deshmukh & Marimuthu,1492.95,33.33,66.67,,
-374,Madison West,Prabhakaran & Trewartha,1492.81,42.86,46.67,,
-375,Jellyfish Independent,Wu & Zheng,1492.29,0.0,66.67,,0.0
-376,Bergen,Hoshovsky & Lee,1491.68,0.0,75.0,,
-377,Saratoga,Julka & Liu,1491.59,54.55,64.71,100.0,0.0
-378,Bronx Science,Comisarow & Croft,1491.04,50.0,53.33,,0.0
-379,Olympia,Senatus & Williams,1489.23,45.45,75.0,0.0,100.0
-380,Thomas Jefferson HSST Independent,Umapathi & Zhouyin,1488.78,50.0,52.94,,0.0
-381,James Bowie,Herman & Huckabee,1487.97,50.0,50.0,,
-382,Canyon Crest,Ding & Peng,1487.03,0.0,100.0,,
-383,Fairmont Prep,Ho & Kim,1486.07,75.0,0.0,,
-384,Harbinger,Tan & Zou,1485.85,75.0,33.33,0.0,
-385,Cranbrook,Ezhil & Guo,1485.53,25.0,100.0,0.0,
-386,Lynbrook,Xiong & Xu,1481.97,55.56,50.0,,0.0
-387,Brooklyn Technical,Ademi & Sharma,1480.91,54.55,0.0,,
-388,Fairmont Prep,Kan & Wang,1479.47,50.0,,,
-389,Bentonville West,Patterson & Vernetti,1479.14,75.0,50.0,100.0,0.0
-390,College Prep,Perkins & Youman,1478.51,66.67,33.33,,
-391,Speech and Debate India,Khanna & Mehta,1478.19,66.67,33.33,,
-392,Fairmont Prep,Kim & Shen,1477.11,80.0,0.0,,0.0
-393,Flintridge Prep,Liu & Zhang,1475.39,75.0,0.0,,
-394,Cranbrook,Ezhil & Gao,1474.62,57.14,33.33,0.0,
-395,Horace Mann,Chang & Li,1472.82,33.33,56.52,,50.0
-396,Hun,Lee & Tran,1472.66,60.0,0.0,,
-397,Trinity,Wagner & Watts,1471.92,25.0,66.67,0.0,
-398,Princeton Independent,Li & Zhang,1471.89,57.14,50.0,0.0,
-399,Nueva,Arkin & Yi,1471.61,48.0,57.14,50.0,0.0
-400,Stuyvesant,Massim & Silakov,1471.4,42.11,57.14,0.0,
-401,Newton South,Wang & Xiao,1470.64,0.0,60.0,,
-402,Scarsdale,Friedman & Kaplan,1470.51,50.0,60.0,0.0,
-403,Westview,Indlamuri & Liu,1469.71,60.0,50.0,0.0,
-404,Newton South,Hariprasad & Hershfield,1469.08,40.0,62.5,0.0,
-405,CR North,Kapure & Vatsya,1468.67,60.0,50.0,0.0,
-406,James Clemens,Gollapudi & Sivasenthil,1468.57,33.33,100.0,,
-407,Hunter,Urena-Bernabel & Yeh,1468.02,41.18,61.54,,
-408,Olympia,Martin & Reed,1467.94,66.67,50.0,,0.0
-409,Bergen,Singh & Singh,1467.62,50.0,40.0,,0.0
-410,Interlake,Qiu & Yang,1467.42,44.44,52.94,,50.0
-411,Ridgewood Independent,Yang & Zhang,1466.75,40.0,100.0,0.0,
-412,JR Masterman,Albert & Batchis,1465.6,55.56,43.75,0.0,0.0
-413,Solon HS Independant,Potakamuri & Wei,1464.15,0.0,66.67,,0.0
-414,Archbishop Mitty,Raisinghani & Yang,1462.92,36.36,75.0,0.0,
-415,Durham,Nanzer & Rudolph,1462.69,50.0,,,
-416,Horace Mann,Au & Pinchuk,1461.2,33.33,63.64,,50.0
-417,Seven Lakes,Mehta & Yechuri,1460.95,52.38,45.45,50.0,
-418,Bellarmine College Prep,Kumar & Vish,1460.94,,57.14,,0.0
-419,Summit,Davies & Liang,1460.27,60.0,0.0,,
-420,Madison West,Colbert & Trewartha,1459.15,66.67,33.33,,
-421,Emerald,Aroun & Bhandari,1458.7,50.0,25.0,0.0,
-422,Bergen,Huh & Song,1456.96,60.0,0.0,,
-423,Stockdale,Corona & Trang,1456.23,66.67,60.0,,50.0
-424,Ridge,Hira & Narang,1456.19,25.0,100.0,,
-425,Southlake Carroll,Dharani & Tummala,1455.91,,50.0,,
-426,Durham,Lee & Nanzer,1455.39,40.0,62.5,,
-427,George Washington,Sawyer & Sheehan,1454.76,66.67,50.0,,0.0
-428,Durham,Gao & Nanda,1454.42,50.0,,0.0,
-429,Durham,Lee & Rudolph,1453.33,0.0,60.0,,
-430,Southlake Carroll,Chitra & Nepal,1451.85,50.0,50.0,,
-431,Horace Mann,Au & Desai,1451.5,66.67,50.0,0.0,
-432,Ransom Everglades,Chinoy & Gold,1451.44,100.0,50.0,,0.0
-433,Los Osos,Pang & U,1451.15,100.0,57.14,,50.0
-434,James Logan,Advani & Samim,1450.37,75.0,66.67,0.0,
-435,Archbishop Mitty,Chakravarthy & Hsu,1449.65,0.0,75.0,0.0,
-436,Scarsdale,Ding & Secmen,1449.37,36.36,50.0,,0.0
-437,Bronx Science,Alpert & Cohen,1448.95,40.0,55.56,,50.0
-438,Monte Vista HS Independent,Balaji & Muthuraman,1448.71,50.0,66.67,,0.0
-439,Schreiber,Lefkowitz & Sobel,1448.38,50.0,50.0,,
-440,Lincoln East,Peterson & Williams,1447.05,50.0,66.67,,
-441,Marvin Ridge,Dadhania & Kale,1446.73,57.14,,0.0,
-442,Cambridge,Lee & Tang,1446.23,60.0,50.0,0.0,
-443,Thomas Jefferson HSST Independent,Kim & Lee,1445.61,28.57,80.0,,
-444,Regis,Cupido Carlorosi & Moszuti,1445.23,52.94,50.0,0.0,0.0
-445,Nexus,Kapasi & Wang,1444.95,50.0,45.45,,0.0
-446,Bergen,Suh & Tucker,1444.71,50.0,,,
-447,Sharon,Amarthuluru & Garg,1443.71,50.0,50.0,,0.0
-448,Middleton,Kim & Subramanian,1443.58,50.0,50.0,,
-449,Westridge,Khoury & Pan,1442.3,33.33,63.64,0.0,100.0
-450,College Prep,Boscardin & Lin,1441.77,100.0,25.0,,
-451,Potomac,Lumm & Nasr,1441.68,28.57,80.0,0.0,
-452,Windward,Crain & Litt,1441.2,66.67,66.67,,
-453,Fairmont Prep,Chang & Ngo,1440.91,50.0,50.0,,
-454,Bellarmine College Prep,Mitra & Prasanna,1440.89,50.0,66.67,0.0,
-455,Olympian,Musa & Rushing,1440.53,0.0,83.33,,100.0
-456,Edgewood,Dishaw & McVicker,1440.17,33.33,66.67,,
-457,McLean,Glass & Sandhu,1439.86,33.33,75.0,,0.0
-458,American Heritage Broward,Cheng & Nair,1439.38,50.0,50.0,,
-459,Bergen,Lee & Shen,1439.1,50.0,,,
-460,Chapin,Spence & Trinh,1439.08,27.27,76.92,0.0,
-461,Brearley,Sahni & Tsesarsky,1438.44,60.0,50.0,0.0,
-462,Lynbrook,He & Wang,1437.82,46.67,33.33,,
-463,Eagan,Palanikumar & Simon,1437.63,80.0,37.5,,0.0
-464,Flintridge Prep,Chopra & Rathi,1437.48,50.0,50.0,,
-465,Montville,Gokaraju & Gupta,1436.68,50.0,66.67,0.0,
-466,Potomac,Lanke & Narang,1435.88,40.0,100.0,0.0,
-467,Avenues: The World,Boinpally & Yi,1435.74,50.0,53.85,0.0,
-468,Paul J. Hagerty,Nabi & Zeini,1435.64,33.33,75.0,,0.0
-469,Nightingale Bamford,Jazwiecki & Xie,1434.34,28.57,54.55,,
-470,Summit,Khan & Mazo,1433.98,0.0,100.0,,
-471,Taipei American,Pimentel & Shen,1433.79,50.0,0.0,,
-472,Mountain View,Gupta & Kurasala,1433.62,40.0,100.0,,
-473,Bergen County Academies,Lee & Wu,1433.59,50.0,60.0,,0.0
-474,Archbishop Mitty,Chang & Han,1432.5,50.0,66.67,,0.0
-475,Monte Vista HS Independent,Gajjar & Vasudeva,1432.29,60.0,50.0,0.0,
-476,Olympia,Gopaul & Grace,1431.82,33.33,60.0,0.0,
-477,Bergen Tech Independent,Motivala & Shen,1431.43,20.0,75.0,0.0,100.0
-478,Syosset,Gao & Zhao,1431.3,0.0,75.0,,
-479,Marvin Ridge,Dasika & Ramakrishnan,1430.35,50.0,100.0,0.0,
-480,Plano West,Chen & Cui,1430.3,25.0,100.0,,
-481,Ransom Everglades,Cramer & Sirinyan,1429.87,100.0,0.0,,
-482,Brooklyn Technical,Kakumanu & Urban,1429.83,62.5,40.0,0.0,
-483,Cambridge,Lee & Werner,1429.69,66.67,66.67,,
-484,Midtown,Reed & Warrier,1429.58,44.44,100.0,0.0,
-485,Southlake Carroll,Chitra & Vishnukumar,1429.5,50.0,50.0,,
-486,Cambridge,Chan & Yang,1429.17,66.67,54.55,,0.0
-487,Pine View,Kakkad & Liu,1429.1,0.0,54.55,,
-488,Regis,Dominguez & Rodriguez,1428.51,50.0,50.0,,0.0
-489,Fairmont Prep,Ji & To,1428.34,0.0,33.33,,
-490,Bronx Science,Greenberg & Mattoo,1426.23,58.33,41.67,,0.0
-491,Blake,Silva & Smith,1426.13,57.14,54.55,,100.0
-492,Mission San Jose,Bhattiprolu & Mandala,1425.43,75.0,0.0,,
-493,Montville,Gokaraju & Krishna,1424.64,50.0,50.0,,
-494,Bronx Science,Buchalter & Makino Siller,1423.04,42.86,58.33,,0.0
-495,Strake Jesuit College Prep,Jiang & Shatby,1422.98,25.0,100.0,,
-496,Delbarton,Massey & Sebastian,1422.77,33.33,60.0,,
-497,Lexington,Mishchenko & Nair,1422.26,14.29,50.0,,
-498,National Debate Club (NDC),Mahajan & Zhou,1421.77,50.0,100.0,0.0,
-499,NAVI,Choe & Tang,1419.5,33.33,66.67,,
-500,Bronx Science,Lin & Pathak Mehta,1419.48,66.67,37.5,,
-501,College Prep,Guan & Youman,1419.48,50.0,50.0,,
-502,American Heritage Palm Beach,Johnson & Pillai,1419.22,41.67,57.14,0.0,
-503,Strake Jesuit College Prep,Bhardwaj & Keswani,1417.73,83.33,38.46,,0.0
-504,Regis,Brennan & Haynes,1417.26,60.0,,,
-505,Harker,Bao & Du,1413.93,80.0,28.57,,
-506,Archbishop Mitty,De Jesus & Lai,1413.48,75.0,50.0,,
-507,Arlington,Burke & Ryu,1413.32,62.5,36.36,,0.0
-508,William Fremd,Ghia & Murali,1413.12,42.86,,,
-509,George Washington,Sheehan & Yaakobi,1413.07,50.0,50.0,,
-510,Wheatley,Ajmera & Bahl,1412.2,,50.0,,
-511,Winchester,Apostadero & Hu,1411.26,25.0,100.0,0.0,
-512,Orca Independent,Padwalkar & Ramaswamy,1410.51,60.0,50.0,0.0,
-513,Archbishop Mitty,Hoang & Swamy,1409.46,,42.86,,
-514,North Allegheny,Kundu & Sarat Chandran,1408.87,66.67,33.33,,
-515,Saratoga,Chen & Vu,1408.5,16.67,75.0,50.0,
-516,Richmond Independents,Deorah & Perez,1407.87,50.0,50.0,,
-517,Sequoyah,Sriram & Thammana,1407.76,0.0,60.0,,0.0
-518,Montville,Arora & Barve,1407.41,50.0,50.0,,
-519,Lawrenceville,Agarwal & Vattipulusu,1406.5,42.86,66.67,50.0,
-520,Lincoln East,Neamu & Suh,1405.82,50.0,33.33,,
-521,Newton South,Castillo & Rana,1405.23,42.86,50.0,,0.0
-522,Trinity,Masella & Nia,1404.94,50.0,50.0,,
-523,New Horizons,Lockward & Perdomo,1402.38,33.33,66.67,,
-524,Bethesda Chevy Chase,Puente & Skendaj,1401.51,66.67,66.67,,0.0
-525,Harbinger,Shen & Zou,1401.41,33.33,66.67,,
-526,Midtown,Boland & Prince,1401.4,0.0,75.0,,
-527,James Bowie,Herman & Ozgun,1401.39,33.33,,,
-528,Bellarmine College Prep,Arutla & Vijendran,1399.78,33.33,66.67,0.0,
-529,Chagrin Falls,Lyndall & Shein,1399.05,33.33,66.67,,
-530,Rancho Bernardo,Prairie & Snopkiewicz,1398.9,100.0,40.0,,0.0
-531,Ransom Everglades,Barrington & Geronemus,1398.23,50.0,,,
-532,Archbishop Mitty,Hsu & Swamy,1397.79,0.0,75.0,,
-533,Theodore Roosevelt,Hopper-Hedges & Narayanan,1397.2,40.0,100.0,,
-534,Robinson,Murphy & Panos,1396.54,42.86,,,
-535,Unionville,Childs & Patel,1395.32,0.0,75.0,,
-536,Eagan,Mishra & Mungara,1395.02,72.73,0.0,,
-537,NYCUDL Dream,Patel & Ridil,1394.51,0.0,75.0,,
-538,Ransom Everglades,Cramer & Thurber,1394.17,20.0,55.56,,50.0
-539,Horace Mann,Desai & Osterman,1393.89,0.0,60.0,,
-540,BASIS Scottsdale,Batra & Pomatto,1393.57,0.0,60.0,,
-541,Durham,Del Gaizo & Nanda,1393.5,50.0,50.0,,
-542,Albuquerque,Jehanzeb & Nguyen,1393.46,50.0,50.0,,
-543,BASIS Scottsdale,Panwar & Srivatsa,1392.21,66.67,25.0,,
-544,College Prep,Guan & Reddick,1390.52,42.86,60.0,,
-545,Archbishop Mitty,Chang & Hsu,1389.85,33.33,66.67,,
-546,Half Hollow Hills HS East,Aravind & Oberoi,1389.08,33.33,44.44,,
-547,Valley Christian,Vu & Zhang,1388.73,,50.0,,
-548,Milpitas,Thayil & Zheng,1388.37,50.0,37.5,,
-549,Millard North,Devineni & Karri,1388.31,50.0,42.86,,0.0
-550,Nova 42,Chen & Dou,1387.89,66.67,50.0,0.0,
-551,Granite Bay,Singh & Theethira,1387.86,42.86,50.0,,0.0
-552,Stuyvesant,Zhang & Zheng,1387.36,33.33,66.67,,
-553,Gulf Breeze,Masone & Sales Del Gallo,1386.02,50.0,60.0,,0.0
-554,Chelmsford,Aman & Roy,1385.77,50.0,50.0,,
-555,Durham,Barsoba & Gao,1384.03,0.0,75.0,,
-556,La Salle College Prep,Lee & Posada-Awad,1383.86,0.0,100.0,,
-557,Lincoln East,Bobaru & Neamu,1383.62,75.0,0.0,,
-558,Claremont,Luschei & Park,1382.94,0.0,66.67,,0.0
-559,Lexington,Marri & Wang,1382.14,50.0,30.0,,
-560,Lincoln-Sudbury,Karmacharya & Sivaram,1381.05,55.56,40.0,50.0,
-561,Miramonte,Patel & Sidhu,1380.82,66.67,33.33,,
-562,James Logan,Juvekar & Mutti,1379.82,62.5,41.67,,0.0
-563,St Augustine,Moultrie & Stanfill,1379.5,57.14,,0.0,
-564,Saratoga,Ravishankar & Tirthapura,1379.0,50.0,50.0,,
-565,Hamilton,Bhaskarpandit & Midhe,1377.87,22.22,70.0,0.0,
-566,Durham,De Posson De Wanfercee & Desai,1377.73,50.0,50.0,,
-567,Newton South,Lin & Somani,1376.87,60.0,0.0,,
-568,Taipei American,Chen & Shih,1376.36,75.0,0.0,,
-569,College Prep,Fiman & Perkins,1375.54,64.29,36.36,0.0,
-570,Marist,Crunk & Devassy,1375.45,33.33,52.63,0.0,
-571,Livingston,Joshi & Xiong,1373.85,50.0,50.0,,
-572,NAVI,Choe & Kim,1371.79,50.0,50.0,,
-573,Unionville,Chopra & Huang,1371.64,50.0,,0.0,
-574,Leland,Kim & Park,1371.46,33.33,50.0,0.0,
-575,Dowling Catholic,Antezano & Chhatlani,1370.21,40.0,50.0,,0.0
-576,Westwood,Gaddam & Kennedy,1370.1,43.48,44.44,0.0,
-577,Gunn,Kabe & Swaminathan,1370.1,75.0,0.0,,
-578,Marist,Baldwin & Yates,1369.88,0.0,60.0,,100.0
-579,Dowling Catholic,Gilloley & Walker,1368.61,50.0,50.0,,
-580,Middleton,Engbloom & Kim,1368.46,50.0,50.0,,
-581,Livingston,Nistala & Tripathi,1368.26,50.0,41.67,,
-582,Lincoln-Sudbury,Ghalib & Wang,1367.67,66.67,33.33,,
-583,Iowa City West,Ding & Schimmel,1367.6,42.86,33.33,0.0,
-584,Taipei American,Lee & Pimentel,1367.48,54.55,44.44,,0.0
-585,Regis,Kasman & Takata,1367.4,40.0,100.0,,
-586,Strake Jesuit College Prep,Chao & Wang,1367.29,50.0,50.0,,
-587,Granada Hills Charter,Chang & Shin,1366.99,50.0,60.0,0.0,
-588,Dulles,Biyani & Pati,1366.52,0.0,100.0,,
-589,Germantown Friends,Sethu & Zhong,1366.19,40.0,50.0,,
-590,Rhodes,Guan & Ko,1366.16,33.33,50.0,,
-591,Pine View,Sortland & Sultan,1366.1,50.0,46.67,0.0,
-592,Canyon Crest,Huang & Peng,1365.71,33.33,66.67,,
-593,Warriors Independent,Ankinapalli & Li,1365.33,100.0,40.0,,
-594,American Heritage Broward,Belkhair & Liu,1365.2,50.0,27.27,,0.0
-595,JR Masterman,Gada & Kelberg-Gross,1365.04,33.33,50.0,,
-596,BASIS Scottsdale,Batra & Srivatsa,1364.66,25.0,46.67,,
-597,Sacramento-Country Day,Minton & Pradeep,1364.61,75.0,0.0,,
-598,Brearley,Agarwal & Kalaycioglu,1364.2,42.86,50.0,,
-599,Taipei American,Lee & Liu,1364.02,44.44,44.44,,
-600,Ardrey Kell,Choudhary & Peng,1363.07,38.46,40.0,,
-601,Valdosta,Garbett-Chaitram & Hall,1362.28,40.0,50.0,,0.0
-602,Mira Mesa,Lorber & Stricker,1361.84,55.56,25.0,,
-603,Arlington,Balummel & Seshadri,1361.53,42.86,50.0,,
-604,Charlotte Latin,Berkovich & Gaddam,1361.01,0.0,60.0,,
-605,Strath Haven,Iyer & Oblak,1359.06,0.0,60.0,,
-606,Tian and Kim Independent,Kim & Tian,1357.72,40.0,0.0,,
-607,Westlake,Dwivedi & Shah,1357.2,50.0,33.33,0.0,
-608,American,Devarashetty & Jindal,1356.87,100.0,40.0,,
-609,Regis,Abecasis & Forth-Sinclair,1356.82,,60.0,,
-610,Jasper,Sunil & Zhou,1356.14,0.0,60.0,,
-611,Harbinger,Abulikemu & Cai,1353.97,40.0,0.0,,
-612,Fairmont Prep,Cho & Shen,1353.66,33.33,66.67,,
-613,Arlington,Balderas & Lay,1353.26,25.0,58.33,,
-614,Mountain Brook,Holden & Murphy,1353.01,50.0,60.0,,0.0
-615,Delbarton,Kim & Qiao,1352.94,60.0,33.33,,
-616,Regis,Moran & Ryan,1352.23,50.0,46.67,,50.0
-617,Marvin Ridge,Agarwal & Vazrala,1351.49,50.0,0.0,,
-618,Canyon Crest,Sung & Wilson,1351.23,38.46,60.0,,
-619,Eden Prairie,Ravindra & Singh,1350.43,80.0,28.57,,
-620,Newton North,Huh & Zheng,1350.34,,50.0,,
-621,Palm Harbor,Patel & Sherrell,1349.95,66.67,33.33,0.0,
-622,Oxford,Joung & Ray,1348.56,50.0,60.0,,0.0
-623,Marvin Ridge,Dasika & Lu,1347.94,100.0,40.0,,
-624,Summit,Au-Yeung & Patel,1346.43,66.67,0.0,,
-625,Archbishop Mitty,Chen & De Jesus,1344.1,50.0,,,
-626,Leland,Garg & Moondhra,1343.86,,40.0,,
-627,Bronx Science,Elshaar & Potti,1343.38,50.0,100.0,,
-628,Hawken,Honda & Kislyansky,1343.3,50.0,50.0,,
-629,Fairmont Prep,Kim & Li,1343.16,66.67,33.33,,
-630,Winchester,Bernstein & Zhang,1342.9,25.0,100.0,,
-631,Campbell Hall,Belanoff & Hoque,1342.89,57.14,40.0,,
-632,Paul J. Hagerty,Khartabil & Shah,1340.88,0.0,66.67,0.0,
-633,St Paul Academy and Summit,Gao & Halloran,1340.38,50.0,50.0,,
-634,Bergen,Conrad & Peacock,1340.26,66.67,33.33,,
-635,La Salle College Prep,Avery & Mottaghipour,1339.77,50.0,,,
-636,Coppell,Chanda & Vanga,1339.47,0.0,60.0,,
-637,Cranbrook,Jain & Kumbar,1338.91,50.0,,,
-638,Thomas Edison EnergySmart Charter,Annamalai & Desai,1337.73,50.0,,,
-639,Nueva,Angspatt & Yang,1337.62,50.0,,,
-640,Plano West,Cheng & Yu,1336.69,33.33,66.67,,
-641,Flintridge Prep,Ochoa & Robinson,1336.35,60.0,30.0,,50.0
-642,Ransom Everglades,Sirinyan & Veloso,1335.7,50.0,40.0,,
-643,Medina Senior,Campbell & Gallagher,1335.59,45.45,0.0,,
-644,Carmel,Mengale & Soliman,1334.79,50.0,66.67,0.0,
-645,Southlake Carroll,Chelluri & Tummala,1334.59,66.67,33.33,,
-646,Lambert,Baddela & Wang,1334.31,0.0,66.67,,
-647,Middleton,Subramanian & Wang,1333.85,60.0,0.0,,
-648,Cary Acad,Almony & Soldevila,1333.46,66.67,33.33,,
-649,Eden Prairie,Baroda & Deep,1333.45,100.0,25.0,,
-650,Lexington,Ali & Hu,1333.44,50.0,50.0,,
-651,McDowell,Davidson & Mohammed,1333.16,75.0,22.22,,
-652,James Madison,Rose & Yu,1332.89,100.0,40.0,,
-653,Ivy Bridge,Sahai & Tulluri,1332.8,0.0,50.0,,
-654,Acton-Boxborough,Garg & Tang,1332.56,33.33,66.67,,
-655,Harker,Vijay & Zhang,1332.45,66.67,33.33,,
-656,Hawken,Pishchik & Zhou,1331.8,50.0,50.0,,
-657,Leland,Dubey & Qamar,1330.9,50.0,50.0,,
-658,Success Academy HSLA-MANHATTAN,Almanzar & Innes,1328.96,37.5,50.0,,
-659,Bellaire,Chen & Lavi,1327.54,44.44,47.06,,0.0
-660,Cranbrook,Modi & Swami,1327.37,,50.0,,
-661,BASIS Scottsdale,Nagpal & Nagpal,1326.95,30.0,47.62,,
-662,Millburn,Patkar & Tiwari,1326.56,100.0,25.0,,
-663,Delbarton,Caravello & Kapp,1326.32,33.33,33.33,,
-664,McLean,Names TBA,1326.28,,,,
-665,Palm Beach Independent,Kuturu & Lee,1326.28,,,,
-666,BASIS Shavano,Liu & Mallikarjun,1326.28,,,,
-667,Basis Scottsdale Independent,Batra & Varada,1326.28,,,,
-668,Acton-Boxborough,Shukla & Vokkarane,1325.38,33.33,50.0,,
-669,West Windsor Plainsboro South,Raut & Walia,1322.03,38.46,50.0,0.0,
-670,College Prep,Yearns & Youman,1321.85,0.0,75.0,,
-671,Flintridge Prep,Chung & Ding,1321.18,50.0,50.0,,
-672,Strake Jesuit College Prep,Ibe & Vigil,1321.17,50.0,50.0,,
-673,Able2Shine,Mao & Wang,1320.38,40.0,100.0,,
-674,Newton South,Paltrowitz & Xiong,1320.14,,50.0,,
-675,Nova 42,Yaokasin & Yoo,1319.65,0.0,75.0,,
-676,Edina,Allocco & Gotte,1318.88,71.43,20.0,,
-677,Bridgewater Raritan,Dutta & Mahajan,1318.24,33.33,66.67,,
-678,Wheatley,Cai & Wong,1317.62,33.33,66.67,,
-679,Blake,Silva & Zhang,1317.36,0.0,75.0,,
-680,Horace Mann,Bowers-Poulad & Youm,1316.59,42.86,60.0,,
-681,Walton HS Independent,MacColl & Shin,1316.28,0.0,100.0,,
-682,Acton-Boxborough,Acton-Boxborough SV,1315.98,100.0,50.0,,
-683,Newton South,Castillo & Lin,1315.06,,50.0,,
-684,Sharon,Kulkarni & Mittal,1314.43,50.0,0.0,,
-685,Denver East,Abrams & Bograd,1314.3,60.0,0.0,,
-686,George Washington,Bellamy & Berman,1312.54,60.0,0.0,,
-687,Harker,Ganesh & Yu,1312.19,36.36,71.43,,
-688,Mission Vista,Aardappel & Hubbard,1311.49,50.0,50.0,,0.0
-689,CR North,Acereda & Patel,1311.44,,50.0,,0.0
-690,Byram Hills,Bobra & Tardieu,1310.7,,52.94,,
-691,Bronx Science,Hia & Nu,1309.41,100.0,0.0,,
-692,Strath Haven,Singh & Zhu,1307.68,,60.0,,
-693,Westwood,Karthik & Kim,1307.19,44.44,44.44,,
-694,Homewood-Flossmoor,Dickey & Gaskin,1305.25,75.0,0.0,,
-695,Gulf Breeze,Mahoney & Zimmern,1304.89,40.0,100.0,0.0,
-696,Pingry,Lvoff & Vaidyanathan,1304.38,50.0,36.36,,
-697,Homewood-Flossmoor,Bowie & Cherry,1304.21,50.0,,,
-698,Vel Phillips Memorial,Arianathan & Dasgupta,1304.03,0.0,60.0,,
-699,Honor,Ekbote & Jhunjhunwala,1303.87,50.0,50.0,,
-700,Premier Independent,Biju & Khandelwal,1303.74,60.0,0.0,,
-701,Ivy Bridge,Imaya Kumar & Kukkadapu,1301.22,0.0,60.0,,
-702,Durham,Del Gaizo & Gao,1300.25,37.5,50.0,,
-703,McLean,Studart & Wibowo,1300.19,50.0,50.0,,
-704,Berkeley Carroll,Hirsch & Lieber,1299.58,50.0,60.0,,
-705,Packer Collegiate Institute,Arnaiz & Holmes,1299.21,50.0,0.0,,
-706,Cary Acad,Balsley & Pant,1297.96,33.33,66.67,,
-707,Hunter,Benga & Kothari,1297.65,25.0,50.0,,
-708,Equality Independent,Chamarthi & Lagudu,1297.47,50.0,25.0,,
-709,Denver East,Staff & Williams,1297.29,50.0,50.0,,
-710,Hoover,De Freitas & Firestone,1296.83,50.0,33.33,,
-711,Westlake,Klem & Venkat,1296.49,66.67,14.29,,
-712,Southlake Carroll,Gupta & Mugilan,1295.54,,50.0,,
-713,Westview,Liang & Zhou,1295.08,50.0,50.0,,
-714,Equality Independent,Indlamuri & Varada,1294.76,60.0,0.0,,
-715,Fairmont Prep,Ghaeli & Shen,1294.62,42.86,40.0,,
-716,Mountain House,Kandula & Sapkal,1293.63,50.0,,,
-717,Midtown,Chekanow & Hyken,1293.49,0.0,100.0,,
-718,West Windsor Plainsboro South,Hegde & Makkar,1292.45,50.0,50.0,,
-719,Fort Atkinson,Guerra & Yin,1291.7,0.0,55.56,,
-720,Syosset,Raza & Wang,1291.44,0.0,100.0,,
-721,Summit,Karotki & Levington,1291.15,60.0,42.86,,
-722,Fairmont Prep,Lu & Zraiqat,1290.52,0.0,60.0,,
-723,Bergen,Sohn & Xu,1289.38,60.0,0.0,,
-724,Canyon Crest,Hu & Kong,1289.16,50.0,38.46,,
-725,Los Altos,Los Altos BJ,1288.96,,50.0,,
-726,Los Altos,Lee & Zhang,1287.68,50.0,50.0,,
-727,Bellarmine College Prep,Joshi & Mitra,1287.36,50.0,50.0,,
-728,Robinson,Barna & Madabhushanam,1286.9,33.33,66.67,,
-729,Harker,Kong & Zhao,1286.88,25.0,100.0,,
-730,Dowling Catholic,Gilloley & Nielsen,1286.68,30.0,33.33,,
-731,Phillipsburg,DiMarcello & Ford,1286.62,33.33,66.67,,
-732,American Heritage Broward,Cheng & Shin,1285.6,66.67,0.0,,
-733,Scarsdale,Ding & Papazoglu,1285.1,25.0,50.0,,
-734,Horace Mann,Cheng & Osterman,1285.02,60.0,0.0,,
-735,ModernBrain,Kim & Sachdeva,1283.73,42.86,40.0,,
-736,Fairmont Prep,Milik & To,1283.41,50.0,16.67,,
-737,Bronx Science,Boughal & Mamgain,1283.32,33.33,60.0,,
-738,Canyon Crest,Agrawal & Mehringer,1283.05,50.0,16.67,,
-739,Oakwood,Finkelstein & Goldsmith,1282.82,66.67,33.33,,
-740,Lexington,Gudipati & Mishchenko,1282.63,60.0,0.0,,
-741,Able2Shine,Ballon & Zhang,1281.63,50.0,50.0,,
-742,Niles West,Kretsos & Schaefer-Feldman,1279.78,0.0,100.0,,
-743,Madison West,Auman & Sydnor,1279.65,40.0,100.0,,
-744,San Marino,Chwang & Wang,1279.59,50.0,42.86,,0.0
-745,Ridge,Doshi & Zhang,1279.06,50.0,40.0,,
-746,CR North,Acereda & Sinha,1278.99,40.0,,,
-747,Harker,Georgiev & Zhang,1278.0,33.33,66.67,,
-748,Fairmont Prep,Chen & Sidhu,1277.2,60.0,0.0,,
-749,Lassiter,Aramburu Ibarra & Lukens,1276.83,28.57,50.0,,
-750,Midwood,Hendrix & Klepikov,1275.91,37.5,50.0,,
-751,Westwood,Gupta & Iyer,1275.7,22.22,71.43,,
-752,Riverwood International Charter,Gonzales & Owens,1273.74,50.0,50.0,,
-753,Cranbrook,Chen & Gao,1272.63,25.0,100.0,,
-754,Hudson,Cho & Zhu,1271.83,100.0,33.33,,
-755,Harker,Petrova & Pramod,1270.15,71.43,0.0,,
-756,Ivy,Dahiya & Karthik,1269.06,0.0,60.0,,
-757,ModernBrain,Huang & Lu,1269.04,60.0,0.0,,
-758,Harker,Goel & Lin,1268.58,50.0,50.0,,
-759,Bronx Science,Hia & Mahase,1268.5,50.0,66.67,,
-760,Loyola,Gonzalez & Karadkar,1268.27,50.0,50.0,,
-761,Grace Church,Levy & Owens,1267.85,50.0,33.33,,
-762,Marvin Ridge,Downey & Srinivasa,1267.8,50.0,,,
-763,National Debate Club (NDC),Ganesh & Huh,1267.08,100.0,25.0,,
-764,Homewood-Flossmoor,McEowen & Robinson,1266.84,100.0,25.0,,
-765,Bergen,Dave & Yuan,1266.65,100.0,25.0,,
-766,Windward,Goldberg & Guo,1266.01,0.0,60.0,,
-767,Strake Jesuit College Prep,Chen & Choi,1265.82,37.5,50.0,,
-768,Brooklyn Technical,Alperin & Sharma,1264.98,33.33,33.33,,
-769,Livingston,Guan & Ko,1264.63,28.57,50.0,,
-770,Cranbrook,Du & Ezhil,1264.17,45.45,16.67,,
-771,Oxbridge,Macias & Shrikhande,1264.14,50.0,50.0,,
-772,Westview,Khan & Zhang,1263.67,25.0,100.0,,
-773,Iowa City West,Abudagga & Dudeja,1263.62,60.0,0.0,,
-774,James Madison,Bang & Tomasino,1262.91,40.0,100.0,,
-775,National Debate Club (NDC),Ge & Ma,1262.7,66.67,33.33,,
-776,Sharon,Pabba & Rajaguru,1262.65,100.0,40.0,,
-777,Honor,Oh & Raichura,1262.64,33.33,50.0,,
-778,Millburn,Kuo & Patkar,1262.43,25.0,100.0,,
-779,Potomac,Kulkin & Locke,1260.87,66.67,0.0,,
-780,Vel Phillips Memorial,Arianathan & Sadnoor,1259.67,100.0,33.33,,
-781,Bronx Science,Lowell & Treinkman,1259.3,43.75,35.71,,
-782,Archbishop Mitty,Cheng & Dolgunov,1258.3,33.33,66.67,,
-783,North Allegheny,Bharaneedharan & Durisheti,1257.08,0.0,50.0,,
-784,Colony,Harb & Tiwari,1255.32,50.0,50.0,,
-785,Horace Mann,Chang & Sun,1255.1,50.0,25.0,,
-786,Bethesda Chevy Chase,Ange & Cruz,1255.08,25.0,100.0,0.0,
-787,Newton South,Deshmukh & Lu,1254.7,25.0,50.0,,
-788,Taipei American,Chen & Yang,1253.67,50.0,20.0,,
-789,Cypress Bay,Chittiprol & Pham,1252.67,60.0,0.0,,
-790,Scarsdale,Scarsdale AW,1251.04,50.0,,,
-791,Robinson,Baker & Panos,1249.63,42.86,60.0,,
-792,Denver East,Cavens & Mohare,1249.43,50.0,50.0,,
-793,American Heritage Broward,Arora & Muhunthan,1249.31,33.33,66.67,,
-794,Ransom Everglades,Barrington & Chinoy,1249.13,0.0,40.0,,
-795,Stuyvesant,Wei & Wei,1248.35,25.0,50.0,,
-796,Durham,Gao & Nanzer,1248.23,40.0,0.0,,
-797,Eden Prairie,Jain & Khatri,1248.02,100.0,40.0,,
-798,BASIS Peoria,Mishra & Nguyen,1247.9,66.67,33.33,,
-799,Mountain View,Zhou & Zhou,1247.39,22.22,55.56,,
-800,Fairmont Prep,Li & Wang,1247.03,75.0,0.0,,
-801,Byram Hills,Galperin & Weil,1245.95,0.0,50.0,,
-802,Mt.Carmel,Brackman & Namjoshi,1245.74,33.33,66.67,,
-803,American,Maram & Pathuri,1245.72,66.67,33.33,,
-804,Cranbrook,Chen & Kumbar,1245.39,50.0,25.0,,
-805,Bronx Science,Deng & Lim,1245.33,0.0,50.0,,
-806,Mission San Jose,Chokshi & Lu,1244.76,75.0,0.0,,
-807,Cooper City,Meadows & Petrova-Woodard,1244.24,,50.0,,
-808,Hopkinton,Amigud & Mathur,1244.05,33.33,50.0,,
-809,Cranbrook,Raheja & Yu,1243.69,20.0,57.14,0.0,
-810,Taipei American,Ma & Shih,1242.9,33.33,50.0,,
-811,Milpitas,Mathur & Pradhan,1242.43,60.0,28.57,,
-812,Success Academy HSLA-MANHATTAN,Allison & Iqra,1242.29,41.18,0.0,,
-813,Chapel Hill,Simmons & Smith,1242.22,50.0,,,
-814,American Heritage Palm Beach,Pasupuleti & Patel,1241.6,50.0,50.0,,
-815,Lambert Independent,Kukkadapu & Kumar,1241.31,50.0,50.0,,
-816,McLean,Vazquez & Wibowo,1241.29,25.0,50.0,,
-817,Lexington,Krishna & Liu,1241.05,33.33,33.33,,
-818,Eagan,Francis & Nguyen,1240.56,33.33,44.44,,
-819,Equality Independent,Kancharla & Verma,1240.47,0.0,75.0,,
-820,Cranbrook,DiPiero & You,1240.34,100.0,25.0,,
-821,Carnegie Vanguard,Hassan & Paul,1239.61,0.0,60.0,,
-822,Eden Prairie,Baroda & Challa,1239.2,50.0,50.0,,
-823,Potomac,Gabr & Johnsen,1238.65,0.0,75.0,,
-824,Centennial HS (MD),Ahirrao & Walvekar,1238.32,33.33,66.67,,
-825,Palm Harbor,Keleny & Sherrell,1237.77,25.0,50.0,,
-826,Collegiate,Srivastava & Swinton,1236.95,0.0,75.0,,
-827,Able2Shine,Jiang & Zhou,1236.76,50.0,50.0,,
-828,New Horizons,Carmona & Lugo,1236.58,40.0,100.0,,
-829,West Windsor Plainsboro South,Chandani & Mor,1236.32,22.22,66.67,,
-830,Sharon,Gorumuchu & Mehta,1236.02,,50.0,,
-831,Cary Acad,Bezuayehu & Soldevila,1235.82,,50.0,,
-832,Fairview,Harrington & Sharma,1235.39,50.0,50.0,,
-833,Delta,Hickson & Whitaker,1235.12,40.0,,,
-834,Pingry,Cole-Boksner & Diao,1235.05,33.33,33.33,,
-835,Potomac,Harmeling & Vilensky,1234.83,0.0,50.0,,
-836,Scarsdale,Andrade & Wang,1234.65,30.0,100.0,,
-837,Midtown,Goldman & Hyken,1234.54,50.0,0.0,,
-838,Edina,Ge & Ma,1232.67,20.0,57.14,,
-839,Bronx Science,Dhekne & Namgyal,1232.64,25.0,42.86,,
-840,Milpitas,Lo & Mathur,1231.38,100.0,25.0,,
-841,Lexington,Basu & Ustun,1231.23,16.67,66.67,,
-842,Carnegie Vanguard,Yu & Zhu,1230.72,60.0,0.0,,0.0
-843,Prism Independent,Lu & Zhang,1228.49,25.0,50.0,,
-844,Canyon Crest,Kanike & Pae,1227.55,0.0,75.0,,
-845,BASIS Peoria,Anoop & Nguyen,1227.5,33.33,0.0,,
-846,Palo Alto,Lee & Liao,1226.87,50.0,50.0,,
-847,National Debate Club (NDC),Chan & Ganesh,1226.02,50.0,25.0,,
-848,Milpitas,Mathur & Sana,1224.83,0.0,66.67,,
-849,Cupertino,Jain & Palanisamy Mythili,1223.87,33.33,33.33,,
-850,Trinity,Gupta & Verdonck,1221.88,36.36,0.0,,
-851,Ivy,Ahilan & Anand,1221.5,0.0,60.0,,
-852,Bellarmine College Prep,Bhatia & Jilani,1220.49,33.33,33.33,,
-853,Golden State,Jain & Surla,1220.38,28.57,60.0,,
-854,Lexington,Chen & Kim,1218.86,33.33,0.0,,
-855,Marru Muralidhara Independent,Marru & Muralidhara Independent,1218.31,50.0,25.0,,
-856,Potomac,Tsai & Wang,1217.16,25.0,50.0,,
-857,North Allegheny,Birnbaum & Liu,1217.01,40.0,42.86,,
-858,Emerald,Metha & Verma,1215.92,50.0,25.0,,
-859,James Bowie,Bhattacharya & Chavez,1215.29,25.0,50.0,,
-860,Carrollton,Neill & Walker,1214.9,33.33,66.67,,
-861,Germantown Friends,Park & Zhong,1214.11,25.0,100.0,,
-862,Sharon,Enlow & Kaul,1213.03,28.57,60.0,,
-863,Arlington,Monnin-Browder & Seshadri,1212.95,50.0,0.0,,
-864,Langley,Pan & Radhakrishnani,1212.92,20.0,100.0,,
-865,Hunter,Finnie-Myers & Prasad,1212.86,27.27,57.14,,
-866,MSTW Independent,Amin & Srivastava,1212.55,50.0,33.33,,
-867,Hudson,Marangoni & Moore,1211.04,0.0,60.0,,
-868,Montgomery Blair,Li & Mane,1210.39,33.33,,,
-869,Trinity,Guan & Li,1210.26,33.33,,,
-870,Cary Acad,Chen & Liu,1209.94,100.0,25.0,,
-871,Manchester Essex,Kerivan & Renehan,1209.56,66.67,0.0,,
-872,Harker,Reddy & Vailaya,1208.78,80.0,14.29,,
-873,Los Altos,Desai & Ding,1208.14,66.67,33.33,,
-874,Los Altos,Abastillas & Zhou,1207.52,25.0,50.0,,
-875,Taipei American,Lin & Shih,1207.52,33.33,0.0,,
-876,Olympic Heights,Cohen & Fineman,1207.33,33.33,66.67,,
-877,Harker,Ryu & Saksena,1207.16,42.86,45.45,,
-878,Quarry Lane,Eragamreddy & Patel,1206.57,20.0,100.0,,
-879,Westlake,Dunn & Miller-Payne,1206.5,0.0,50.0,,
-880,St Mary's Dominican,Johnston & Strickland,1204.59,25.0,100.0,,
-881,East Ridge,Choudhary & Mahajan,1204.38,0.0,66.67,,
-882,Harker,Ding & Wang,1204.27,50.0,0.0,,
-883,ModernBrain,Synn & Wang,1201.65,16.67,57.14,,0.0
-884,Mountain Brook,Doobrow & Williams,1201.26,33.33,33.33,,
-885,Lambert,Patil & Verma,1200.76,50.0,0.0,,
-886,New Horizons,Creque & Pena,1199.74,0.0,66.67,,
-887,Horace Mann,Osterman & Ramos,1199.4,0.0,100.0,,
-888,Vista Del Lago,Cheruku & Rajeev,1199.22,37.5,25.0,,
-889,West Windsor Plainsboro South,Khemka & Makkar,1198.79,0.0,60.0,,
-890,Mira Mesa,Bishnu & Nguyen,1196.78,28.57,50.0,,
-891,Wayzata,Hurali & Laxmana,1196.37,20.0,100.0,,
-892,Byram Hills,Shah & Wilt Peterson,1196.22,25.0,33.33,,
-893,Park City,Fellow & Kuck,1196.21,,50.0,,
-894,Lynbrook,Li & Xiong,1196.18,20.0,,,
-895,Collegiate,Palmer & Xu,1195.76,100.0,0.0,,
-896,Brookfield East,Channashetti & Singh,1194.42,25.0,100.0,,
-897,Honor,Jhunjhunwala & Kaur,1194.16,0.0,50.0,,
-898,Belen Jesuit Prep,Biggs & Rhodes,1194.14,0.0,60.0,,
-899,Brooklyn Technical,Banner & Sauer,1191.62,28.57,40.0,,
-900,Strake Jesuit College Prep,Huang & Shi,1191.25,,40.0,,
-901,Edina,Menning & Wu,1191.03,33.33,66.67,,
-902,Northwood,Kim & Raina,1189.87,25.0,100.0,,
-903,Millburn,Patkar & Shivank,1189.49,100.0,25.0,,
-904,Pittsburgh Central Catholic,Broderick & Wheeler,1189.47,33.33,33.33,,
-905,Palo Alto,Hua & Xu,1188.74,16.67,60.0,,
-906,Math and Science,Chunduri & Daniel,1188.59,0.0,40.0,,
-907,Madison West,Gresch & Sydnor,1188.49,33.33,33.33,,
-908,Success Academy HSLA-MANHATTAN,Omer & Rabinovich,1188.3,16.67,41.67,,
-909,Mountain House,Pandey & Suresh,1188.17,75.0,0.0,,
-910,Byram Hills,Abbaspour & Contreras,1187.94,0.0,50.0,,
-911,Friendship Independent,Parker & Rigsby,1187.6,0.0,50.0,,
-912,Eagan,Ahmed & Koudelka,1187.23,0.0,42.86,,
-913,Cambridge,Wen & Xu,1186.78,33.33,66.67,,
-914,Cary Acad,Chuang & Wang,1186.16,,50.0,,
-915,Lexington,Ali & Wang,1185.71,50.0,25.0,,
-916,Seven Lakes,Falck & Manish,1185.64,40.0,0.0,,
-917,Princeton Independent,Fan & Ren,1183.58,42.86,20.0,,
-918,Nueva,Cai & Cai,1183.47,25.0,46.15,,
-919,Bronx Science,Hur & Zhou,1183.36,44.44,37.5,,
-920,Cranbrook,Ahn & Jain,1182.78,75.0,0.0,,
-921,Maret,Armstrong & Don,1180.88,50.0,25.0,,
-922,Mission San Jose,Parikh & Sharma,1179.49,,33.33,,
-923,Oxford,Milinovich & Parsons,1179.43,0.0,50.0,,
-924,VDA - Vancouver,Huang & Wang,1179.43,25.0,0.0,,
-925,Belen Jesuit Prep,Garces & Gonzalez,1179.39,50.0,33.33,,
-926,Sharon,Saha & Shetty,1179.16,66.67,33.33,,
-927,Ardrey Kell,Fenn & Sachdeva,1178.75,100.0,25.0,,
-928,Chaminade,Franzke & Gustavson,1178.5,50.0,33.33,,
-929,Westwood,Anadil & Kumar,1178.33,33.33,33.33,,
-930,Helix Charter,Lara & Reams,1177.8,,50.0,,
-931,ModernBrain,Hu & Zhou,1176.89,33.33,33.33,,
-932,Pingry,Diao & Liu,1176.85,50.0,0.0,,
-933,Brearley,Lane & Yeh,1176.66,30.77,36.36,,
-934,Byram Hills,Bobra & Shevde,1173.6,25.0,50.0,,
-935,Plano Senior,Logozzo & Stall,1173.16,40.0,0.0,,
-936,ModernBrain,Huang & Tian,1172.84,33.33,66.67,,
-937,Archbishop Mitty,Bose & Lai,1172.4,,33.33,,
-938,Valley Christian,Qi & Vu,1172.35,0.0,40.0,,
-939,Plano East,Arunkumar & Thai,1172.0,66.67,0.0,,
-940,Milpitas,Bagui & Jain,1171.08,25.0,37.5,,
-941,Acton-Boxborough,Bajwa & Prabhakar,1169.65,16.67,45.45,,
-942,Maret,Gordon & Lentz,1169.57,0.0,40.0,,
-943,Bellarmine College Prep,Bhatia & Khurana,1169.47,0.0,66.67,,
-944,Trinity,Cardoza & Wright,1167.96,25.0,100.0,,
-945,Arlington,Chen & Seshadri,1167.65,33.33,33.33,,
-946,Jordan,Chawla & Jahingir,1166.28,25.0,50.0,,
-947,Lake Travis,Kovvuri & More,1165.96,50.0,0.0,,
-948,Byram Hills,Contreras & Gish,1165.88,0.0,100.0,,
-949,OES,Kim & Kim,1165.8,0.0,60.0,,
-950,Cranbrook,Du & Guo,1165.28,50.0,0.0,,
-951,JPG,Braquet & Fuselier,1164.84,50.0,0.0,,
-952,JR Masterman,Seiferheld & Sieber,1164.1,50.0,33.33,,
-953,Blake,Munankarmy & Smith,1163.76,40.0,0.0,,
-954,Eagan,Khan & Patel,1163.32,50.0,30.0,,
-955,Grand Oaks,Zientek & Zientek,1163.26,33.33,33.33,,
-956,Jasper,Li & Zhang,1162.84,33.33,,,
-957,Deer Creek,Hoang & Jin,1162.65,40.0,0.0,,
-958,NS Independent,Castillo & Singh,1161.99,20.0,100.0,,
-959,Nightingale Bamford,Byalik & Sack,1161.51,25.0,50.0,,
-960,Ivy,Cho & Wajeehuddin,1161.5,,33.33,,
-961,Willow,Cooper & Vukelic,1161.38,0.0,75.0,,
-962,Durham,De Posson De Wanfercee & Gao,1160.6,0.0,50.0,,
-963,Jellyfish Independent,Cui & Fan,1159.97,0.0,100.0,,
-964,Flintridge Prep,Ding & Lavichant,1158.32,40.0,0.0,,
-965,Harbinger,Cao & Liu,1157.66,60.0,0.0,,
-966,Milpitas,Maurya & Nugroho,1157.3,33.33,33.33,,
-967,Belen Jesuit Prep,Cordero & Gonzalez,1156.95,0.0,50.0,,
-968,St Luke's,Bui & Potter,1156.9,40.0,0.0,,
-969,Dougherty Valley,Abraham & Hua,1156.57,40.0,0.0,,
-970,Brearley,Akhtar & Kim,1156.48,16.67,50.0,,
-971,American Heritage Palm Beach,Grover & Tudor-Pirvutoiu,1156.41,,33.33,,
-972,Fort Lauderdale,Contreras & Ferguson,1156.37,40.0,100.0,,
-973,Valley Christian,Handy & Xiong,1154.54,25.0,47.06,,
-974,James Logan,Lukose & Shah,1153.24,66.67,16.67,,
-975,Syosset,Gao & Wong,1152.96,33.33,16.67,,
-976,College Prep,Struyk & Yearns,1152.74,25.0,50.0,,
-977,Trinity,Boston & Li,1152.62,0.0,50.0,,
-978,San Marino,Alves & Moy,1152.1,25.0,50.0,,
-979,American,American DJ,1151.88,33.33,100.0,,
-980,Cabot,Gwynne & True,1151.76,,33.33,,
-981,Archbishop Rummel,Lacoste & Wagar,1151.66,0.0,50.0,,
-982,Broughton,Jordan & Sanburg,1151.56,30.0,33.33,,0.0
-983,Los Altos,Chan & Ing,1150.57,33.33,33.33,,
-984,Carlsbad,Dougherty & Sarris,1150.49,50.0,,,
-985,Cranbrook,Zhang & Zuo,1149.71,0.0,45.45,,
-986,Fairmont Prep,Chang & Tan,1149.55,0.0,60.0,,
-987,Southlake Carroll,Abbasi & Lingala,1149.07,0.0,40.0,,
-988,Lassiter,Lal & Lukens,1147.16,33.33,33.33,,
-989,Head-Royce,Reddy & Weiss,1144.94,40.0,0.0,,
-990,Westwood,Dasari & Deshpande,1144.66,0.0,50.0,,
-991,Bronx Science,Appelbaum & Moy,1143.81,33.33,33.33,,
-992,West Windsor Plainsboro South,Mehta & Mehta,1143.66,55.56,0.0,,
-993,Frazer,Kim & Kumar,1143.47,33.33,33.33,,
-994,Rowland Hall,Asad & Asad,1142.84,0.0,40.0,,
-995,Grace Church,Scurlock & Valazzi,1142.8,16.67,50.0,,
-996,Wayzata,Gupta & Mishra,1142.69,0.0,66.67,,
-997,Brother Rice,Dashnaw & Schalk,1142.67,0.0,66.67,,
-998,Mountain View,Shastry & Shastry,1142.12,25.0,100.0,,
-999,Saratoga,Pradhan & Wang,1141.18,16.67,50.0,,
-1000,JR Masterman,Miller & Seder,1140.71,0.0,40.0,,
-1001,Gunn,Das & Sherazi,1139.8,50.0,25.0,,
-1002,Bonita Vista,Clark & Finch,1139.62,0.0,75.0,,
-1003,Horace Mann,Chen & Lee,1138.87,16.67,40.0,,
-1004,Grace Church,Bayerd & Keller,1138.41,0.0,66.67,,
-1005,St Paul Academy and Summit,Ali & Jameel,1138.19,0.0,40.0,,
-1006,Arlington,Monnin-Browder & Shaikh,1137.92,100.0,20.0,,
-1007,Brentwood,Matheny & Yount,1137.73,0.0,40.0,,
-1008,Lexington,Gudipati & Kim,1137.65,0.0,66.67,,
-1009,Grand Oaks,Moreno & Sarker,1136.55,,33.33,,
-1010,Able2Shine,Mao & Zhou,1135.89,50.0,0.0,,
-1011,Lawrenceville,Chowdhery & Sun,1134.91,,33.33,,
-1012,Minnetonka,Kannan & Kannan,1134.44,20.0,42.86,,
-1013,BASIS Peoria,Chatterjee & Naik,1132.94,33.33,25.0,,
-1014,Fairmont Prep,Ho & Scott,1132.65,0.0,40.0,,
-1015,Collegiate,Frank & Srivastava,1132.43,0.0,66.67,,
-1016,Nightingale Bamford,Nightingale Bamford FY,1132.2,0.0,,,
-1017,Seoul Academy International School(kr),Han & Yoon,1132.2,33.33,33.33,,
-1018,Millard North,Pal & Swarna,1132.2,0.0,50.0,,
-1019,Willow,Joshi & Macleod,1131.33,0.0,50.0,,
-1020,Acton-Boxborough,Potluri & Sharma,1131.23,37.5,20.0,,
-1021,Bellarmine College Prep,Belligundu & Jiang,1129.53,44.44,0.0,,
-1022,Brooklyn Technical,Cenoble & Mochizuki,1128.69,33.33,33.33,,
-1023,Flintridge Prep,Lee & Wong,1128.46,33.33,0.0,,
-1024,Marvin Ridge,Andrade & Carroll,1127.51,33.33,,,
-1025,Oakwood,Chowdhury & Disney,1127.3,33.33,33.33,,
-1026,Edgewood,Bruce & McVicker,1126.52,33.33,37.5,,
-1027,Gunn,Jin & Sashikanth,1124.97,25.0,50.0,,
-1028,Jellyfish Independent,Lu & Nemani,1124.68,25.0,50.0,,
-1029,Mountain Brook,Long & Noel,1124.0,0.0,50.0,,
-1030,Hunter,Lin & Piao,1123.69,50.0,33.33,,
-1031,Lakeville North,Deepak & Mummidivarapu,1123.65,30.77,27.27,,
-1032,Sharon,Awasthi & Rai,1123.64,,33.33,,
-1033,Grace Church,Olley & Waddell-Rodriguez,1123.4,,33.33,,
-1034,Stockdale,Hernandez & Jiang,1123.19,25.0,50.0,,
-1035,St Luke's,Omodunbi & Van Riper,1122.98,0.0,50.0,,
-1036,Xavier,Eversley & Hoffman,1122.55,0.0,33.33,,
-1037,College Prep,Struyk & Zedlewski,1122.28,37.5,25.0,,
-1038,Grapevine,Limosnero & Mittal,1121.62,25.0,50.0,,
-1039,Delbarton,Kim & Massey,1121.39,0.0,33.33,,
-1040,Cranbrook,Yun & Zhang,1120.85,0.0,40.0,,
-1041,Cary Acad,Canes & Vainateya,1120.65,50.0,25.0,,
-1042,Oakwood,Khosla & Robin,1120.31,0.0,42.86,,
-1043,Lexington,Shah & Wang,1119.16,50.0,0.0,,
-1044,Summit,Karotki & Patel,1119.12,40.0,0.0,,
-1045,St Luke's,Bui & Grennan,1118.11,22.22,66.67,,
-1046,West Windsor Plainsboro South,Harish & Telang,1117.53,0.0,66.67,,
-1047,ModernBrain,Hong & Shen,1116.67,33.33,,,
-1048,St Paul Academy and Summit,Chen & Childs,1116.66,50.0,0.0,,
-1049,Cambridge,Glomsrud & Lewis,1116.16,0.0,60.0,,
-1050,Niles West,Fisher & Rahman,1115.59,0.0,40.0,,
-1051,James Logan,Advani & Juvekar,1115.09,0.0,33.33,,
-1052,Sequoyah,New & Range,1114.0,50.0,0.0,,
-1053,Willow,Foster & Lutz,1113.11,0.0,40.0,,
-1054,Delta,Pirela & Trevino,1113.08,0.0,66.67,,
-1055,L C Anderson,Doyle & Noes,1112.94,40.0,0.0,,
-1056,Byram Hills,Byram Hills DG,1112.9,,0.0,,
-1057,Albuquerque,Grandhe & Rounds,1112.86,0.0,66.67,,
-1058,Thomas Jefferson HSST Independent,Kim & Vuppala,1112.19,0.0,100.0,,
-1059,Middleton,Do & Jackman,1111.32,50.0,25.0,,
-1060,Harker,Ganesh & Lin,1111.19,0.0,50.0,,
-1061,Claremont,Barndt & Zhang,1110.59,50.0,0.0,,
-1062,Ridge,Pant & Piancazzo,1109.86,0.0,50.0,,
-1063,Bridgewater Raritan,Gaur & Roy,1109.7,33.33,,,
-1064,East Ridge,Johannsen & Odowa,1108.97,40.0,0.0,,
-1065,Collegiate,Finstad & Warner,1108.81,33.33,33.33,,
-1066,Taipei American,Kao & Wu,1108.0,20.0,100.0,,
-1067,Cranbrook,Chen & Wu,1107.2,33.33,33.33,,
-1068,Austin Peace,Imran & Zeidan,1107.19,20.0,,,
-1069,Nueva,Castillo & Lee,1106.83,28.57,40.0,,
-1070,Gabrielino,Li & Pistohl,1106.8,100.0,0.0,,
-1071,George,Yao & Yoder,1105.64,66.67,0.0,,
-1072,Townsend Harris,Medage & Pavone,1105.52,66.67,0.0,,
-1073,Lakeville North,Dampanaboyina & Usmani,1105.26,33.33,33.33,,
-1074,Flintridge Prep,Harris & Lyu,1104.85,0.0,50.0,,
-1075,Levine Middle,Biswas & Pang,1104.66,25.0,50.0,,
-1076,San Marino,Cheung & Wang,1104.41,50.0,25.0,,
-1077,Wayzata,Fatima & Singh,1103.88,0.0,40.0,,
-1078,Rancho Bernardo,Mascayano & Mhaske,1103.86,40.0,0.0,,
-1079,Westview,Indlamuri & Kun,1103.65,33.33,,,
-1080,NYCUDL Dream,Hernandez & Tairov,1103.46,0.0,50.0,,
-1081,North Allegheny,Bharaneedharan & Goparapu,1102.66,25.0,50.0,,
-1082,Sharon,Hussain & Yarlagadda,1101.84,50.0,25.0,,
-1083,Byram Hills,Contreras & Weil,1101.4,66.67,0.0,,
-1084,FAU,Katkuri & Rahaman,1100.93,66.67,0.0,,
-1085,Lakeville North,Dampanaboyina & Madhan Kumar,1100.55,25.0,50.0,,
-1086,Browning,Jin & Vogel,1100.12,33.33,,,
-1087,Michael E. DeBakey,Manyam & Mohanty,1099.84,40.0,0.0,,
-1088,Wheatley,Bahl & Lee,1099.45,40.0,0.0,,
-1089,Midwood,Cheng & Zahid,1098.47,25.0,50.0,,
-1090,Leland,Bambawale & Mistry,1097.41,20.0,28.57,,
-1091,Wayzata,Fatima & Ward,1097.35,33.33,33.33,,
-1092,William Fremd,Loka & Malik,1097.05,0.0,40.0,,
-1093,Austin Peace,Karim-Ali & Sattar,1095.5,20.0,,,
-1094,Cary Acad,Bowles & Hong,1095.42,50.0,0.0,,
-1095,Conroe,Conroe Carbajal & Stinnett-Mccabe,1095.37,0.0,,,
-1096,Livingston,Jetty & Ramkumar,1094.15,40.0,33.33,,
-1097,Cranbrook,Juarez & Turner,1094.11,100.0,20.0,,
-1098,South Fork,Ensor & Lezza,1093.5,40.0,0.0,,
-1099,BASIS Phoenix,Bankar & Potnuru,1090.95,25.0,50.0,,
-1100,East Ridge,Kuanar & Nanda,1090.71,0.0,25.0,,
-1101,Claremont,Alex & Granillo,1090.66,25.0,50.0,,
-1102,Laguna Beach,Johnson & Yang,1090.25,50.0,0.0,,
-1103,BASIS Phoenix,Jain & Thakur,1089.65,50.0,0.0,,
-1104,Grace Church,Gomez & Silverstein,1088.33,66.67,0.0,,
-1105,Wheatley,Ginu & O'Malia,1088.28,66.67,0.0,,
-1106,American Heritage Broward,Chawla & Comess,1086.98,0.0,50.0,,
-1107,St Luke's,Grennan & Hill,1086.97,40.0,0.0,,
-1108,Montville,Panchal & Zhang,1086.96,50.0,0.0,,
-1109,Acton-Boxborough,Li & Sivasenthil,1086.71,33.33,26.67,,
-1110,Able2Shine,Hilker & Nguyen,1086.49,57.14,0.0,,
-1111,St Paul Academy and Summit,Narayan & Senaratna,1086.38,33.33,33.33,,
-1112,Townsend Harris,Lianos & Roth,1086.27,33.33,33.33,,
-1113,Bethesda Chevy Chase,Rashkin & Wade,1086.09,40.0,,,
-1114,Browning,Armstrong-Shakib & Jin,1086.08,,33.33,,
-1115,NAVI,Kim & Kim,1085.64,0.0,50.0,,
-1116,Leland,Chaudhary & Potnis,1083.56,33.33,,,
-1117,Brooklyn Technical,Kehrer & Zhang,1081.61,33.33,33.33,,
-1118,Dulles,Batta & Pera,1080.94,,33.33,,
-1119,Chapin,Joerg & Yi,1080.24,14.29,75.0,,
-1120,George Washington,Mukayess & Weyls,1080.02,0.0,50.0,,
-1121,Edina,Daggett & Wu,1079.96,0.0,50.0,,
-1122,Mission San Jose,Parasumanna & Waria,1079.59,44.44,25.0,,
-1123,Al-Hadi,Naqvi & Sadiq,1078.88,0.0,66.67,,
-1124,Chapin,Kleban & Xia,1078.83,50.0,0.0,,
-1125,Edgewood,Cox & Dishaw,1078.18,50.0,25.0,,
-1126,Austin Peace,Ali & Uddin,1078.1,50.0,0.0,,
-1127,Canyon Crest,Park & Tak,1077.8,20.0,42.86,,
-1128,Bethesda Chevy Chase,Barbero & Barbero,1077.51,33.33,50.0,,
-1129,College Prep,Alhamadsheh & Cao,1077.16,0.0,40.0,,
-1130,Quarry Lane,Agarwal & Dhoat,1075.79,25.0,0.0,,
-1131,Bishop Moore Catholic,Francis & Warren,1073.42,0.0,40.0,,
-1132,McDowell,Greenberg & Hussain,1072.94,0.0,40.0,,
-1133,Ivy Bridge,Nie & Xu,1071.54,50.0,25.0,,
-1134,Lexington,Kim & Pu,1071.43,25.0,50.0,,
-1135,Middleton,Thiam & Tsipotou,1070.56,33.33,33.33,,
-1136,Lexington,Dalmia & Khwaja,1070.12,22.22,40.0,,
-1137,New York State Independent,Goenka & Xiong,1070.03,20.0,100.0,,
-1138,West Windsor Plainsboro South,Jagtap & Makkar,1069.66,0.0,40.0,,
-1139,St Luke's,Massey & Potter,1069.65,0.0,40.0,,
-1140,Westwood,Kuntikanamata & Wu,1069.5,0.0,50.0,,
-1141,Wayzata,Narang & Vivekanandnan,1068.72,20.0,100.0,,
-1142,ModernBrain,Hong & Talos,1068.68,66.67,33.33,,
-1143,Northfield Mount Hermon,Northfield Mount Hermon CC,1068.44,0.0,,,
-1144,Harker,Ding & Qiao,1068.21,66.67,0.0,,
-1145,ModernBrain,Lee & Sachdeva,1067.82,0.0,50.0,,
-1146,Mission Vista,Asrilant & Nguyen,1067.74,33.33,,,
-1147,Dougherty Valley,Chatterjee & Yeung,1067.57,50.0,25.0,,
-1148,Cardinal Gibbons,Hott & Monaghan,1067.25,0.0,33.33,,
-1149,Cypress Bay,Gittelsohn & Sanchez,1067.04,33.33,,,
-1150,Seven Lakes,Capule & Manish,1066.64,0.0,40.0,,
-1151,South Fork,Ensor & Kaul,1066.1,0.0,50.0,,
-1152,Honor,Kim & Pham,1065.64,0.0,40.0,,
-1153,Los Altos,Chung & Khaunte,1065.43,0.0,50.0,,
-1154,Potomac,Bauer & DuFour,1065.26,50.0,0.0,,
-1155,Harker,Hu & Sancheti,1064.51,0.0,50.0,,
-1156,Cranbrook,Li & Wang,1064.19,28.57,27.27,,
-1157,St Augustine,Davis & Hamilton,1063.39,0.0,50.0,,
-1158,Marvin Ridge,Arora & Chithamur,1062.42,0.0,66.67,,
-1159,East Ridge,Janakiraman & KC,1061.15,33.33,33.33,,
-1160,Syosset,Farooq & Gill,1061.13,25.0,50.0,,
-1161,Westview,Arakawa & Kun,1061.06,20.0,100.0,,
-1162,Myers Park,Hankins & Lomeli,1059.93,0.0,40.0,,
-1163,St Paul Academy and Summit,Hatch & Itzkowitz,1059.32,25.0,50.0,,
-1164,Gettysburg Area,Hasis & Russell,1057.45,0.0,33.33,,
-1165,St Mary's Hall,Cho & Muhlig,1054.06,50.0,0.0,,
-1166,Thomas Edison EnergySmart Charter,Patel & Shah,1053.97,0.0,40.0,,
-1167,East Ridge,Kuanar & Namgung,1053.84,50.0,0.0,,
-1168,Hudson,Campbell & Nepal,1053.15,,0.0,,
-1169,Goog LeBobables,Andhe & Bharadwaj,1051.41,25.0,50.0,,
-1170,Dowling Catholic,Crockett & Walker,1049.9,0.0,66.67,,
-1171,Potomac,O'Connell & Yoo,1049.68,25.0,100.0,,
-1172,Hill,Barnes & Hu,1049.54,0.0,25.0,,
-1173,St.Albans Cathedral,Hart III & Pistilli,1049.5,66.67,0.0,,
-1174,Potomac,Sang & Wang,1048.66,0.0,33.33,,
-1175,Cranbrook,Gao & Guo,1048.56,33.33,0.0,,
-1176,Hunter,Bobulescu & Tarr,1048.32,30.0,50.0,,
-1177,ModernBrain,Chiu & Tak,1048.05,50.0,25.0,,
-1178,San Marino,Jen & Malmstadt,1047.54,33.33,33.33,,
-1179,Wayzata,Badenehal & Hurali,1046.34,33.33,,,
-1180,Los Altos,Gadh & Garg,1046.23,,33.33,,
-1181,Boca Raton,Pena-Wilson & Wade,1045.43,,0.0,,
-1182,Olympia,Gopaul & Kaur,1044.35,0.0,40.0,,
-1183,Seven Lakes,Balasubramanian & Thatola,1043.51,40.0,0.0,,
-1184,Blake,Munene & Zhang,1041.87,25.0,50.0,,
-1185,Speech and Debate India,Arambhan & Sule,1041.15,0.0,100.0,,
-1186,St Francis,Arora & Gupta,1040.77,42.86,20.0,,
-1187,Taipei American,Shen & Tee,1040.74,60.0,0.0,,
-1188,Campbell Hall,Hein-Martin & McCullers,1040.19,25.0,0.0,,
-1189,West Des Moines Valley,Landry & Wang,1040.15,50.0,25.0,,
-1190,Packer Collegiate Institute,Carrazza & Veksler,1039.82,33.33,16.67,,
-1191,Weston,Kim & Vance,1039.15,33.33,33.33,,
-1192,San Marino,Kim & Yao,1038.84,50.0,0.0,,
-1193,Mountain Brook,Druxman & Portera,1038.6,16.67,20.0,,
-1194,American Heritage Palm Beach,Bejinki & Pham,1038.57,33.33,0.0,,
-1195,ModernBrain,Hwang & Wei,1038.26,0.0,40.0,,
-1196,St Andrew's Episcopal,Ogburn & Sethi,1037.48,50.0,25.0,,
-1197,Ardrey Kell,Fenn & Sheth,1037.44,0.0,50.0,,
-1198,Mira Mesa,Hariram & Phung,1037.26,25.0,22.22,,
-1199,Bronx Science,Dugar & Patel,1037.24,0.0,33.33,,
-1200,VDA - Vancouver,Liang & Teng,1036.54,0.0,40.0,,
-1201,Colegio Menor,Albuja & Zamora,1036.32,40.0,0.0,,
-1202,Oakwood,Kurstin & Pathak,1036.16,20.0,100.0,,
-1203,Wayzata,Kannan & Potti,1035.36,0.0,50.0,,
-1204,Bronx Science,Chen & Sooriyakumar,1034.14,0.0,50.0,,
-1205,Westwood,Gong & Kumar,1033.9,25.0,40.0,,
-1206,Cranbrook,Gao & Kim,1032.48,0.0,40.0,,
-1207,St Luke's,Potter & Woodfork,1030.47,20.0,,,
-1208,Ardrey Kell,Pereira & Shivakumar,1029.75,0.0,40.0,,
-1209,Southlake Carroll,Iyer & Khandelwal,1029.6,0.0,33.33,,
-1210,Helix Charter,Covarrubias & Lasaath,1029.12,50.0,0.0,,
-1211,Math and Science,Gu & Kodali,1028.88,25.0,25.0,,
-1212,Harker,Iyer & Jain,1027.49,25.0,50.0,,
-1213,Los Altos,Balan & Lee,1027.39,33.33,33.33,,
-1214,East Mecklenburg,Jha & Sundaram,1027.19,0.0,50.0,,
-1215,Newton North,Newton North ZH,1027.1,50.0,0.0,,
-1216,Berkeley Carroll,Holz & Synesael,1026.46,0.0,50.0,,
-1217,Waring,Lorber Goodman & Ragalevsky,1024.7,0.0,50.0,,
-1218,Ballantyne Ridge,Biswas & Dhavalikar,1024.54,33.33,,,
-1219,Keystone,Bell & Sana,1024.43,0.0,50.0,,
-1220,Collegiate,Kahn & Kulman,1024.34,33.33,0.0,,
-1221,Bergen,Kathawala & Singh,1024.03,66.67,0.0,,
-1222,Westview,Han & Zhang,1023.99,50.0,0.0,,
-1223,Bellarmine College Prep,Belligundu & Liu,1023.65,30.0,0.0,,
-1224,Honor,Ko & Sharma,1022.25,66.67,0.0,,
-1225,Math and Science,Kesharwani & Thiegs,1021.13,50.0,22.22,,
-1226,Delta,St. Clair & Whitaker,1020.66,0.0,33.33,,
-1227,Dulles,Chippalthurty & Grover,1018.74,12.5,50.0,,
-1228,Bethesda Chevy Chase,Sterling & Tongberg,1018.02,0.0,50.0,,
-1229,Milpitas,Naing & Yin,1017.91,0.0,33.33,,
-1230,Madison West,Colbert & Gresch,1017.41,16.67,,,
-1231,Brooklyn Technical,Cenoble & Shoykhet,1017.26,20.0,100.0,,
-1232,Gunn,Llamas & Lo,1015.18,25.0,25.0,,
-1233,Claremont,Chae & Xie,1015.18,0.0,100.0,,
-1234,Byram Hills,Byram Hills WC,1014.26,,0.0,,
-1235,Olympia,Kaur & Niemas,1012.56,0.0,50.0,,
-1236,Loyola Blakefield,Kiyatkin & Taylor,1012.0,25.0,0.0,,
-1237,Seminole,Seminole LV,1010.7,,0.0,,
-1238,Emerald,Devnani & Satish,1008.65,25.0,22.22,,
-1239,Harker,Hu & Shen,1008.28,50.0,25.0,,
-1240,Winchester,Koeller & S,1008.24,0.0,25.0,,
-1241,Chaminade,Olson & Schwarz,1008.2,50.0,25.0,,
-1242,McLean,Sandhu & Vazquez,1007.76,25.0,0.0,,
-1243,Canyon Crest,Tulsi & Tulsi,1005.61,50.0,25.0,,
-1244,Bergen,Nanabolu & Patel,1005.53,0.0,50.0,,
-1245,James Logan,Batra & Bellakka,1005.44,0.0,40.0,,
-1246,Berkeley Carroll,Corkery & Trujillo,1005.08,25.0,0.0,,
-1247,Middleton,Middleton CS,1004.23,0.0,,,
-1248,Sophie B. Wright Institute Of Academic Excellence,Curtis & Smith,1003.24,50.0,0.0,,
-1249,Chelmsford,Pathak & Shah,1003.1,40.0,0.0,,
-1250,Winchester,Huang & Saha,1002.43,0.0,25.0,,
-1251,Austin Peace,Abu-Ghazaleh & Elessawy,1002.2,20.0,,,
-1252,Westwood,Kumar & Vudutalapally,1001.85,0.0,100.0,,
-1253,Bonita Vista,Mashburn & Mercado,999.79,50.0,25.0,,
-1254,James Bowie,Reagan Huckabee & Tia Verghese,999.67,0.0,0.0,,
-1255,Hunter,Bao & Piao,999.29,0.0,50.0,,
-1256,Lake Mary,Ahmar & Kuruvilla,994.65,0.0,33.33,,
-1257,Theodore Roosevelt,Koganti & Sorenson,994.57,25.0,0.0,,
-1258,Bronx Science,Benabdennour & Sarkissian,993.78,0.0,28.57,,
-1259,Carlsbad,Mangan & Neumann,992.06,33.33,33.33,,
-1260,Seven Lakes,Rajkumar & Roy,991.78,0.0,40.0,,
-1261,Lincoln-Sudbury,Karmacharya & Lin,991.09,50.0,0.0,,
-1262,McLean,Park & Wibowo,989.99,0.0,100.0,,
-1263,Nightingale Bamford,Finkelstein & Walkush,989.72,33.33,33.33,,
-1264,Midtown,Parssinen & Smearman,989.53,0.0,50.0,,
-1265,Austin Peace,Akkouh & Rizwan,989.32,25.0,50.0,,
-1266,St Luke's,Grady & Pavlatos,987.77,20.0,,,
-1267,Germantown Friends,Chen & Ding,986.91,0.0,25.0,,
-1268,Colegio Menor,RODRIGUEZ HOLGUIN & Sanchez,985.08,33.33,33.33,,
-1269,Frederick Douglass,Dright & Richardson,984.93,20.0,0.0,,
-1270,Mira Mesa,Baaten & Munshi,983.61,0.0,66.67,,
-1271,ModernBrain,Ji & Nian,982.69,33.33,33.33,,
-1272,Altamont,Shah & Vedre Kyanam,982.53,25.0,0.0,,
-1273,Montgomery Blair,Montgomery Blair LL,981.73,,0.0,,
-1274,Quarry Lane,Chaudhry & Gupta,981.4,0.0,50.0,,
-1275,Berkeley Carroll,Hirsch & Moody,979.23,20.0,0.0,,
-1276,Thomas Edison EnergySmart Charter,Salunke & Shinde,979.14,0.0,50.0,,
-1277,Westwood,Chen & Rodriguez,973.81,50.0,25.0,,
-1278,Mountain Brook,Brasher & Stiles,973.26,25.0,50.0,,
-1279,Chapin,Cattani & Waheed,973.25,20.0,,,
-1280,Math and Science,Ambo & Nasser,973.1,0.0,0.0,,
-1281,Medina Senior,Laurence & Nolan,972.41,20.0,0.0,,
-1282,Richard Montgomery,Richard Montgomery LD,971.88,0.0,25.0,,
-1283,Wayzata,Badenehal & Shawkat,969.57,25.0,0.0,,
-1284,Germantown Friends,Kim & Wailoo,968.92,16.67,,,
-1285,Blake,Munene & Pflaum,967.89,0.0,100.0,,
-1286,Dougherty Valley,Jambhekar & Muppala,965.28,33.33,,,
-1287,Loyola,Wilson & Yiu,964.47,0.0,50.0,,
-1288,Trinity,Chiang & Masella,963.4,0.0,0.0,,
-1289,Taipei American,Kuo & Zhong,958.02,25.0,0.0,,
-1290,Mountain View,Rinn & Schulz,957.34,25.0,25.0,,
-1291,Westview,Westview NM,956.42,0.0,,,
-1292,Sequoyah,Arriaga & Snook,955.54,0.0,25.0,,
-1293,Vel Phillips Memorial,Vel Phillips Memorial RM,955.44,,0.0,,
-1294,Jasper,Guo & Ong,954.68,25.0,0.0,,
-1295,Blake,Abdihalim & Aden,953.81,16.67,,,
-1296,LAMP,Aggarwal & Hurst,952.45,25.0,25.0,,
-1297,Cooper City,Cooper City BR,952.22,,0.0,,
-1298,Christopher Columbus,Menes & Sosa,950.89,18.18,15.38,,
-1299,Denver East,Farrell & Zabarsky,950.34,20.0,0.0,,
-1300,Madison West,Sachs & Van Wormer,949.84,0.0,25.0,,
-1301,Millard North,Li & Venkateswaran,948.27,33.33,0.0,,
-1302,Canyon Crest,Tak & Tulsi,947.58,16.67,,,
-1303,Math and Science,Balasubramaniam & Yang,946.9,20.0,0.0,,
-1304,Claremont,Barndt & Xie,945.14,20.0,0.0,,
-1305,Olympia,Gandhi & Nakhleh,945.02,0.0,40.0,,
-1306,Ardrey Kell,Kolichala & Sheth,944.98,0.0,20.0,,
-1307,Cranbrook,Ding & Li,944.71,50.0,10.0,,
-1308,CR North,DiCicco & Luce,944.2,0.0,100.0,,
-1309,Wayzata,Mercado & Reddy,942.62,14.29,25.0,,
-1310,Frazer,Dudas & Ramkrishnan,941.12,0.0,0.0,,
-1311,Packer Collegiate Institute,Germain & Hermann,940.57,16.67,20.0,,
-1312,Potomac,Amin & Pittman,940.14,0.0,25.0,,
-1313,Sequoyah,France & Khan,939.05,0.0,50.0,,
-1314,ModernBrain,Mackin & Yu,938.9,50.0,0.0,,
-1315,Granada Hills Charter,Park & Patel,938.64,0.0,40.0,,
-1316,Packer Collegiate Institute,Patel & Seegopaul,937.07,33.33,0.0,,
-1317,Nexus,Aly & Huynh,937.02,33.33,0.0,,
-1318,Mountain Brook,Adams & Flowers,936.29,0.0,33.33,,
-1319,Los Altos,Chen & Lin,935.91,16.67,,,
-1320,Hunter,Galiceanu & Wen,935.82,20.0,,,
-1321,Quarry Lane,Anantharaman & Lao,932.73,33.33,0.0,,
-1322,Potomac,Bulusu & Pan,931.72,33.33,0.0,,
-1323,Granada Hills Charter,Gujarathi & Patel,930.3,33.33,33.33,,
-1324,Flintridge Prep,Eitan & Ma,929.5,0.0,33.33,,
-1325,Princeton Independent,Srivastava & Wang,928.64,28.57,0.0,,
-1326,St Mary's Hall,Tamez & Trivedi,928.03,20.0,,,
-1327,Austin Peace,Elsayed & Nasr,927.75,0.0,100.0,,
-1328,Montgomery,Baker & Britt,926.6,20.0,0.0,,
-1329,Bethesda Chevy Chase,Forgotson & Phillips,923.76,0.0,100.0,,
-1330,Archbishop Mitty,Duvvuru & Karuppusami,923.76,50.0,0.0,,
-1331,Lawrenceville,Nilakantra & Willabus,922.49,25.0,0.0,,
-1332,Amador Valley Independent,Joenaidy & Nguyen,921.96,0.0,40.0,,
-1333,Cabot,Chambers & Culpepper,921.24,0.0,20.0,,
-1334,William Fremd,Ravi & Sajja,921.23,0.0,25.0,,
-1335,Langley,Conners & Kosandal,920.28,0.0,50.0,,
-1336,BASIS Scottsdale,Arbit & Gupta,919.59,50.0,0.0,,
-1337,Denver East,Donson & Fessler,919.12,33.33,33.33,,
-1338,Strath Haven,Henzel & Oblak,918.47,0.0,20.0,,
-1339,Medina Senior,Shimko & Sin Chhabra,916.91,,20.0,,
-1340,Cranbrook,Dong & Johnson,916.4,37.5,0.0,,
-1341,Colegio Menor,Izurieta & Yepez,915.48,33.33,0.0,,
-1342,Campbell Hall,Livingston & Salvatore,915.2,0.0,25.0,,
-1343,Coronado HS,Burton & Dehner,914.73,0.0,50.0,,
-1344,Our Lady of Good Counsel,Colter & Vilensky,914.68,0.0,33.33,,
-1345,Packer Collegiate Institute,Luft & Williams-Clarke,914.06,0.0,25.0,,
-1346,Fairmont Prep,Mao & Shen,912.88,0.0,33.33,,
-1347,Mountain Brook,Murphy & Pringle,911.84,0.0,33.33,,
-1348,Irvington,Kumari & Srivastava,911.65,0.0,50.0,,
-1349,George,Dai & Talapaneni,909.59,25.0,0.0,,
-1350,Math and Science,Ahmad & Tadesse,908.74,0.0,25.0,,
-1351,Montville,Lu & Nagapurkar,908.52,25.0,0.0,,
-1352,Ivy,Liu & Zhu,907.53,0.0,25.0,,
-1353,Sequoyah,Niemiec & Valentine,907.2,16.67,,,
-1354,Grand Oaks,Bettencourt & Quevedo,906.58,33.33,0.0,,
-1355,Jasper,Chadalawada & Sarkar,904.91,0.0,33.33,,
-1356,Lake Highland Prep,Gallan & Langton,904.42,0.0,25.0,,
-1357,Alliance,Singh & Tharakan,903.2,,33.33,,
-1358,Xaverian,Laletin & McGeary,901.72,50.0,0.0,,
-1359,Midwood,Fitenko & Khidirova,901.07,25.0,0.0,,
-1360,Columbus,Choo & Hunter,900.78,,16.67,,
-1361,Park City,Carlson & Ziegler,899.45,33.33,0.0,,
-1362,Oxbridge,Mason & Shrikhande,898.52,0.0,25.0,,
-1363,Mt.Carmel,López & Solomakos,898.25,0.0,50.0,,
-1364,Winston Churchill,Hill & Shuler,898.23,0.0,50.0,,
-1365,Bronx Science,Abeywickrama & Syrou,896.94,20.0,0.0,,
-1366,Lambert,Agarwal & Ganesh,896.13,0.0,33.33,,
-1367,Pittsburgh Central Catholic,Hunt & Setzler,895.23,20.0,0.0,,
-1368,Colegio Menor,Armstrong & Yunez,895.08,25.0,0.0,,
-1369,Bellarmine College Prep,Gokul & Ren,894.78,16.67,33.33,,
-1370,Alliance,Laiwalla & Sadhu,894.28,20.0,0.0,,
-1371,Coppell,Balaji & Gutta,893.66,50.0,0.0,,
-1372,ModernBrain,Hu & Synn,893.6,0.0,20.0,,
-1373,Phillipsburg,Archer & Deol,891.8,0.0,25.0,,
-1374,Mission San Jose,Agarwal & Ghosh,891.76,0.0,33.33,,
-1375,West Windsor Plainsboro South,Ajas & Khemka,891.49,33.33,0.0,,
-1376,Brooklyn Technical,Schwartzman & Zhang,890.61,25.0,0.0,,
-1377,Beaver,Faylor & Marshall,889.29,33.33,0.0,,
-1378,Cypress Bay,Malihot & Veron,889.16,33.33,0.0,,
-1379,Haverford,Kedikoglou & Lee,883.75,33.33,0.0,,
-1380,South Mecklenburg HS,Andrawis & Todd,883.03,20.0,0.0,,
-1381,Milpitas,Gandhi & Jain,881.87,14.29,20.0,,
-1382,Al-Hadi,Bukhari & Raji,881.82,25.0,0.0,,
-1383,Lake Travis,Bode & O'Shannessy,879.89,16.67,,,
-1384,Nightingale Bamford,Finkelstein & Ju,879.52,0.0,25.0,,
-1385,Sacramento-Country Day,Sacramento-Country Day PM,879.12,0.0,0.0,,
-1386,JPG,Grimley & Herpin,878.88,0.0,20.0,,
-1387,La Salle College Prep,Chen & Liu,873.53,0.0,33.33,,
-1388,Fort Atkinson,Crossman & Vu,873.2,0.0,25.0,,
-1389,Belen Jesuit Prep,Caballero & Cordero,870.76,0.0,25.0,,
-1390,Woodside,Brown & Lamberson,870.35,0.0,100.0,,
-1391,ModernBrain,Rupani & Zhi,866.28,0.0,20.0,,
-1392,Chapin,Grabowski-Shaikh & Paull,865.89,20.0,0.0,,
-1393,JR Masterman,Clinton & Zhao,863.4,25.0,0.0,,
-1394,West Des Moines Valley,Battani & Peterson,862.16,20.0,0.0,,
-1395,Episcopal HS - Houston Bellaire,Li & Yared,860.89,20.0,,,
-1396,New Horizons - Stgo,Valdez & Williams,858.74,0.0,33.33,,
-1397,Quarry Lane,Goel & Zhang,857.73,20.0,0.0,,
-1398,Chanhassen,Clark & Johnson,856.52,33.33,0.0,,
-1399,Germantown Friends,Kennedy & Kim,855.47,0.0,33.33,,
-1400,St Paul Academy and Summit,Messier & Parnell,855.4,16.67,,,
-1401,New York State Independent,New York State Independent CT,854.41,0.0,0.0,,
-1402,Jellyfish Independent,Cui & Song,854.0,0.0,28.57,,
-1403,Quarry Lane,Kim & Shivnani,853.43,33.33,0.0,,
-1404,Montgomery Blair,Escobar & Kim,851.54,20.0,0.0,,
-1405,ModernBrain,Dai & Gu,851.53,50.0,0.0,,
-1406,Dougherty Valley,Choi & Prashanth,851.02,0.0,20.0,,
-1407,Seven Lakes,Chamoli & Fan,849.37,33.33,0.0,,
-1408,Interlake,Kim & Ravi,849.08,0.0,0.0,,
-1409,Jordan,Chacon & Yerneni,848.75,20.0,,,
-1410,Clark,Chokshi & Narayanan,848.48,0.0,20.0,,
-1411,Quarry Lane,Nadkarni & Shen,846.14,16.67,,,
-1412,Fairmont Prep,Savdharia & Tanner,845.93,0.0,25.0,,
-1413,Winston Churchill,Costales & Holman,845.68,0.0,33.33,,
-1414,Harbinger,Li & Zhou,845.07,0.0,50.0,,
-1415,Cranbrook,Ding & Ouyang,843.78,33.33,0.0,,
-1416,Half Hollow Hills HS East,Lau & Mathew,838.86,0.0,25.0,,
-1417,Middleton,Groshkova & Sandeep,838.15,0.0,25.0,,
-1418,John F. Kennedy,Brooks & Espinoza Zavala,836.65,20.0,0.0,,
-1419,Palm Harbor,Keleny & Patel,836.54,50.0,0.0,,
-1420,Crestview,Sharp & Williams,832.08,0.0,50.0,,
-1421,Nightingale Bamford,Boateng & Rownd,831.53,0.0,20.0,,
-1422,Harker,Hu & Qiao,829.9,20.0,0.0,,
-1423,Xaverian,Ali & Rubano,828.2,0.0,20.0,,
-1424,Brooklyn Technical,Shoykhet & Wooley,828.15,0.0,100.0,,
-1425,James Logan,Kadri & Mendoza,826.55,0.0,25.0,,
-1426,Potomac,Hussain & Jafir,821.88,0.0,,,
-1427,Monta Vista,Gu & Liang,820.14,0.0,0.0,,
-1428,Hun,Bloch & Pan,819.98,0.0,0.0,,
-1429,Saratoga,Gupta & Lohani,818.1,0.0,25.0,,
-1430,La Salle College Prep,Liu & Thornton,818.1,0.0,33.33,,
-1431,Bonita Vista,Blanco Flores & Hoffman,816.56,20.0,0.0,,
-1432,Edina,Hassan & Sequeira,816.44,20.0,0.0,,
-1433,Northwood,Deshpande & Reddy,815.77,,16.67,,
-1434,Austin Peace,Aladwan & Khalil,815.14,0.0,33.33,,
-1435,Milpitas,Sakhalkar & Zhang,812.6,100.0,0.0,,
-1436,Willow,Ndiaye & Polin,810.03,0.0,25.0,,
-1437,Lakeville North,Mekala & Nayak,809.91,0.0,33.33,,
-1438,Bergen,Schafer & Sun,808.96,0.0,33.33,,
-1439,W B Ray,Mahmood & Tinana,808.23,0.0,0.0,,
-1440,BASIS Peoria,Mishra & Stephen,807.83,0.0,0.0,,
-1441,Milpitas,Do & Fong,807.13,0.0,50.0,,
-1442,Golden State,Syal & Thummati,805.43,14.29,0.0,,
-1443,Carlsbad,Bacariza & Sarris,804.43,25.0,0.0,,
-1444,Germantown Friends,Kennedy & Quiroz,803.94,0.0,25.0,,
-1445,BASIS Peoria,Nguyen & Singh,802.04,0.0,0.0,,
-1446,Needham,Borgos & Krishnan,799.54,50.0,0.0,,
-1447,Westlake,Chu & Melhiser,797.08,0.0,25.0,,
-1448,Clovis North,Dulai & Hegde,796.93,0.0,,,
-1449,Math and Science,Sharma & Swarnakari,793.88,0.0,0.0,,
-1450,University HS Charter,Morales & Pliego Hernandez,792.67,,16.67,,
-1451,St Paul Academy and Summit,Karmaliani & Smith,790.85,20.0,0.0,,
-1452,Frederick Douglass,Allen & White,785.92,0.0,0.0,,
-1453,William Fremd,Gudavalli & Kanchi,785.48,0.0,0.0,,
-1454,Potomac,Das & Lee,780.72,0.0,20.0,,
-1455,George,Horenstein & Stoltzfus-Dueck,777.77,0.0,0.0,,
-1456,Cypress Bay,Sayegh & Valdiviezo,776.06,0.0,25.0,,
-1457,Hopkinton,Hegde & Solipuram,772.1,0.0,0.0,,
-1458,Winchester,Li & Rahman,771.27,0.0,0.0,,
-1459,ADL,Maeng & Yen,770.49,0.0,25.0,,
-1460,New Horizons,Lee & Peña,770.02,0.0,0.0,,
-1461,Strath Haven,Henzel & Lynch,769.39,14.29,25.0,,
-1462,Niles North,Garcia & Salerno,767.52,0.0,,,
-1463,Cooper City,Cajiao & Taylor,766.49,0.0,0.0,,
-1464,Destrehan,Hayes & LaGrue,766.07,33.33,0.0,,
-1465,Sequoyah,Jackson & Vimaladhithan Sandhya,763.55,0.0,0.0,,
-1466,Byram Hills,Dantu & Ghelarducci,763.11,0.0,20.0,,
-1467,Alonso,Phan & Yuvaraj,758.81,0.0,0.0,,
-1468,Cuthbertson,Cielinski & Farace,757.16,0.0,0.0,,
-1469,Riverdale Country,Barker-Stewart & Luther,755.6,0.0,0.0,,
-1470,St Luke's,Biren & Klein,749.94,0.0,0.0,,
-1471,Campbell Hall,Bedrosian & Yu,745.88,0.0,20.0,,
-1472,Magnolia,Kotturi & Nupur,743.91,0.0,0.0,,
-1473,Northwood,Godse & Ramesh,735.95,0.0,0.0,,
-1474,Lake Highland Prep,Chaddah & Mchayleh,734.19,0.0,0.0,,
-1475,Duchesne Academy of the Sacred Heart,Parker & Wollin,733.41,0.0,0.0,,
-1476,Bronx Science,Anzum & Tanabe,731.23,0.0,0.0,,
-1477,Sequoyah,Ganeshan & Sajja,730.01,0.0,0.0,,
-1478,Theodore Roosevelt,Erwin & Raman,728.22,0.0,0.0,,
-1479,Coronado HS,Mensah-Baah & Taft,727.21,0.0,0.0,,
-1480,Claremont,Hu & Wang,723.33,0.0,,,
-1481,Southern Lehigh,Kupstas & Lolla,720.37,0.0,0.0,,
-1482,ModernBrain,Talos & Wu,713.7,16.67,0.0,,
-1483,Pennsbury,Hess & Johnson,710.44,0.0,0.0,,
-1484,Belen Jesuit Prep,Bertot & Biggs,708.39,20.0,0.0,,
-1485,Pennsbury,Panda & Patel,707.3,0.0,0.0,,
-1486,Math and Science,Duangphouxay & Sharma,704.31,0.0,0.0,,
-1487,University HS Charter,Carranza & QuaQue,696.71,0.0,0.0,,
-1488,Pennsbury,Choudry & Umar,691.66,0.0,0.0,,
-1489,Alonso,Lahrani & Panchadara,688.37,0.0,0.0,,
-1490,Oceanside,Perez & Ventura,683.85,0.0,0.0,,
-1491,West Windsor Plainsboro South,Ding & Jain,683.42,0.0,0.0,,
-1492,San Francisco,Davidson & Greenhouse,683.32,0.0,0.0,,
-1493,Ardrey Kell,Neema & Saraswatula,681.63,0.0,0.0,,
-1494,Middleton,Dang & Xu,679.76,0.0,0.0,,
-1495,Claremont,Gomez Salgado & Wang,668.48,0.0,0.0,,
-1496,Cranbrook,Lee & Wang,667.12,,0.0,,
-1497,KIPP East End,Garcia & Perez,662.92,0.0,0.0,,
-1498,Delta,Dunsing & Redlinger,662.32,0.0,0.0,,
-1499,Hun,Bitla & Longia,660.89,0.0,0.0,,
-1500,San Francisco,Lee & Schofield,660.12,0.0,0.0,,
-1501,Carnegie Vanguard,Madireddy & Vishnu,658.76,0.0,0.0,,
-1502,Claremont,Fang & Le,657.5,0.0,0.0,,
-1503,Wayzata,Asghar & Dhake,656.9,0.0,0.0,,
-1504,New Horizons - Stgo,Estrella & Rosello,654.28,0.0,0.0,,
-1505,Quarry Lane,Chen & Li,652.99,0.0,0.0,,
-1506,Bishop Moore Catholic,Byrnes & Foyain,652.63,0.0,0.0,,
-1507,Math and Science,Bonda & Krishnaraj,649.37,0.0,0.0,,
-1508,San Francisco,Hansen & Stevens-nickovich,643.26,0.0,0.0,,
-1509,Altamont,Chandler & Khan,634.83,0.0,0.0,,
-1510,Ivy,Jain & Malik,631.76,0.0,0.0,,
-1511,John I Leonard,Banegas & Francisco Perez,629.93,0.0,0.0,,
-1512,Math and Science,Narra & Patel,619.61,0.0,0.0,,
-1513,Hun,Agarwal & Thirunahari,604.82,0.0,0.0,,
-1514,Gunn,Cheng & Tong,602.36,0.0,0.0,,
-1515,Math and Science,Ranish & Sharma,599.99,0.0,0.0,,
-1516,Montgomery,Daniels & Wood,588.66,0.0,0.0,,
-1517,San Marino,Druez & Kea,585.03,0.0,,,
-1518,Saratoga,Talwalkar & Wang,579.76,0.0,0.0,,
-1519,Math and Science,Kamisetty & Kankanala,578.68,0.0,0.0,,
+1,College Prep,Falk & Sabnani,2511.71,90.0,92.0,100.0,91.67
+2,Seven Lakes,Chen & Lin,2483.81,85.71,100.0,100.0,100.0
+3,Fairmont Prep,Lunde & Shah,2371.15,80.65,88.46,84.62,88.89
+4,Strake Jesuit College Prep,Magon & Murthy,2359.6,77.78,85.0,85.71,70.0
+5,Emerald,Gabada & Karur-Parekh,2356.81,84.62,84.85,80.0,84.62
+6,Lincoln-Sudbury,Ayala & Chen,2316.94,80.0,83.33,66.67,75.0
+7,Palm Harbor,Lawrence & Mrkva,2297.94,76.47,77.78,50.0,80.0
+8,Arlington,Carman & Potere,2279.5,50.0,92.86,50.0,80.0
+9,Harker,Le & Luo,2268.44,80.0,82.35,50.0,85.71
+10,Acton-Boxborough,Eadala & Kozlov,2264.15,85.71,79.17,63.64,50.0
+11,BASIS Phoenix,Grabel & Pehkonen,2253.63,73.91,75.0,83.33,54.55
+12,Fairmont Prep,Park & Seth,2253.28,80.0,76.67,80.0,55.56
+13,Oakwood,Turk & Turk,2247.1,83.33,80.95,87.5,71.43
+14,Millburn,Kapur & Sinha,2245.37,79.31,79.17,58.33,83.33
+15,Richard Montgomery,Wei & Yuan,2240.02,100.0,50.0,100.0,66.67
+16,Oakwood,Harmon & Rosenfelt,2228.12,70.37,100.0,70.0,100.0
+17,Leland,Madhav & Rao,2209.9,100.0,80.0,,50.0
+18,Fairmont Prep,Ji & Kang,2193.72,53.33,86.36,57.14,80.0
+19,Dougherty Valley,Kummariguntla & Thacker,2188.77,57.14,100.0,50.0,100.0
+20,Acton-Boxborough,Ebbin & Shang,2188.71,75.86,81.82,75.0,66.67
+21,Bellaire,Ahmed & Cheng,2180.62,78.95,80.0,80.0,80.0
+22,Taipei American,Chao & Chen,2176.88,75.0,83.33,50.0,66.67
+23,BASIS Peoria,Kusurkar & Sumesh,2168.41,66.67,80.0,,0.0
+24,Pittsburgh Central Catholic,Dassanaike-Perera & Nagrath,2165.7,68.0,76.47,66.67,42.86
+25,Stuyvesant,Bovenzi & Devery Michaelson,2158.45,75.0,72.73,0.0,62.5
+26,Nueva,D'Agostino & Yang,2151.86,76.47,75.76,75.0,55.56
+27,University,Chan & Chhabra,2141.82,71.43,81.82,54.55,100.0
+28,Arlington,Potere & Zaganjori,2137.52,63.64,100.0,33.33,100.0
+29,Newton South,Ai & Wang,2136.11,78.57,78.57,80.0,60.0
+30,Marist,Mastella & Scherrer,2135.66,70.59,80.77,66.67,70.0
+31,Summit,Arora & Au-Yeung,2132.3,100.0,83.33,,0.0
+32,National Debate Club (NDC),Bose & Peddibhotla,2127.98,95.0,69.57,87.5,60.0
+33,Eden Prairie,Deep & Virdi,2117.4,80.95,75.0,66.67,100.0
+34,Mission San Jose,Bhutoria & Pan,2113.11,71.43,83.33,66.67,75.0
+35,Bergen,Song & Wadhera,2110.02,58.33,87.5,66.67,100.0
+36,Christopher Columbus,Caram & Ross,2109.12,52.38,80.0,60.0,60.0
+37,Ridge,Li & Olesnyckyj,2109.11,74.07,80.0,71.43,66.67
+38,Iowa City West,Ahmad & El-Fadil,2103.35,66.67,100.0,0.0,
+39,Nueva,Iyer & Rong,2102.92,76.19,75.0,75.0,85.71
+40,Newton South,Liang & Pang,2102.65,83.33,75.0,75.0,
+41,Millburn,Chung & Tyagi,2093.41,70.37,84.62,55.56,100.0
+42,Cambridge,Kim & Yang,2089.31,100.0,60.0,,0.0
+43,Hunter,Chisholm & Deng,2087.77,70.59,74.19,40.0,62.5
+44,Blake,Padmanabhan & Vora,2087.27,73.91,65.38,77.78,40.0
+45,Robinson,Borunda & Vidrine,2085.96,69.44,71.43,62.5,33.33
+46,Plano West,Zhang & Zhao,2082.05,80.0,61.54,100.0,0.0
+47,Campbell Hall,Bart & Kosloff,2078.85,100.0,63.64,,50.0
+48,Walton,Kalra & Leger,2076.94,68.75,70.59,40.0,66.67
+49,Interlake,Li & Wang,2072.92,80.0,58.33,80.0,50.0
+50,Acton-Boxborough,Gupta & Wu,2072.64,100.0,50.0,,50.0
+51,Emerald,Ramalingam & Saravanan,2072.48,62.5,100.0,75.0,
+52,Strake Jesuit College Prep,Hill & Segraves,2066.23,90.0,60.0,80.0,50.0
+53,Bergen,Ren & Zhang,2060.83,100.0,66.67,100.0,50.0
+54,Durham,Estigarribia & Hechema,2059.71,68.75,83.33,0.0,50.0
+55,Emerald,Liao & Wankhede,2048.59,0.0,85.71,,50.0
+56,Archbishop Mitty,Huang & Kwok,2047.52,33.33,100.0,50.0,100.0
+57,Iowa City West,Abudagga & El-Fadil,2046.47,70.0,83.33,50.0,50.0
+58,Milpitas,Partha & Xie,2038.12,50.0,73.33,50.0,80.0
+59,Delbarton,Sardar & Sebastian,2032.8,57.14,66.67,,50.0
+60,Ivy,Ding & Lou,2032.61,87.5,,50.0,
+61,Horace Mann,Pande & Venkateswaran,2022.8,69.23,77.78,16.67,
+62,Lawrenceville,Chidambaram & Miao,2022.8,70.0,70.0,60.0,40.0
+63,Dougherty Valley,Barodawala & Thacker,2020.73,87.5,64.29,100.0,75.0
+64,Horace Mann,Subramanian & Yao,2017.28,68.0,77.27,80.0,71.43
+65,Harker,Ahuja & Miduthuri,2015.95,62.5,73.33,,40.0
+66,Horace Mann,Chang & Ergin,2013.48,64.29,77.27,0.0,50.0
+67,Milpitas,Damaraju & Nguyen,2012.14,50.0,83.33,66.67,100.0
+68,McLean,Lowe & Thomas,2006.64,64.29,75.0,100.0,33.33
+69,Lexington,Li & Xia,2005.75,54.55,71.43,25.0,100.0
+70,Arlington,Potere & Thapar,2005.74,57.14,100.0,50.0,
+71,Emerald,Liao & Xu,2004.72,70.0,75.0,50.0,100.0
+72,Archbishop Mitty,Chakravarthy & Kwok,2004.42,78.95,50.0,57.14,
+73,Mission San Jose,Pala & Sethuraman,2003.96,100.0,83.33,,50.0
+74,Nueva,Cedar & Wojin,2001.38,66.67,75.0,,0.0
+75,Plano West,Harika & Liang,2000.18,56.25,80.0,75.0,50.0
+76,Newton South,Shraytah & Ziv Petreanu,1999.94,66.67,68.42,100.0,33.33
+77,Seven Lakes,Otieno & Wu,1992.66,71.43,61.11,75.0,40.0
+78,Ridge,Ginsberg & Ostapczuk,1989.35,75.0,62.96,50.0,87.5
+79,BASIS Peoria,Cho & Kusurkar,1989.02,75.0,61.54,85.71,50.0
+80,Marist,Findley & Thakur,1984.03,61.54,69.7,100.0,25.0
+81,Bridgewater Raritan,Khanna & Sankar,1982.6,50.0,80.0,0.0,
+82,College Prep,Beamer & Dhillon,1982.08,58.82,68.75,80.0,50.0
+83,College Prep,Boscardin & Rees,1979.86,40.0,83.33,0.0,100.0
+84,Lexington,Hassan & Hosamani,1979.83,73.33,42.86,0.0,0.0
+85,VDA - Vancouver,Tu & Zhou,1979.43,50.0,76.47,25.0,50.0
+86,Acton-Boxborough,Marimuthu & Potluri,1979.41,47.06,86.67,50.0,85.71
+87,Lincoln East,Jangala & Sathish,1976.67,60.0,75.0,,75.0
+88,Theodore Roosevelt,Chilongo & McIver,1973.7,61.54,58.33,0.0,0.0
+89,Miramonte,Chen & Chung,1971.34,73.33,70.0,66.67,66.67
+90,Boston Latin,Li & Parsi,1970.34,71.43,42.86,50.0,
+91,National Debate Club (NDC),Hong & Paul,1968.74,33.33,79.31,,90.91
+92,Christopher Columbus,Gell & Gonzalez,1966.42,58.82,66.67,0.0,100.0
+93,Emerald,Agrawal & Ramalingam,1962.67,50.0,80.0,,0.0
+94,Newton South,Paltrowitz & Wang,1959.85,50.0,75.0,50.0,50.0
+95,St Mary's Hall,Jafferali & Manso,1959.73,69.23,0.0,0.0,0.0
+96,Blake,Deng & Sosseh,1956.5,69.23,62.07,66.67,44.44
+97,Nueva,McLaughlin & Wojin,1951.88,33.33,76.92,50.0,50.0
+98,Plano Senior,Garg & Shankar,1951.8,66.67,66.67,50.0,0.0
+99,Dougherty Valley,Kummariguntla & Wu,1950.4,66.67,63.64,0.0,66.67
+100,Fairmont Prep,Patel & Patel,1950.16,65.79,76.47,60.0,50.0
+101,Strake Jesuit College Prep,Hadi & Kirichenko,1949.54,65.22,61.54,50.0,0.0
+102,Plano West,Wang & Xie,1949.34,66.67,60.0,66.67,33.33
+103,Fairmont Prep,Milik & Ngo,1948.42,80.0,20.0,50.0,0.0
+104,McLean,Kang & Rucker,1948.02,47.37,68.42,33.33,75.0
+105,Regis,Moszuti & Tomeo,1947.23,61.11,72.73,60.0,0.0
+106,Syosset,Meng & Zhao,1946.7,75.0,40.0,66.67,50.0
+107,Acton-Boxborough,Ji & Misro,1946.07,68.18,62.5,66.67,33.33
+108,Head-Royce,Ahn & Bauer-Kahan,1941.53,72.73,60.0,100.0,0.0
+109,Theodore Roosevelt,Baruri & Hollis,1939.73,68.18,58.33,60.0,60.0
+110,Olympia,Meyers & Patel,1939.0,60.0,100.0,0.0,
+111,Bronx Science,Gu & Yi,1938.83,72.73,85.71,75.0,66.67
+112,Taipei American,Bate Agborsangaya & Lin,1937.04,71.43,33.33,60.0,
+113,College Prep,Jhaveri & Lee,1933.32,62.5,70.59,83.33,50.0
+114,Bronx Science,Sweet & Vora,1932.9,76.92,46.67,50.0,0.0
+115,East Ridge,Namgung & Vijayakumar,1932.0,38.1,82.14,0.0,40.0
+116,Lexington,Raythatha & Revankar,1929.56,53.33,69.23,0.0,0.0
+117,McLean,Glass & Li,1927.23,66.67,66.67,0.0,50.0
+118,Millburn,Dholakia & Huang,1925.15,63.64,62.5,25.0,50.0
+119,Nueva,Kulkarni & Zhang,1923.51,53.33,69.23,0.0,40.0
+120,Westwood,Lim & Tran,1922.05,52.94,65.38,0.0,50.0
+121,James Logan,Nair & Sandhu,1920.4,69.57,55.56,66.67,100.0
+122,Hamilton,Duan & Grewal,1920.01,63.16,64.71,33.33,
+123,Livingston,Shah & Zhang,1919.64,66.67,80.0,100.0,0.0
+124,Winston Churchill,Fan & Kella,1919.59,57.89,83.33,60.0,50.0
+125,Stockdale,Deleon & Woodman,1918.23,88.89,62.5,66.67,50.0
+126,Bronx Science,Branch & Isaacs,1913.68,63.64,44.44,0.0,
+127,Cambridge,D'Souza & Lee,1913.67,40.0,76.92,25.0,100.0
+128,Nueva,Cedar & Cofino,1912.05,46.15,66.67,33.33,
+129,Bronx Science,Advani & Bermudez,1909.18,57.14,75.0,50.0,
+130,Newton South,Lu & Song,1907.85,75.0,75.0,66.67,0.0
+131,Cambridge,Kim & Tang,1906.27,100.0,60.0,,50.0
+132,Bergen County Academies,Chung & Pak,1903.13,,71.43,,0.0
+133,Dougherty Valley,Mehta & Rawal,1902.0,66.67,54.55,100.0,0.0
+134,Bob Jones,Edwards & Francis,1901.55,100.0,75.0,,100.0
+135,Nexus,Choudhury & Kapoor,1900.64,59.09,76.47,42.86,50.0
+136,Regis,Feldman & Picciano,1900.22,54.55,66.67,100.0,60.0
+137,Marist,Baldwin & Mastella,1898.06,100.0,60.0,,
+138,Ridge,Arora & Janani,1896.04,30.0,85.71,,83.33
+139,Winchester,Han & Yang,1893.31,68.75,64.71,66.67,66.67
+140,Canyon Crest,Goel & Shi,1892.67,75.0,75.0,50.0,
+141,Archbishop Mitty,Huang & Shim,1892.05,42.86,90.0,50.0,100.0
+142,Strake Jesuit College Prep,Li & Wang,1891.96,80.0,52.0,100.0,0.0
+143,Khôra,Panwar & Varada,1888.51,100.0,83.33,,50.0
+144,American,Jyothis & Parikh,1885.35,42.86,77.78,,50.0
+145,Summit,Arora & Huang,1885.22,50.0,60.0,100.0,50.0
+146,Harker,Lin & Yuan,1884.08,78.57,50.0,50.0,100.0
+147,Delbarton,Kapp & Leidl,1882.5,38.46,66.67,,50.0
+148,James Bowie,Ozgun & Verghese,1881.55,83.33,54.55,100.0,75.0
+149,Strake Jesuit College Prep,Higgins & Villareal,1878.57,100.0,66.67,100.0,
+150,Fairmont Prep,Ngo & To,1878.49,75.0,75.0,,50.0
+151,Summit,Mudgal & Tham,1877.09,58.82,66.67,40.0,
+152,Bergen,Singh & Song,1871.86,50.0,80.0,,0.0
+153,Bronx Science,Tan & Tsao,1871.18,40.0,68.75,0.0,50.0
+154,Cranbrook,Feng & Zhou,1869.33,55.56,61.11,,0.0
+155,Hunter,Celestin & Schonfeld,1868.48,100.0,66.67,,0.0
+156,Potomac,Mankovsky & Shanmugam,1868.36,41.67,63.64,50.0,50.0
+157,Scarsdale,Auerbach & Pascutti,1866.97,56.25,69.23,50.0,0.0
+158,University,Anwar & Samuels,1863.58,66.67,61.11,33.33,100.0
+159,Newton North,Aneja & Zheng,1862.14,61.11,61.54,33.33,60.0
+160,Lexington,Kasi & Roy,1860.64,50.0,69.57,0.0,0.0
+161,Livingston,Baijal & Heifetz,1859.05,72.73,55.56,50.0,66.67
+162,Cambridge,Kuo & Shen,1858.79,70.0,60.0,100.0,0.0
+163,Thomas Wootton Independent,Lee & Parmar,1857.03,100.0,50.0,100.0,0.0
+164,Horace Mann,Ergin & Hussain,1856.92,0.0,80.0,,0.0
+165,Fairmont Prep,Kan & To,1855.66,100.0,60.0,,0.0
+166,Bergen,Hoshovsky & Zhang,1853.35,50.0,75.0,0.0,100.0
+167,Newton South,Thomas & Wang,1852.63,56.25,69.23,25.0,50.0
+168,Palm Harbor,Gupta & Popuri,1851.41,66.67,53.85,0.0,33.33
+169,Ridge,Narang & Pyloore,1850.01,44.44,100.0,0.0,100.0
+170,Bellaire,Khadse & Korampally,1848.71,52.63,77.78,100.0,100.0
+171,Bronx Science,Malyukova & Rempe-Hiam,1848.66,75.0,75.0,100.0,0.0
+172,Livingston,Bhatt & Rao,1848.6,58.33,66.67,66.67,33.33
+173,Bishop Moore Catholic,Brewer & Nadeau,1844.95,0.0,66.67,,0.0
+174,Acton-Boxborough,Senani & Vatsa,1844.05,54.55,64.71,50.0,0.0
+175,Frist Institute,Chen & Ganesh,1842.01,63.64,61.54,0.0,100.0
+176,Regis,Anderson & Keller,1841.59,50.0,66.67,50.0,0.0
+177,Colorado,Iyengar & Miller,1841.5,66.67,70.0,100.0,50.0
+178,Strake Jesuit College Prep,Davis & Pruneda Hernandez,1841.47,70.0,50.0,0.0,
+179,Awty Honors,Brace & Xu,1839.51,77.78,42.86,100.0,0.0
+180,Horace Mann,Minervini & Shah,1838.74,80.0,58.82,100.0,33.33
+181,Gabrielino,Chung & Fern,1837.74,71.43,100.0,0.0,100.0
+182,Legacy Prep,Brace & Volkov,1835.68,80.0,66.67,50.0,
+183,McLean,Cai & Lowe,1830.22,100.0,40.0,,
+184,Potomac,Ai & Lennard,1829.8,75.0,0.0,66.67,
+185,Ridge,Pant & Pyloore,1828.7,80.0,0.0,,
+186,Olympia,Cumberbatch & Parikh,1828.21,50.0,68.18,0.0,71.43
+187,CR North,Kulshrestha & Ye,1826.52,61.11,52.94,33.33,50.0
+188,Strake Jesuit College Prep,Kyle & Saini,1826.02,46.67,72.73,50.0,
+189,Madison West,Benish & Bernstein,1824.6,53.33,61.54,0.0,50.0
+190,Lincoln East,Neamu & Ng,1824.53,66.67,50.0,50.0,
+191,McLean,Cai & Liu,1823.89,69.23,55.56,50.0,50.0
+192,Cambridge,Lee & Yang,1823.62,100.0,50.0,100.0,0.0
+193,Ardrey Kell,Sureneni & Venkatachalam,1822.63,62.5,66.67,50.0,
+194,Cupertino,Gudala & Xiong,1822.56,57.14,66.67,,0.0
+195,Stuyvesant,Chanda & Xu,1820.72,55.0,60.0,100.0,50.0
+196,Madison West,Benish & Colbert,1820.71,60.0,66.67,50.0,
+197,Lake Highland Prep,Armoghan & Muppala,1820.67,11.11,76.92,0.0,100.0
+198,Bellaire,Hurtado & Rahman,1819.53,46.15,69.23,,100.0
+199,Mustang,Gokaraju & Shamdasani,1815.75,0.0,85.71,,50.0
+200,Oakwood,Birnbaum & Kreilkamp,1815.73,57.89,83.33,,0.0
+201,Oxbridge,Bruneau & Vining,1815.55,50.0,62.5,0.0,
+202,Dougherty Valley,Kiran & Kummariguntla,1814.71,66.67,50.0,50.0,
+203,Bergen County Academies,Lee & Park,1813.35,50.0,85.71,0.0,100.0
+204,Robinson,Mulay & Walker,1812.66,62.5,66.67,66.67,0.0
+205,Lexington,Sawant & Zhao,1812.5,70.59,48.28,,22.22
+206,CR North,Acereda & Acereda,1812.23,33.33,63.64,,0.0
+207,Lexington,Pokharna & Revankar,1810.69,50.0,100.0,0.0,100.0
+208,Emerald,Garg & Wankhede,1809.5,45.45,73.33,0.0,
+209,Carrollton,Brodsky & Quinonez,1808.86,71.43,66.67,,50.0
+210,Langley,Kumar & Skvortsov,1807.54,100.0,50.0,100.0,50.0
+211,Flintridge Prep,Liu & Rathi,1807.42,100.0,66.67,,0.0
+212,Durham,Desai & Rudolph,1805.33,66.67,33.33,,
+213,Acton-Boxborough,Pandey & Walia,1803.91,50.0,69.57,50.0,33.33
+214,Bergen,Hoshovsky & Hoshovsky,1802.07,62.5,,50.0,
+215,Unionville,Cai & Mohapatra,1800.38,66.67,0.0,0.0,
+216,Canyon Crest,Peng & Yoon,1800.38,,71.43,,0.0
+217,Marist,Powell & Zeigler,1798.56,50.0,70.0,33.33,0.0
+218,Plano West,Jiang & Park,1797.68,50.0,58.33,,0.0
+219,Lexington,Babcock & Biswas,1797.58,60.0,42.11,0.0,0.0
+220,Nightingale Bamford,Berggrun & Spiridakis,1797.13,60.0,50.0,,0.0
+221,Mira Loma,Gargas & Singh,1796.33,75.0,50.0,50.0,50.0
+222,Strake Jesuit College Prep,Davis & Srinivas,1795.77,80.0,42.86,,
+223,Stuyvesant,Advani & Shahbaz,1795.08,50.0,54.55,,0.0
+224,Acton-Boxborough,Dibya & Nambiar,1794.2,52.94,65.22,0.0,66.67
+225,New York State Independent,Chan & Tae,1793.97,55.56,80.0,0.0,0.0
+226,Awty International,Lo & Xu,1793.84,46.15,77.78,50.0,100.0
+227,Eagan,Bonthala & Victor,1793.6,66.67,45.45,66.67,0.0
+228,Southlake Carroll,Farooqi & Golla,1793.12,50.0,62.5,0.0,
+229,Scarsdale,Papazoglu & Wong,1792.38,0.0,83.33,0.0,100.0
+230,Thomas Jefferson HSST Independent,Tian & Wang,1791.42,50.0,75.0,0.0,0.0
+231,Lakeville North,Kosobud & Wells,1791.39,64.29,57.14,25.0,0.0
+232,Jellyfish Independent,Wu & Zheng,1790.5,0.0,66.67,,0.0
+233,Plano West,Bhakkad & Kim,1790.31,71.43,46.15,,0.0
+234,Westwood,Annamreddy & Guduru,1788.7,70.0,52.63,66.67,50.0
+235,Hunter,Arora & Shah,1787.87,66.67,56.0,,0.0
+236,Honor,Bang & Park,1787.13,57.14,,0.0,
+237,Valley Christian,Chen & Jadhav,1786.62,31.25,81.25,0.0,66.67
+238,Delbarton,Caravello & Dufner,1786.6,66.67,50.0,100.0,0.0
+239,Bellarmine College Prep,Ekanth & Khurana,1786.35,66.67,60.0,0.0,
+240,Fairmont Prep,Harrison & Li,1784.65,60.0,50.0,,0.0
+241,Cranbrook,Qian & Zhang,1784.09,33.33,70.0,,0.0
+242,Emerald,Haile & Ramalingam,1783.27,51.72,64.29,0.0,40.0
+243,Browning,Brodlieb & Sadowski,1782.07,50.0,100.0,50.0,
+244,Saratoga,Chen & Zhao,1781.9,80.0,53.33,100.0,0.0
+245,Grace Church,Chin & Tanjga,1781.47,46.15,54.55,75.0,33.33
+246,CR North,Kapure & Vatsya,1781.39,60.0,50.0,0.0,
+247,Brentwood,Marassa & Wang,1779.84,66.67,50.0,0.0,
+248,Livingston,Gupta & Li,1778.74,71.43,50.0,100.0,0.0
+249,Fairmont Prep,Cho & Kan,1777.13,71.43,33.33,0.0,
+250,Langley,Killian & Shi,1775.87,45.45,75.0,100.0,0.0
+251,Lambert,Paul & Sun,1775.72,58.33,60.0,50.0,0.0
+252,Plano West,Lee & Yang,1774.84,53.33,60.0,0.0,
+253,Bergen,Li & Yang,1773.98,50.0,62.5,,50.0
+254,Strake Jesuit College Prep,Donovan & Sadare,1773.45,50.0,61.11,0.0,
+255,Strake Jesuit College Prep,Brooks & Higgins,1770.78,50.0,63.64,,0.0
+256,Richland,Chalamalasetty & Hernandez,1769.13,60.0,45.45,0.0,
+257,Ransom Everglades,Dewan & Mosse,1768.48,66.67,100.0,0.0,
+258,Lambert,Paul & Sood,1765.32,50.0,66.67,0.0,
+259,Brother Rice,Barbat & Szura,1765.22,0.0,80.0,,0.0
+260,JR Masterman,Kelberg-Gross & Kelberg-Gross,1764.87,46.15,85.71,33.33,
+261,Durham,Bass & Rudolph,1764.66,61.54,50.0,0.0,
+262,Southlake Carroll,Dharani & Tummala,1764.26,,50.0,,
+263,Strake Jesuit College Prep,Gadin & Shatby,1763.58,80.0,62.5,0.0,
+264,Paul Laurence Dunbar,Mardini & Vaish,1763.53,58.33,75.0,50.0,50.0
+265,Summit,Borkar & Sood,1762.84,40.0,80.0,,33.33
+266,Arlington,Carman & Munoz Broder,1760.04,54.55,55.56,0.0,0.0
+267,Bronx Science,Qin & Surat,1760.0,53.85,62.5,33.33,100.0
+268,Southlake Carroll,Hussain & Reddy,1759.86,50.0,62.5,0.0,
+269,Notre Dame San Jose,Baul & Parikh,1758.72,47.37,61.54,0.0,
+270,Bergen,Suh & Tucker,1757.95,50.0,,,
+271,American,Jindal & Sinu,1757.13,71.43,,0.0,
+272,Germantown Friends,Jun & Park,1757.06,50.0,66.67,0.0,
+273,Horace Mann,Mandelli-Valla & Park,1755.22,50.0,75.0,,0.0
+274,Scarsdale,Chen & Wang,1753.05,60.0,41.67,100.0,0.0
+275,Chaska,Ray & Stoebner,1752.22,36.36,73.33,50.0,
+276,Mira Loma,Gundimeda & Kate,1749.72,,57.14,,0.0
+277,American Heritage Palm Beach,Guan & Zhen,1747.99,50.0,57.14,,0.0
+278,Harbinger,Abulikemu & Zou,1747.78,50.0,100.0,50.0,
+279,Summit,Sood & Zahtila,1747.57,33.33,75.0,0.0,
+280,Grace Church,Fennessey & Fiszel,1746.61,55.56,52.94,100.0,50.0
+281,Delbarton,Amin & Sardar,1744.43,33.33,57.14,,0.0
+282,Newton South,Wang & Xiao,1743.78,0.0,60.0,,
+283,Dougherty Valley,Kiran & Ramanna,1743.16,46.15,45.45,,
+284,Round Rock Independent,Puvvada & Tang,1742.2,0.0,83.33,0.0,
+285,Stratford,Wang & Wu,1741.21,60.0,54.55,50.0,50.0
+286,Syosset,Huang & Sahu,1739.24,25.0,100.0,,
+287,Princeton Independent,Chen & Huang,1739.21,50.0,100.0,33.33,
+288,Vista Del Lago,Cheruku & Srivallaba,1738.97,0.0,85.71,0.0,100.0
+289,American Heritage Broward,Matos & Xia,1738.14,60.0,66.67,,50.0
+290,Legacy Prep,Volkov & Zhao,1738.13,70.0,40.0,50.0,0.0
+291,Southlake Carroll,Subhash & Tamirisa,1738.04,50.0,57.14,0.0,100.0
+292,Archbishop Mitty,Nair & Venkatraman,1737.38,66.67,58.33,33.33,66.67
+293,Thomas S. Wootton,Parmar & Wu,1736.38,100.0,45.45,,33.33
+294,Delbarton,Thomas & Thomas,1734.4,25.0,72.73,,0.0
+295,Strake Jesuit College Prep,Hasan & Jumalon,1733.65,61.9,40.0,60.0,100.0
+296,Theodore Roosevelt,Larson & Narayanan,1732.24,37.5,63.16,100.0,0.0
+297,Lakeville North,Menon & Shao,1732.2,51.85,56.25,0.0,33.33
+298,American Heritage Palm Beach,Shleifer & Wang,1730.48,50.0,66.67,,0.0
+299,McLean,Kim & Sandhu,1729.31,57.69,46.67,,0.0
+300,Saratoga,Ravishankar & Tirthapura,1729.02,50.0,50.0,,
+301,Fort Collins,Cribelli & Tremblay,1728.62,36.36,62.5,50.0,0.0
+302,La Salle College Prep,Lee & Petrosyan,1727.5,80.0,50.0,66.67,
+303,Horace Mann,Gupta & Paksima,1726.94,60.0,57.14,0.0,
+304,Carrollton,Berg & Stuart,1726.27,71.43,,100.0,
+305,Valley Christian,Chen & Ma,1724.71,100.0,50.0,,0.0
+306,Durham,Desai & Nanda,1724.71,50.0,80.0,,100.0
+307,Phoenix Country Day,Aggarwal & Geyser,1724.15,0.0,66.67,,
+308,Unionville,Chen & Fan,1722.82,75.0,50.0,,0.0
+309,Westwood,Travkin & Vemula,1722.46,60.0,44.44,,25.0
+310,Trinity,Wagner & Watts,1721.34,25.0,66.67,0.0,
+311,Stuyvesant,Harrington & Rajda,1720.8,66.67,20.0,100.0,0.0
+312,Fairmont Prep,Li & Ngo,1719.98,66.67,50.0,,
+313,Ransom Everglades,Geronemus & Sirinyan,1719.3,66.67,50.0,,0.0
+314,Ridge,Hira & Narang,1718.74,25.0,100.0,,
+315,Equality Independent,Davidowitz & Nabi,1718.49,0.0,80.0,0.0,
+316,Magnolia,Huynh & Julakanti,1717.01,57.14,57.14,0.0,33.33
+317,Delbarton,Dufner & Qiao,1716.82,50.0,66.67,,0.0
+318,Ransom Everglades,Chinoy & Gold,1716.38,100.0,50.0,,0.0
+319,Lambert School Independent,Baddela & Sood,1714.34,50.0,100.0,0.0,
+320,Bronx Science,Leem & Pasman,1713.75,77.78,50.0,100.0,0.0
+321,Mountain View,Huang & Kim,1710.44,57.14,66.67,66.67,0.0
+322,McLean,Hu & Lee,1708.65,53.85,60.0,33.33,0.0
+323,William Fremd,Dandekar & Iyengar,1706.9,46.67,61.54,50.0,50.0
+324,Richard Montgomery,Madia & Yu,1704.86,44.44,45.45,0.0,0.0
+325,Magnolia,Nguyen & Xu,1704.48,50.0,60.0,66.67,100.0
+326,Newsome,Mane & Surapuraju,1702.92,70.0,33.33,,0.0
+327,Paul J. Hagerty,Abdi & Davidowitz,1702.23,33.33,80.0,100.0,0.0
+328,Westlake,Cheema & Siraj,1701.71,54.55,45.45,50.0,100.0
+329,Jellyfish Independent,Fan & Yadav,1700.72,25.0,100.0,0.0,100.0
+330,Lake Highland Prep,Mondal & Sambandam,1699.34,57.14,40.0,,0.0
+331,Los Altos,Desai & Ding,1698.92,66.67,33.33,,
+332,ModernBrain,Lu & Zhang,1698.25,54.55,50.0,0.0,
+333,Bronx Science,Comisarow & Croft,1695.99,50.0,53.33,,0.0
+334,Bonita Vista,Garnica Chavez & Navarrete,1695.64,66.67,50.0,50.0,
+335,Oakwood,Fischer & Light,1694.79,69.23,44.44,66.67,0.0
+336,Summit,Davies & Liang,1691.75,60.0,0.0,,
+337,Lincoln East,Bobaru & Neamu,1691.48,75.0,0.0,,
+338,McLean,Lowe & Studart,1691.03,33.33,80.0,,50.0
+339,Delbarton,Hosler & Sardar,1690.87,57.14,40.0,,
+340,Windward,Patwardhan & Rahemtulla,1690.45,63.64,66.67,100.0,0.0
+341,Windward,Kung & Nelson,1689.97,50.0,66.67,0.0,
+342,Hunter,Rodriguez & Snodgrass,1689.0,50.0,52.63,,0.0
+343,Millburn,Choi & Dave,1688.5,71.43,55.56,50.0,50.0
+344,Bronx Science,Advani & Park,1688.26,0.0,80.0,0.0,
+345,Cary Acad,Kim & Parekh,1687.64,30.0,70.59,0.0,0.0
+346,Oxbridge,Poikane & Vining,1685.94,33.33,75.0,0.0,
+347,Dougherty Valley,Jiang & Ramanna,1684.18,33.33,75.0,0.0,
+348,Lexington,Basu & Gillen,1682.55,80.0,50.0,100.0,
+349,Plano West,Chakravarty & Shah,1682.53,66.67,100.0,100.0,
+350,Leland,Harsh & Yin,1681.6,37.5,61.54,100.0,0.0
+351,Millburn,Dai & Liu,1681.3,33.33,70.59,,66.67
+352,Nueva,Chen & Hui,1680.98,50.0,54.55,,
+353,Bergen,Hoshovsky & Lee,1677.7,0.0,75.0,,
+354,Bellarmine College Prep,Ekanth & Jilani,1671.87,57.14,50.0,,0.0
+355,Delbarton,Dufner & Hosler,1671.32,57.14,50.0,,0.0
+356,Carrollton,Long & Yancey,1670.35,50.0,60.0,,0.0
+357,Bergen,Chen & Lee,1666.64,40.0,66.67,50.0,
+358,Strake Jesuit College Prep,Barron & Xiong,1665.65,80.0,50.0,0.0,
+359,East Ridge,Gan & Mahajan,1664.46,50.0,66.67,,50.0
+360,Strake Jesuit College Prep,Chaffin & Moore,1664.36,47.62,46.15,0.0,100.0
+361,Head-Royce,Le & Wong,1664.3,33.33,71.43,,
+362,CR North,Seto-Basse & Sitapara,1663.6,33.33,75.0,0.0,
+363,Dougherty Valley,Cheng & Jiang,1663.25,41.67,61.54,,
+364,Acton-Boxborough,Deshmukh & Marimuthu,1660.41,33.33,66.67,,
+365,Fairmont Prep,Kan & Wang,1659.92,50.0,,,
+366,Saratoga,Julka & Liu,1658.92,54.55,64.71,100.0,0.0
+367,Ridge,Huang & Singh,1657.9,42.86,66.67,0.0,100.0
+368,Monte Vista HS Independent,Balaji & Muthuraman,1657.44,50.0,66.67,,0.0
+369,Buhler,Bradley & Harriman,1657.36,66.67,50.0,,
+370,Lexington,Gillen & Kim,1657.34,45.83,44.44,0.0,
+371,Stratford Prep Blackford,Jhawar & Venthan,1657.09,,66.67,,0.0
+372,Archbishop Mitty,Nair & Yang,1656.27,66.67,33.33,,
+373,Bronx Science,Buchalter & Makino Siller,1654.37,42.86,58.33,,0.0
+374,Cary Acad,Campbell & Shyamal,1654.06,45.45,66.67,0.0,
+375,Archbishop Mitty,Raisinghani & Yang,1652.86,36.36,75.0,0.0,
+376,Cary Acad,Kantor & Rao,1652.3,50.0,55.56,,0.0
+377,Interlake,Qiu & Yang,1652.04,44.44,52.94,,50.0
+378,Taipei American,Lee & Lee,1651.93,71.43,14.29,100.0,0.0
+379,Westridge,Khoury & Pan,1651.89,33.33,63.64,0.0,100.0
+380,Leland,Sathya & Tsai,1649.7,60.0,50.0,0.0,
+381,Monte Vista HS Independent,Gajjar & Vasudeva,1646.11,60.0,50.0,0.0,
+382,Basis Arlington,Burke & Varada,1645.8,40.0,100.0,0.0,100.0
+383,Lynbrook,Xiong & Xu,1644.12,55.56,50.0,,0.0
+384,BASIS Peoria,Cho & Kim,1643.78,48.0,44.44,100.0,0.0
+385,Awty International,Joshi & Xu,1641.14,66.67,33.33,,
+386,Summit,Patel & Shen,1641.05,75.0,33.33,0.0,
+387,Canyon Crest,Ding & Peng,1640.23,0.0,100.0,,
+388,Riverdale Country,Hadar & Hadar,1638.69,66.67,60.0,100.0,0.0
+389,Fairmont Prep,Ahuja & Chiu,1638.44,80.0,33.33,50.0,
+390,Harbinger,Tan & Zou,1638.1,75.0,33.33,0.0,
+391,Lexington,Chen & Liu,1637.8,50.0,50.0,0.0,
+392,Madison West,Prabhakaran & Trewartha,1637.75,42.86,46.67,,
+393,Hunter,Urena-Bernabel & Yeh,1637.75,41.18,61.54,,
+394,College Prep,Perkins & Youman,1637.62,66.67,33.33,,
+395,Brooklyn Technical,Kakumanu & Urban,1636.43,62.5,40.0,0.0,
+396,National Debate Club (NDC),Rahemtulla & St. John,1636.2,0.0,83.33,0.0,100.0
+397,Windward,Crain & Litt,1635.01,66.67,66.67,,
+398,Horace Mann,Hussain & Minervini,1634.72,0.0,75.0,,
+399,Fairmont Prep,Chang & Ngo,1633.08,50.0,50.0,,
+400,Plano West,Chen & Cui,1632.61,25.0,100.0,,
+401,Stuyvesant,Massim & Silakov,1630.95,42.11,57.14,0.0,
+402,Olympia,Senatus & Williams,1630.83,45.45,75.0,0.0,100.0
+403,James Logan,Advani & Samim,1629.46,75.0,66.67,0.0,
+404,Cranbrook,Ezhil & Gao,1628.22,57.14,33.33,0.0,
+405,Horace Mann,Au & Pinchuk,1627.12,33.33,63.64,,50.0
+406,Thomas Jefferson HSST Independent,Umapathi & Zhouyin,1625.96,50.0,52.94,,0.0
+407,Lawrenceville,Agarwal & Vattipulusu,1624.09,42.86,66.67,50.0,
+408,Montville,Gokaraju & Krishna,1622.1,50.0,50.0,,
+409,Brooklyn Technical,Ademi & Sharma,1621.79,54.55,0.0,,
+410,Nueva,Arkin & Yi,1620.53,48.0,57.14,50.0,0.0
+411,Southlake Carroll,Chitra & Vishnukumar,1618.4,50.0,50.0,,
+412,McLean,Glass & Sandhu,1618.14,33.33,75.0,,0.0
+413,Bergen,Huh & Song,1617.97,60.0,0.0,,
+414,Durham,Lee & Rudolph,1617.74,0.0,60.0,,
+415,BASIS Scottsdale,Balint & Chintakuntlawar,1617.52,60.0,50.0,50.0,
+416,Fairmont Prep,Ho & Kim,1617.3,75.0,0.0,,
+417,James Bowie,Herman & Huckabee,1617.08,50.0,50.0,,
+418,Durham,Nanzer & Rudolph,1616.71,50.0,,,
+419,Cary Acad,Thomas & Xia,1616.3,40.0,100.0,0.0,
+420,Fairmont Prep,Ji & To,1615.19,0.0,33.33,,
+421,American Heritage Broward,Cheng & Nair,1614.53,50.0,50.0,,
+422,Speech and Debate India,Khanna & Mehta,1614.46,66.67,33.33,,
+423,Hun,Lee & Tran,1614.4,60.0,0.0,,
+424,Horace Mann,Chang & Li,1614.23,33.33,56.52,,50.0
+425,NAVI,Choe & Tang,1612.45,33.33,66.67,,
+426,Regis,Cupido Carlorosi & Moszuti,1612.05,52.94,50.0,0.0,0.0
+427,Montville,Gokaraju & Gupta,1611.82,50.0,66.67,0.0,
+428,Golden State,Goel & Kronenberg,1611.14,100.0,50.0,,50.0
+429,Premier Independent,Lal & Saha,1611.01,60.0,50.0,,0.0
+430,Bergen,Singh & Singh,1610.84,50.0,40.0,,0.0
+431,Princeton Independent,Li & Zhang,1609.87,57.14,50.0,0.0,
+432,Newton South,Hariprasad & Hershfield,1609.75,40.0,62.5,0.0,
+433,Bergen,Bekkerman & Kim,1608.68,40.0,100.0,,
+434,Avenues: The World,Boinpally & Yi,1607.8,50.0,53.85,0.0,
+435,Scarsdale,Ding & Secmen,1605.53,36.36,50.0,,0.0
+436,Middleton,Kim & Subramanian,1603.87,50.0,50.0,,
+437,Strake Jesuit College Prep,Jiang & Shatby,1602.81,25.0,100.0,,
+438,Bronx Science,Alpert & Cohen,1601.68,40.0,55.56,,50.0
+439,Schreiber,Lefkowitz & Sobel,1599.56,50.0,50.0,,
+440,Flintridge Prep,Liu & Zhang,1599.09,75.0,0.0,,
+441,Pine View,Kakkad & Liu,1598.18,0.0,54.55,,
+442,Scarsdale,Friedman & Kaplan,1598.06,50.0,60.0,0.0,
+443,JR Masterman,Albert & Batchis,1597.33,55.56,43.75,0.0,0.0
+444,Seven Lakes,Mehta & Yechuri,1597.31,52.38,45.45,50.0,
+445,Ransom Everglades,Cramer & Thurber,1596.83,20.0,55.56,,50.0
+446,Livingston,Nistala & Tripathi,1596.33,50.0,41.67,,
+447,College Prep,Boscardin & Lin,1595.87,100.0,25.0,,
+448,Cambridge,Lee & Tang,1595.24,60.0,50.0,0.0,
+449,Solon HS Independant,Potakamuri & Wei,1595.14,0.0,66.67,,0.0
+450,Sharon,Amarthuluru & Garg,1595.12,50.0,50.0,,0.0
+451,Edgewood,Dishaw & McVicker,1595.11,33.33,66.67,,
+452,Chapin,Spence & Trinh,1594.78,27.27,76.92,0.0,
+453,George Washington,Sawyer & Sheehan,1592.25,66.67,50.0,,0.0
+454,Summit,Au-Yeung & Patel,1591.3,66.67,0.0,,
+455,Nexus,Kapasi & Wang,1590.63,50.0,45.45,,0.0
+456,Trinity,Chiang & Masella,1590.39,0.0,0.0,,
+457,Ridgewood Independent,Yang & Zhang,1590.17,40.0,100.0,0.0,
+458,Bellarmine College Prep,Kumar & Vish,1587.61,,57.14,,0.0
+459,Bronx Science,Lin & Pathak Mehta,1585.18,66.67,37.5,,
+460,Harker,Bao & Du,1584.36,80.0,28.57,,
+461,Cranbrook,Ezhil & Guo,1584.0,25.0,100.0,0.0,
+462,Archbishop Mitty,Chakravarthy & Hsu,1583.98,0.0,75.0,0.0,
+463,Durham,Gao & Nanda,1583.8,50.0,,0.0,
+464,Durham,Lee & Nanzer,1583.74,40.0,62.5,,
+465,Potomac,Lumm & Nasr,1583.16,28.57,80.0,0.0,
+466,Southlake Carroll,Chitra & Nepal,1583.08,50.0,50.0,,
+467,Arlington,Burke & Ryu,1582.22,62.5,36.36,,0.0
+468,American,Devarashetty & Jindal,1581.99,100.0,40.0,,
+469,Stockdale,Corona & Trang,1581.97,66.67,60.0,,50.0
+470,Fairmont Prep,Kim & Shen,1581.41,80.0,0.0,,0.0
+471,Eagan,Palanikumar & Simon,1580.75,80.0,37.5,,0.0
+472,Emerald,Aroun & Bhandari,1580.41,50.0,25.0,0.0,
+473,Nueva,Angspatt & Yang,1580.28,50.0,,,
+474,Montville,Arora & Barve,1579.52,50.0,50.0,,
+475,Bellarmine College Prep,Arutla & Vijendran,1578.82,33.33,66.67,0.0,
+476,Stuyvesant,Zhang & Zheng,1578.79,33.33,66.67,,
+477,Westview,Indlamuri & Liu,1578.15,60.0,50.0,0.0,
+478,Madison West,Colbert & Trewartha,1576.95,66.67,33.33,,
+479,Thomas Jefferson HSST Independent,Kim & Lee,1575.76,28.57,80.0,,
+480,Summit,Khan & Mazo,1575.32,0.0,100.0,,
+481,Lexington,Mishchenko & Nair,1575.29,14.29,50.0,,
+482,Ransom Everglades,Cramer & Sirinyan,1573.74,100.0,0.0,,
+483,Olympia,Martin & Reed,1573.17,66.67,50.0,,0.0
+484,Unionville,Chopra & Huang,1572.57,50.0,,0.0,
+485,Nightingale Bamford,Jazwiecki & Xie,1572.33,28.57,54.55,,
+486,Horace Mann,Au & Desai,1571.03,66.67,50.0,0.0,
+487,Olympia,Gopaul & Grace,1570.28,33.33,60.0,0.0,
+488,Bronx Science,Greenberg & Mattoo,1569.97,58.33,41.67,,0.0
+489,Bentonville West,Patterson & Vernetti,1569.59,75.0,50.0,100.0,0.0
+490,Taipei American,Pimentel & Shen,1568.19,50.0,0.0,,
+491,Bergen Tech Independent,Motivala & Shen,1567.25,20.0,75.0,0.0,100.0
+492,James Clemens,Gollapudi & Sivasenthil,1567.15,33.33,100.0,,
+493,Lincoln East,Neamu & Suh,1565.96,50.0,33.33,,
+494,Olympian,Musa & Rushing,1565.5,0.0,83.33,,100.0
+495,American Heritage Palm Beach,Johnson & Pillai,1565.26,41.67,57.14,0.0,
+496,Lincoln East,Peterson & Williams,1564.98,50.0,66.67,,
+497,Hamilton,Bhaskarpandit & Midhe,1564.7,22.22,70.0,0.0,
+498,Dulles,Biyani & Pati,1564.01,0.0,100.0,,
+499,Flintridge Prep,Chopra & Rathi,1562.76,50.0,50.0,,
+500,North Allegheny,Kundu & Sarat Chandran,1562.55,66.67,33.33,,
+501,Hawken,Honda & Kislyansky,1562.21,50.0,50.0,,
+502,Harker,Vijay & Zhang,1561.34,66.67,33.33,,
+503,Mission San Jose,Bhattiprolu & Mandala,1561.12,75.0,0.0,,
+504,Regis,Dominguez & Rodriguez,1560.47,50.0,50.0,,0.0
+505,Delbarton,Massey & Sebastian,1558.82,33.33,60.0,,
+506,College Prep,Guan & Youman,1556.87,50.0,50.0,,
+507,Los Osos,Pang & U,1556.68,100.0,57.14,,50.0
+508,Archbishop Mitty,Chang & Han,1556.49,50.0,66.67,,0.0
+509,Taipei American,Chen & Shih,1555.38,75.0,0.0,,
+510,Lynbrook,He & Wang,1554.54,46.67,33.33,,
+511,Brearley,Sahni & Tsesarsky,1554.02,60.0,50.0,0.0,
+512,Mountain View,Gupta & Kurasala,1553.2,40.0,100.0,,
+513,Strake Jesuit College Prep,Bhardwaj & Keswani,1552.87,83.33,38.46,,0.0
+514,Bergen,Lee & Shen,1552.48,50.0,,,
+515,Blake,Silva & Smith,1552.37,57.14,54.55,,100.0
+516,Unionville,Childs & Patel,1552.32,0.0,75.0,,
+517,Paul J. Hagerty,Nabi & Zeini,1552.13,33.33,75.0,,0.0
+518,Wheatley,Ajmera & Bahl,1551.73,,50.0,,
+519,BASIS Scottsdale,Panwar & Srivatsa,1551.28,66.67,25.0,,
+520,Cambridge,Chan & Yang,1551.16,66.67,54.55,,0.0
+521,Mountain Brook,Holden & Murphy,1550.57,50.0,60.0,,0.0
+522,Archbishop Mitty,Hoang & Swamy,1549.73,,42.86,,
+523,Valley Christian,Vu & Zhang,1547.87,,50.0,,
+524,Syosset,Gao & Zhao,1546.57,0.0,75.0,,
+525,George Washington,Sheehan & Yaakobi,1546.4,50.0,50.0,,
+526,JR Masterman,Gada & Kelberg-Gross,1546.15,33.33,50.0,,
+527,Trinity,Masella & Nia,1545.63,50.0,50.0,,
+528,Bergen County Academies,Lee & Wu,1544.87,50.0,60.0,,0.0
+529,James Bowie,Herman & Ozgun,1544.8,33.33,,,
+530,Potomac,Lanke & Narang,1543.5,40.0,100.0,0.0,
+531,Germantown Friends,Sethu & Zhong,1542.65,40.0,50.0,,
+532,Lexington,Marri & Wang,1542.15,50.0,30.0,,
+533,Bellarmine College Prep,Mitra & Prasanna,1541.27,50.0,66.67,0.0,
+534,Lincoln-Sudbury,Karmacharya & Sivaram,1538.64,55.56,40.0,50.0,
+535,Archbishop Mitty,De Jesus & Lai,1536.69,75.0,50.0,,
+536,Millard North,Devineni & Karri,1535.76,50.0,42.86,,0.0
+537,James Logan,Juvekar & Mutti,1535.74,62.5,41.67,,0.0
+538,Southlake Carroll,Chelluri & Tummala,1535.42,66.67,33.33,,
+539,Canyon Crest,Huang & Peng,1535.35,33.33,66.67,,
+540,Acton-Boxborough,Garg & Tang,1535.2,33.33,66.67,,
+541,CR North,Acereda & Patel,1535.1,,50.0,,0.0
+542,Gunn,Kabe & Swaminathan,1534.39,75.0,0.0,,
+543,Eagan,Mishra & Mungara,1533.2,72.73,0.0,,
+544,Regis,Brennan & Haynes,1532.5,60.0,,,
+545,Leland,Kim & Park,1532.01,33.33,50.0,0.0,
+546,Archbishop Mitty,Hsu & Swamy,1531.79,0.0,75.0,,
+547,Marvin Ridge,Dadhania & Kale,1530.64,57.14,,0.0,
+548,Theodore Roosevelt,Hopper-Hedges & Narayanan,1530.31,40.0,100.0,,
+549,NAVI,Choe & Kim,1530.2,50.0,50.0,,
+550,Midtown,Reed & Warrier,1530.17,44.44,100.0,0.0,
+551,Fairmont Prep,Lu & Zraiqat,1530.1,0.0,60.0,,
+552,Milpitas,Thayil & Zheng,1529.26,50.0,37.5,,
+553,Sequoyah,Sriram & Thammana,1528.67,0.0,60.0,,0.0
+554,Saratoga,Chen & Vu,1528.66,16.67,75.0,50.0,
+555,Half Hollow Hills HS East,Aravind & Oberoi,1528.57,33.33,44.44,,
+556,Granite Bay,Singh & Theethira,1526.61,42.86,50.0,,0.0
+557,Marist,Crunk & Devassy,1526.16,33.33,52.63,0.0,
+558,New Horizons,Lockward & Perdomo,1525.9,33.33,66.67,,
+559,Newton South,Castillo & Rana,1525.5,42.86,50.0,,0.0
+560,Delbarton,Caravello & Kapp,1525.32,33.33,33.33,,
+561,William Fremd,Ghia & Murali,1524.51,42.86,,,
+562,Archbishop Mitty,Chang & Hsu,1522.65,33.33,66.67,,
+563,Leland,Garg & Moondhra,1522.01,,40.0,,
+564,Horace Mann,Desai & Osterman,1521.28,0.0,60.0,,
+565,National Debate Club (NDC),Mahajan & Zhou,1521.08,50.0,100.0,0.0,
+566,Winchester,Apostadero & Hu,1519.43,25.0,100.0,0.0,
+567,Sharon,Pabba & Rajaguru,1519.28,100.0,40.0,,
+568,Newton South,Castillo & Lin,1518.83,,50.0,,
+569,Marvin Ridge,Dasika & Ramakrishnan,1518.7,50.0,100.0,0.0,
+570,Byram Hills,Bobra & Tardieu,1518.28,,52.94,,
+571,Claremont,Luschei & Park,1516.83,0.0,66.67,,0.0
+572,Harbinger,Shen & Zou,1516.07,33.33,66.67,,
+573,Charlotte Latin,Berkovich & Gaddam,1515.68,0.0,60.0,,
+574,Richmond Independents,Deorah & Perez,1515.2,50.0,50.0,,
+575,Arlington,Balderas & Lay,1515.12,25.0,58.33,,
+576,Ransom Everglades,Barrington & Geronemus,1514.76,50.0,,,
+577,Midtown,Boland & Prince,1514.58,0.0,75.0,,
+578,Chagrin Falls,Lyndall & Shein,1514.15,33.33,66.67,,
+579,College Prep,Yearns & Youman,1512.62,0.0,75.0,,
+580,Cambridge,Lee & Werner,1511.78,66.67,66.67,,
+581,College Prep,Guan & Reddick,1511.07,42.86,60.0,,
+582,BASIS Scottsdale,Batra & Srivatsa,1510.49,25.0,46.67,,
+583,NYCUDL Dream,Patel & Ridil,1509.27,0.0,75.0,,
+584,Denver East,Abrams & Bograd,1508.65,60.0,0.0,,
+585,Orca Independent,Padwalkar & Ramaswamy,1507.47,60.0,50.0,0.0,
+586,Fairmont Prep,Cho & Shen,1505.81,33.33,66.67,,
+587,Taipei American,Lee & Liu,1504.21,44.44,44.44,,
+588,Taipei American,Lee & Pimentel,1501.48,54.55,44.44,,0.0
+589,Middleton,Engbloom & Kim,1501.31,50.0,50.0,,
+590,Dowling Catholic,Antezano & Chhatlani,1500.96,40.0,50.0,,0.0
+591,Robinson,Murphy & Panos,1500.79,42.86,,,
+592,McDowell,Davidson & Mohammed,1500.45,75.0,22.22,,
+593,Brearley,Agarwal & Kalaycioglu,1500.18,42.86,50.0,,
+594,Westwood,Gaddam & Kennedy,1500.04,43.48,44.44,0.0,
+595,Medina Senior,Campbell & Gallagher,1499.68,45.45,0.0,,
+596,Success Academy HSLA-MANHATTAN,Almanzar & Innes,1499.23,37.5,50.0,,
+597,Bronx Science,Hia & Nu,1499.18,100.0,0.0,,
+598,Chelmsford,Aman & Roy,1498.73,50.0,50.0,,
+599,American Heritage Broward,Belkhair & Liu,1498.28,50.0,27.27,,0.0
+600,Westlake,Klem & Venkat,1497.75,66.67,14.29,,
+601,La Salle College Prep,Lee & Posada-Awad,1497.68,0.0,100.0,,
+602,Dowling Catholic,Gilloley & Walker,1497.67,50.0,50.0,,
+603,Iowa City West,Ding & Schimmel,1497.27,42.86,33.33,0.0,
+604,Marist,Baldwin & Yates,1497.12,0.0,60.0,,100.0
+605,Sacramento-Country Day,Minton & Pradeep,1496.95,75.0,0.0,,
+606,Strake Jesuit College Prep,Chao & Wang,1496.95,50.0,50.0,,
+607,Winchester,Bernstein & Zhang,1496.17,25.0,100.0,,
+608,Albuquerque,Jehanzeb & Nguyen,1495.71,50.0,50.0,,
+609,Palm Harbor,Patel & Sherrell,1495.3,66.67,33.33,0.0,
+610,American Heritage Broward,Cheng & Shin,1494.06,66.67,0.0,,
+611,Lincoln-Sudbury,Ghalib & Wang,1493.04,66.67,33.33,,
+612,Tian and Kim Independent,Kim & Tian,1492.35,40.0,0.0,,
+613,Warriors Independent,Ankinapalli & Li,1491.56,100.0,40.0,,
+614,Durham,Del Gaizo & Nanda,1491.09,50.0,50.0,,
+615,Eden Prairie,Baroda & Challa,1491.08,50.0,50.0,,
+616,College Prep,Fiman & Perkins,1490.94,64.29,36.36,0.0,
+617,Palm Harbor,Keleny & Sherrell,1490.69,25.0,50.0,,
+618,Westlake,Dwivedi & Shah,1490.23,50.0,33.33,0.0,
+619,Pine View,Sortland & Sultan,1490.16,50.0,46.67,0.0,
+620,Mira Mesa,Lorber & Stricker,1489.95,55.56,25.0,,
+621,Arlington,Balummel & Seshadri,1489.93,42.86,50.0,,
+622,Plano West,Cheng & Yu,1489.28,33.33,66.67,,
+623,Livingston,Joshi & Xiong,1489.26,50.0,50.0,,
+624,Bronx Science,Elshaar & Potti,1489.01,50.0,100.0,,
+625,BASIS Scottsdale,Nagpal & Nagpal,1488.61,30.0,47.62,,
+626,Durham,De Posson De Wanfercee & Desai,1488.59,50.0,50.0,,
+627,Bethesda Chevy Chase,Puente & Skendaj,1487.55,66.67,66.67,,0.0
+628,Cranbrook,Jain & Kumbar,1486.16,50.0,,,
+629,Flintridge Prep,Ochoa & Robinson,1485.77,60.0,30.0,,50.0
+630,Rancho Bernardo,Prairie & Snopkiewicz,1483.6,100.0,40.0,,0.0
+631,Regis,Moran & Ryan,1483.09,50.0,46.67,,50.0
+632,Ardrey Kell,Choudhary & Peng,1482.02,38.46,40.0,,
+633,Harbinger,Abulikemu & Cai,1481.12,40.0,0.0,,
+634,Ransom Everglades,Sirinyan & Veloso,1480.27,50.0,40.0,,
+635,Newton South,Lin & Somani,1479.7,60.0,0.0,,
+636,Newton South,Paltrowitz & Xiong,1479.4,,50.0,,
+637,Nova 42,Chen & Dou,1479.31,66.67,50.0,0.0,
+638,Ivy Bridge,Sahai & Tulluri,1479.28,0.0,50.0,,
+639,Eden Prairie,Baroda & Deep,1479.06,100.0,25.0,,
+640,Jasper,Sunil & Zhou,1477.44,0.0,60.0,,
+641,Gulf Breeze,Masone & Sales Del Gallo,1476.86,50.0,60.0,,0.0
+642,Durham,Barsoba & Gao,1476.83,0.0,75.0,,
+643,Campbell Hall,Belanoff & Hoque,1476.78,57.14,40.0,,
+644,Newton North,Huh & Zheng,1475.99,,50.0,,
+645,McLean,Studart & Wibowo,1475.2,50.0,50.0,,
+646,Regis,Kasman & Takata,1474.88,40.0,100.0,,
+647,Rhodes,Guan & Ko,1474.25,33.33,50.0,,
+648,Eden Prairie,Ravindra & Singh,1474.04,80.0,28.57,,
+649,Wheatley,Cai & Wong,1473.61,33.33,66.67,,
+650,BASIS Scottsdale,Batra & Pomatto,1473.43,0.0,60.0,,
+651,Cary Acad,Almony & Soldevila,1472.25,66.67,33.33,,
+652,Miramonte,Patel & Sidhu,1471.71,66.67,33.33,,
+653,Canyon Crest,Sung & Wilson,1469.46,38.46,60.0,,
+654,St Augustine,Moultrie & Stanfill,1469.27,57.14,,0.0,
+655,Granada Hills Charter,Chang & Shin,1469.05,50.0,60.0,0.0,
+656,American,Maram & Pathuri,1466.61,66.67,33.33,,
+657,St Paul Academy and Summit,Gao & Halloran,1465.78,50.0,50.0,,
+658,Coppell,Chanda & Vanga,1465.65,0.0,60.0,,
+659,Edina,Allocco & Gotte,1464.47,71.43,20.0,,
+660,Blake,Silva & Zhang,1463.84,0.0,75.0,,
+661,Valdosta,Garbett-Chaitram & Hall,1462.89,40.0,50.0,,0.0
+662,Delbarton,Kim & Qiao,1461.82,60.0,33.33,,
+663,Fairmont Prep,Kim & Li,1459.3,66.67,33.33,,
+664,Bellaire,Chen & Lavi,1458.61,44.44,47.06,,0.0
+665,Strath Haven,Singh & Zhu,1458.54,,60.0,,
+666,Marvin Ridge,Dasika & Lu,1457.43,100.0,40.0,,
+667,Bronx Science,Appelbaum & Moy,1457.35,33.33,33.33,,
+668,Walton HS Independent,MacColl & Shin,1454.52,0.0,100.0,,
+669,Sharon,Kulkarni & Mittal,1454.09,50.0,0.0,,
+670,James Madison,Rose & Yu,1451.55,100.0,40.0,,
+671,Bellarmine College Prep,Joshi & Mitra,1451.19,50.0,50.0,,
+672,West Windsor Plainsboro South,Raut & Walia,1450.54,38.46,50.0,0.0,
+673,Strath Haven,Iyer & Oblak,1450.17,0.0,60.0,,
+674,Bergen,Conrad & Peacock,1449.22,66.67,33.33,,
+675,Acton-Boxborough,Shukla & Vokkarane,1447.95,33.33,50.0,,
+676,Denver East,Staff & Williams,1446.79,50.0,50.0,,
+677,McLean,Vazquez & Wibowo,1446.78,25.0,50.0,,
+678,Archbishop Mitty,Chen & De Jesus,1445.53,50.0,,,
+679,Harker,Ganesh & Yu,1445.3,36.36,71.43,,
+680,Lexington,Ali & Hu,1443.19,50.0,50.0,,
+681,Cranbrook,Ahn & Jain,1442.84,75.0,0.0,,
+682,Lambert,Baddela & Wang,1440.76,0.0,66.67,,
+683,Scarsdale,Ding & Papazoglu,1440.38,25.0,50.0,,
+684,Oxford,Joung & Ray,1439.09,50.0,60.0,,0.0
+685,Pingry,Lvoff & Vaidyanathan,1439.08,50.0,36.36,,
+686,Brooklyn Technical,Alperin & Sharma,1438.54,33.33,33.33,,
+687,Millburn,Patkar & Tiwari,1438.54,100.0,25.0,,
+688,Equality Independent,Chamarthi & Lagudu,1437.96,50.0,25.0,,
+689,Canyon Crest,Hu & Kong,1436.24,50.0,38.46,,
+690,Westwood,Karthik & Kim,1435.09,44.44,44.44,,
+691,Vel Phillips Memorial,Arianathan & Dasgupta,1434.9,0.0,60.0,,
+692,Hunter,Benga & Kothari,1433.43,25.0,50.0,,
+693,Cary Acad,Balsley & Pant,1433.33,33.33,66.67,,
+694,Paul J. Hagerty,Khartabil & Shah,1433.09,0.0,66.67,0.0,
+695,Horace Mann,Bowers-Poulad & Youm,1432.94,42.86,60.0,,
+696,Summit,Karotki & Levington,1432.79,60.0,42.86,,
+697,Regis,Abecasis & Forth-Sinclair,1431.55,,60.0,,
+698,Hawken,Pishchik & Zhou,1431.44,50.0,50.0,,
+699,Able2Shine,Mao & Wang,1430.87,40.0,100.0,,
+700,Marvin Ridge,Agarwal & Vazrala,1430.7,50.0,0.0,,
+701,Bridgewater Raritan,Dutta & Mahajan,1430.05,33.33,66.67,,
+702,Los Altos,Lee & Zhang,1429.88,50.0,50.0,,
+703,Thomas Edison EnergySmart Charter,Annamalai & Desai,1428.59,50.0,,,
+704,Midtown,Chekanow & Hyken,1428.35,0.0,100.0,,
+705,Fairmont Prep,Milik & To,1427.91,50.0,16.67,,
+706,Potomac,Tsai & Wang,1427.86,25.0,50.0,,
+707,Bronx Science,Hia & Mahase,1427.66,50.0,66.67,,
+708,Flintridge Prep,Chung & Ding,1426.7,50.0,50.0,,
+709,Equality Independent,Indlamuri & Varada,1426.24,60.0,0.0,,
+710,Carmel,Mengale & Soliman,1425.49,50.0,66.67,0.0,
+711,Fairmont Prep,Ghaeli & Shen,1425.44,42.86,40.0,,
+712,Cranbrook,DiPiero & You,1425.34,100.0,25.0,,
+713,La Salle College Prep,Avery & Mottaghipour,1423.43,50.0,,,
+714,Horace Mann,Chang & Sun,1423.2,50.0,25.0,,
+715,Mountain House,Kandula & Sapkal,1423.09,50.0,,,
+716,Bronx Science,Lowell & Treinkman,1421.94,43.75,35.71,,
+717,Dowling Catholic,Gilloley & Nielsen,1421.61,30.0,33.33,,
+718,Livingston,Guan & Ko,1421.49,28.57,50.0,,
+719,Hoover,De Freitas & Firestone,1421.31,50.0,33.33,,
+720,Northwood,Kim & Raina,1421.09,25.0,100.0,,
+721,Fort Atkinson,Guerra & Yin,1420.41,0.0,55.56,,
+722,Ivy Bridge,Imaya Kumar & Kukkadapu,1418.54,0.0,60.0,,
+723,Nova 42,Yaokasin & Yoo,1418.17,0.0,75.0,,
+724,North Allegheny,Bharaneedharan & Durisheti,1415.5,0.0,50.0,,
+725,Premier Independent,Biju & Khandelwal,1414.35,60.0,0.0,,
+726,Middleton,Subramanian & Wang,1413.85,60.0,0.0,,
+727,Packer Collegiate Institute,Arnaiz & Holmes,1412.2,50.0,0.0,,
+728,Homewood-Flossmoor,Bowie & Cherry,1410.48,50.0,,,
+729,Southlake Carroll,Gupta & Mugilan,1409.36,,50.0,,
+730,Honor,Ekbote & Jhunjhunwala,1406.58,50.0,50.0,,
+731,ModernBrain,Kim & Sachdeva,1405.89,42.86,40.0,,
+732,Milpitas,Lo & Mathur,1405.14,100.0,25.0,,
+733,Millburn,Kuo & Patkar,1404.76,25.0,100.0,,
+734,Durham,Del Gaizo & Gao,1404.4,37.5,50.0,,
+735,West Windsor Plainsboro South,Hegde & Makkar,1404.12,50.0,50.0,,
+736,Bronx Science,Dhekne & Namgyal,1403.74,25.0,42.86,,
+737,Westlake,Dunn & Miller-Payne,1402.29,0.0,50.0,,
+738,Strake Jesuit College Prep,Ibe & Vigil,1402.11,50.0,50.0,,
+739,Trinity,Guan & Li,1401.84,33.33,,,
+740,Lexington,Gudipati & Mishchenko,1400.77,60.0,0.0,,
+741,Cranbrook,Du & Ezhil,1400.45,45.45,16.67,,
+742,Cranbrook,Chen & Gao,1400.04,25.0,100.0,,
+743,Milpitas,Mathur & Sana,1399.57,0.0,66.67,,
+744,Canyon Crest,Agrawal & Mehringer,1399.36,50.0,16.67,,
+745,Midwood,Hendrix & Klepikov,1398.87,37.5,50.0,,
+746,Hudson,Cho & Zhu,1398.59,100.0,33.33,,
+747,Windward,Goldberg & Guo,1398.51,0.0,60.0,,
+748,Mission Vista,Aardappel & Hubbard,1398.09,50.0,50.0,,0.0
+749,Bergen,Dave & Yuan,1397.76,100.0,25.0,,
+750,Madison West,Auman & Sydnor,1397.07,40.0,100.0,,
+751,Homewood-Flossmoor,Dickey & Gaskin,1395.44,75.0,0.0,,
+752,George Washington,Bellamy & Berman,1394.64,60.0,0.0,,
+753,Frazer,Kim & Kumar,1394.1,33.33,33.33,,
+754,Acton-Boxborough,Acton-Boxborough SV,1391.48,100.0,50.0,,
+755,James Bowie,Bhattacharya & Chavez,1391.16,25.0,50.0,,
+756,Germantown Friends,Park & Zhong,1390.76,25.0,100.0,,
+757,Byram Hills,Galperin & Weil,1390.0,0.0,50.0,,
+758,Ridge,Doshi & Zhang,1387.9,50.0,40.0,,
+759,Phillipsburg,DiMarcello & Ford,1387.8,33.33,66.67,,
+760,Bergen,Sohn & Xu,1386.34,60.0,0.0,,
+761,Harker,Petrova & Pramod,1386.15,71.43,0.0,,
+762,Berkeley Carroll,Hirsch & Lieber,1386.07,50.0,60.0,,
+763,Gulf Breeze,Mahoney & Zimmern,1385.34,40.0,100.0,0.0,
+764,Cranbrook,Raheja & Yu,1385.2,20.0,57.14,0.0,
+765,Cary Acad,Chuang & Wang,1385.1,,50.0,,
+766,Mountain Brook,Doobrow & Williams,1384.89,33.33,33.33,,
+767,Westwood,Gupta & Iyer,1381.94,22.22,71.43,,
+768,BASIS Peoria,Mishra & Nguyen,1381.06,66.67,33.33,,
+769,Horace Mann,Cheng & Osterman,1380.94,60.0,0.0,,
+770,ModernBrain,Huang & Lu,1379.9,60.0,0.0,,
+771,Fairmont Prep,Li & Wang,1378.63,75.0,0.0,,
+772,San Marino,Chwang & Wang,1378.34,50.0,42.86,,0.0
+773,Brooklyn Technical,Banner & Sauer,1378.15,28.57,40.0,,
+774,CR North,Acereda & Sinha,1376.4,40.0,,,
+775,Syosset,Raza & Wang,1375.68,0.0,100.0,,
+776,Cary Acad,Bezuayehu & Soldevila,1375.41,,50.0,,
+777,Maret,Armstrong & Don,1375.2,50.0,25.0,,
+778,Leland,Dubey & Qamar,1374.58,50.0,50.0,,
+779,Potomac,Gabr & Johnsen,1374.55,0.0,75.0,,
+780,Grace Church,Levy & Owens,1374.4,50.0,33.33,,
+781,Potomac,Harmeling & Vilensky,1374.37,0.0,50.0,,
+782,Harker,Georgiev & Zhang,1374.25,33.33,66.67,,
+783,North Allegheny,Birnbaum & Liu,1374.01,40.0,42.86,,
+784,Hopkinton,Amigud & Mathur,1373.58,33.33,50.0,,
+785,Newton South,Deshmukh & Lu,1373.55,25.0,50.0,,
+786,Colony,Harb & Tiwari,1372.84,50.0,50.0,,
+787,Harker,Goel & Lin,1372.72,50.0,50.0,,
+788,Robinson,Barna & Madabhushanam,1372.09,33.33,66.67,,
+789,Milpitas,Mathur & Pradhan,1371.95,60.0,28.57,,
+790,Mountain View,Zhou & Zhou,1371.74,22.22,55.56,,
+791,American Heritage Palm Beach,Pasupuleti & Patel,1371.68,50.0,50.0,,
+792,Ransom Everglades,Barrington & Chinoy,1370.57,0.0,40.0,,
+793,Scarsdale,Andrade & Wang,1368.4,30.0,100.0,,
+794,Centennial HS (MD),Ahirrao & Walvekar,1368.27,33.33,66.67,,
+795,Westview,Liang & Zhou,1367.72,50.0,50.0,,
+796,Lassiter,Aramburu Ibarra & Lukens,1367.28,28.57,50.0,,
+797,Honor,Oh & Raichura,1363.78,33.33,50.0,,
+798,Pingry,Cole-Boksner & Diao,1363.76,33.33,33.33,,
+799,Archbishop Mitty,Cheng & Dolgunov,1363.37,33.33,66.67,,
+800,Able2Shine,Ballon & Zhang,1363.14,50.0,50.0,,
+801,Ivy,Dahiya & Karthik,1362.82,0.0,60.0,,
+802,Durham,Gao & Nanzer,1362.53,40.0,0.0,,
+803,Oxbridge,Macias & Shrikhande,1362.5,50.0,50.0,,
+804,Iowa City West,Abudagga & Dudeja,1361.9,60.0,0.0,,
+805,Head-Royce,Reddy & Weiss,1361.69,40.0,0.0,,
+806,Lexington,Basu & Ustun,1361.52,16.67,66.67,,
+807,Cranbrook,Chen & Kumbar,1360.96,50.0,25.0,,
+808,Grace Church,Scurlock & Valazzi,1360.12,16.67,50.0,,
+809,Taipei American,Kuo & Zhong,1358.72,25.0,0.0,,
+810,Bellarmine College Prep,Bhatia & Jilani,1357.01,33.33,33.33,,
+811,Taipei American,Ma & Shih,1356.92,33.33,50.0,,
+812,Homewood-Flossmoor,McEowen & Robinson,1356.57,100.0,25.0,,
+813,West Windsor Plainsboro South,Chandani & Mor,1356.25,22.22,66.67,,
+814,Mission San Jose,Chokshi & Lu,1356.09,75.0,0.0,,
+815,Campbell Hall,Hein-Martin & McCullers,1355.45,25.0,0.0,,
+816,Los Altos,Los Altos BJ,1354.17,,50.0,,
+817,Bonita Vista,Clark & Finch,1353.89,0.0,75.0,,
+818,Equality Independent,Kancharla & Verma,1352.72,0.0,75.0,,
+819,Cypress Bay,Chittiprol & Pham,1352.53,60.0,0.0,,
+820,Strake Jesuit College Prep,Chen & Choi,1352.53,37.5,50.0,,
+821,Niles West,Kretsos & Schaefer-Feldman,1352.51,0.0,100.0,,
+822,Stuyvesant,Wei & Wei,1350.95,25.0,50.0,,
+823,Collegiate,Srivastava & Swinton,1350.66,0.0,75.0,,
+824,National Debate Club (NDC),Chan & Ganesh,1349.6,50.0,25.0,,
+825,Hudson,Marangoni & Moore,1349.25,0.0,60.0,,
+826,Oakwood,Finkelstein & Goldsmith,1347.66,66.67,33.33,,
+827,Riverwood International Charter,Gonzales & Owens,1346.87,50.0,50.0,,
+828,Lexington,Chen & Kim,1346.84,33.33,0.0,,
+829,Eagan,Francis & Nguyen,1346.78,33.33,44.44,,
+830,Sharon,Gorumuchu & Mehta,1346.64,,50.0,,
+831,Park City,Fellow & Kuck,1346.04,,50.0,,
+832,Potomac,Kulkin & Locke,1345.55,66.67,0.0,,
+833,Success Academy HSLA-MANHATTAN,Allison & Iqra,1345.29,41.18,0.0,,
+834,Westview,Khan & Zhang,1344.43,25.0,100.0,,
+835,James Madison,Bang & Tomasino,1343.86,40.0,100.0,,
+836,Mission San Jose,Parikh & Sharma,1343.08,,33.33,,
+837,Edina,Ge & Ma,1342.98,20.0,57.14,,
+838,Harker,Kong & Zhao,1341.95,25.0,100.0,,
+839,Eden Prairie,Jain & Khatri,1340.71,100.0,40.0,,
+840,National Debate Club (NDC),Ganesh & Huh,1340.43,100.0,25.0,,
+841,Marvin Ridge,Downey & Srinivasa,1340.17,50.0,,,
+842,Collegiate,Palmer & Xu,1339.64,100.0,0.0,,
+843,Trinity,Gupta & Verdonck,1339.2,36.36,0.0,,
+844,Bronx Science,Boughal & Mamgain,1338.97,33.33,60.0,,
+845,Emerald,Metha & Verma,1338.84,50.0,25.0,,
+846,BASIS Peoria,Anoop & Nguyen,1338.68,33.33,0.0,,
+847,Midtown,Goldman & Hyken,1337.74,50.0,0.0,,
+848,Delta,Hickson & Whitaker,1337.38,40.0,,,
+849,Taipei American,Chen & Yang,1337.38,50.0,20.0,,
+850,Palo Alto,Lee & Liao,1336.83,50.0,50.0,,
+851,Lexington,Krishna & Liu,1336.03,33.33,33.33,,
+852,Cooper City,Meadows & Petrova-Woodard,1335.54,,50.0,,
+853,West Windsor Plainsboro South,Harish & Telang,1335.5,0.0,66.67,,
+854,Golden State,Jain & Surla,1335.01,28.57,60.0,,
+855,Bethesda Chevy Chase,Ange & Cruz,1332.18,25.0,100.0,0.0,
+856,Bronx Science,Deng & Lim,1332.14,0.0,50.0,,
+857,Taipei American,Lin & Shih,1332.01,33.33,0.0,,
+858,Robinson,Baker & Panos,1331.67,42.86,60.0,,
+859,National Debate Club (NDC),Ge & Ma,1331.09,66.67,33.33,,
+860,Fairmont Prep,Chen & Sidhu,1330.79,60.0,0.0,,
+861,American Heritage Broward,Arora & Muhunthan,1329.93,33.33,66.67,,
+862,Vel Phillips Memorial,Arianathan & Sadnoor,1329.07,100.0,33.33,,
+863,Arlington,Monnin-Browder & Seshadri,1328.63,50.0,0.0,,
+864,Valley Christian,Qi & Vu,1327.94,0.0,40.0,,
+865,Able2Shine,Jiang & Zhou,1326.84,50.0,50.0,,
+866,Basis Scottsdale Independent,Batra & Varada,1326.28,,,,
+867,Palm Beach Independent,Kuturu & Lee,1326.28,,,,
+868,McLean,Names TBA,1326.28,,,,
+869,BASIS Shavano,Liu & Mallikarjun,1326.28,,,,
+870,College Prep,Alhamadsheh & Cao,1325.26,0.0,40.0,,
+871,Prism Independent,Lu & Zhang,1325.16,25.0,50.0,,
+872,East Ridge,Choudhary & Mahajan,1323.73,0.0,66.67,,
+873,Marru Muralidhara Independent,Marru & Muralidhara Independent,1323.66,50.0,25.0,,
+874,Hunter,Finnie-Myers & Prasad,1323.64,27.27,57.14,,
+875,Lynbrook,Li & Xiong,1323.17,20.0,,,
+876,Success Academy HSLA-MANHATTAN,Omer & Rabinovich,1322.71,16.67,41.67,,
+877,Cupertino,Jain & Palanisamy Mythili,1322.68,33.33,33.33,,
+878,Loyola,Gonzalez & Karadkar,1322.58,50.0,50.0,,
+879,Langley,Pan & Radhakrishnani,1321.28,20.0,100.0,,
+880,Harker,Reddy & Vailaya,1320.88,80.0,14.29,,
+881,Eagan,Ahmed & Koudelka,1319.3,0.0,42.86,,
+882,Bronx Science,Hur & Zhou,1314.96,44.44,37.5,,
+883,Carnegie Vanguard,Hassan & Paul,1314.54,0.0,60.0,,
+884,New Horizons,Creque & Pena,1314.21,0.0,66.67,,
+885,Mountain Brook,Long & Noel,1314.12,0.0,50.0,,
+886,Carrollton,Neill & Walker,1313.57,33.33,66.67,,
+887,Wayzata,Hurali & Laxmana,1313.05,20.0,100.0,,
+888,Cranbrook,Modi & Swami,1312.95,,50.0,,
+889,Byram Hills,Shah & Wilt Peterson,1312.53,25.0,33.33,,
+890,Manchester Essex,Kerivan & Renehan,1312.08,66.67,0.0,,
+891,New Horizons,Carmona & Lugo,1311.97,40.0,100.0,,
+892,Palo Alto,Hua & Xu,1311.88,16.67,60.0,,
+893,Mt.Carmel,Brackman & Namjoshi,1311.77,33.33,66.67,,
+894,Fairview,Harrington & Sharma,1311.43,50.0,50.0,,
+895,West Windsor Plainsboro South,Khemka & Makkar,1311.34,0.0,60.0,,
+896,Harker,Ding & Wang,1310.54,50.0,0.0,,
+897,Mira Mesa,Bishnu & Nguyen,1309.93,28.57,50.0,,
+898,Ivy,Ahilan & Anand,1309.8,0.0,60.0,,
+899,BASIS Scottsdale,Arbit & Gupta,1308.6,50.0,0.0,,
+900,MSTW Independent,Amin & Srivastava,1308.0,50.0,33.33,,
+901,Flintridge Prep,Ding & Lavichant,1307.68,40.0,0.0,,
+902,Nueva,Cai & Cai,1307.32,25.0,46.15,,
+903,Chapel Hill,Simmons & Smith,1306.89,50.0,,,
+904,Harker,Ryu & Saksena,1306.4,42.86,45.45,,
+905,ModernBrain,Synn & Wang,1306.24,16.67,57.14,,0.0
+906,James Logan,Lukose & Shah,1305.58,66.67,16.67,,
+907,Belen Jesuit Prep,Biggs & Rhodes,1305.43,0.0,60.0,,
+908,Sharon,Enlow & Kaul,1305.32,28.57,60.0,,
+909,Lambert Independent,Kukkadapu & Kumar,1303.41,50.0,50.0,,
+910,Los Altos,Abastillas & Zhou,1302.99,25.0,50.0,,
+911,Horace Mann,Osterman & Ramos,1301.8,0.0,100.0,,
+912,Scarsdale,Scarsdale AW,1301.72,50.0,,,
+913,Milpitas,Bagui & Jain,1301.6,25.0,37.5,,
+914,Edina,Menning & Wu,1300.97,33.33,66.67,,
+915,St Paul Academy and Summit,Narayan & Senaratna,1299.52,33.33,33.33,,
+916,Germantown Friends,Chen & Ding,1299.07,0.0,25.0,,
+917,Stockdale,Hernandez & Jiang,1298.18,25.0,50.0,,
+918,Seven Lakes,Falck & Manish,1297.82,40.0,0.0,,
+919,Montgomery Blair,Li & Mane,1297.43,33.33,,,
+920,Bellarmine College Prep,Bhatia & Khurana,1296.81,0.0,66.67,,
+921,OES,Kim & Kim,1296.34,0.0,60.0,,
+922,Carnegie Vanguard,Yu & Zhu,1295.18,60.0,0.0,,0.0
+923,Sharon,Hussain & Yarlagadda,1294.88,50.0,25.0,,
+924,Brearley,Akhtar & Kim,1293.05,16.67,50.0,,
+925,Brearley,Lane & Yeh,1292.85,30.77,36.36,,
+926,Madison West,Gresch & Sydnor,1292.63,33.33,33.33,,
+927,Millburn,Patkar & Shivank,1292.04,100.0,25.0,,
+928,Canyon Crest,Kanike & Pae,1290.84,0.0,75.0,,
+929,Cranbrook,Chen & Wu,1290.64,33.33,33.33,,
+930,Olympic Heights,Cohen & Fineman,1290.34,33.33,66.67,,
+931,Vista Del Lago,Cheruku & Rajeev,1289.39,37.5,25.0,,
+932,Eagan,Khan & Patel,1289.13,50.0,30.0,,
+933,Harbinger,Cao & Liu,1288.91,60.0,0.0,,
+934,Pingry,Diao & Liu,1288.33,50.0,0.0,,
+935,St Luke's,Bui & Potter,1288.27,40.0,0.0,,
+936,Mountain House,Pandey & Suresh,1287.94,75.0,0.0,,
+937,Brother Rice,Dashnaw & Schalk,1287.41,0.0,66.67,,
+938,Honor,Jhunjhunwala & Kaur,1286.97,0.0,50.0,,
+939,College Prep,Struyk & Yearns,1286.73,25.0,50.0,,
+940,Lexington,Shah & Wang,1284.71,50.0,0.0,,
+941,Pittsburgh Central Catholic,Broderick & Wheeler,1284.27,33.33,33.33,,
+942,Sharon,Saha & Shetty,1283.74,66.67,33.33,,
+943,Montville,Panchal & Zhang,1283.67,50.0,0.0,,
+944,Jordan,Chawla & Jahingir,1282.98,25.0,50.0,,
+945,Westwood,Anadil & Kumar,1282.35,33.33,33.33,,
+946,Princeton Independent,Fan & Ren,1281.94,42.86,20.0,,
+947,Math and Science,Chunduri & Daniel,1280.21,0.0,40.0,,
+948,Friendship Independent,Parker & Rigsby,1279.41,0.0,50.0,,
+949,American Heritage Palm Beach,Grover & Tudor-Pirvutoiu,1279.2,,33.33,,
+950,Acton-Boxborough,Bajwa & Prabhakar,1279.12,16.67,45.45,,
+951,Archbishop Mitty,Bose & Lai,1278.62,,33.33,,
+952,Lexington,Ali & Wang,1277.71,50.0,25.0,,
+953,Lake Travis,Kovvuri & More,1277.36,50.0,0.0,,
+954,Townsend Harris,Lianos & Roth,1277.34,33.33,33.33,,
+955,Byram Hills,Bobra & Shevde,1277.25,25.0,50.0,,
+956,Lambert,Patil & Verma,1275.44,50.0,0.0,,
+957,Trinity,Cardoza & Wright,1275.09,25.0,100.0,,
+958,Cary Acad,Chen & Liu,1274.97,100.0,25.0,,
+959,Townsend Harris,Medage & Pavone,1273.38,66.67,0.0,,
+960,Albuquerque,Grandhe & Rounds,1273.3,0.0,66.67,,
+961,Syosset,Farooq & Gill,1272.88,25.0,50.0,,
+962,Maret,Gordon & Lentz,1272.72,0.0,40.0,,
+963,Belen Jesuit Prep,Garces & Gonzalez,1272.06,50.0,33.33,,
+964,Strake Jesuit College Prep,Huang & Shi,1270.05,,40.0,,
+965,Byram Hills,Abbaspour & Contreras,1269.82,0.0,50.0,,
+966,Plano East,Arunkumar & Thai,1269.54,66.67,0.0,,
+967,BASIS Peoria,Chatterjee & Naik,1269.48,33.33,25.0,,
+968,Helix Charter,Lara & Reams,1269.09,,50.0,,
+969,Belen Jesuit Prep,Cordero & Gonzalez,1268.89,0.0,50.0,,
+970,Xavier,Eversley & Hoffman,1268.83,0.0,33.33,,
+971,Durham,De Posson De Wanfercee & Gao,1268.8,0.0,50.0,,
+972,VDA - Vancouver,Huang & Wang,1268.73,25.0,0.0,,
+973,Chaminade,Franzke & Gustavson,1268.68,50.0,33.33,,
+974,Jellyfish Independent,Cui & Fan,1268.61,0.0,100.0,,
+975,Ivy,Cho & Wajeehuddin,1268.59,,33.33,,
+976,Los Altos,Chan & Ing,1268.57,33.33,33.33,,
+977,Brookfield East,Channashetti & Singh,1267.09,25.0,100.0,,
+978,Broughton,Jordan & Sanburg,1267.0,30.0,33.33,,0.0
+979,Syosset,Gao & Wong,1265.62,33.33,16.67,,
+980,Arlington,Chen & Seshadri,1263.95,33.33,33.33,,
+981,Milpitas,Maurya & Nugroho,1263.93,33.33,33.33,,
+982,Rowland Hall,Asad & Asad,1263.83,0.0,40.0,,
+983,Edgewood,Bruce & McVicker,1262.97,33.33,37.5,,
+984,Plano Senior,Logozzo & Stall,1262.18,40.0,0.0,,
+985,Oxford,Milinovich & Parsons,1262.01,0.0,50.0,,
+986,Trinity,Boston & Li,1261.91,0.0,50.0,,
+987,Los Altos,Balan & Lee,1261.56,33.33,33.33,,
+988,Cambridge,Wen & Xu,1261.55,33.33,66.67,,
+989,Oakwood,Chowdhury & Disney,1260.55,33.33,33.33,,
+990,NS Independent,Castillo & Singh,1259.72,20.0,100.0,,
+991,Leland,Chaudhary & Potnis,1259.69,33.33,,,
+992,Oakwood,Khosla & Robin,1259.65,0.0,42.86,,
+993,Summit,Karotki & Patel,1258.99,40.0,0.0,,
+994,Quarry Lane,Eragamreddy & Patel,1258.34,20.0,100.0,,
+995,Horace Mann,Chen & Lee,1257.03,16.67,40.0,,
+996,Saratoga,Pradhan & Wang,1256.66,16.67,50.0,,
+997,St Mary's Dominican,Johnston & Strickland,1254.75,25.0,100.0,,
+998,Blake,Munankarmy & Smith,1254.35,40.0,0.0,,
+999,Seoul Academy International School(kr),Han & Yoon,1253.3,33.33,33.33,,
+1000,Fairmont Prep,Chang & Tan,1253.27,0.0,60.0,,
+1001,Lawrenceville,Chowdhery & Sun,1252.5,,33.33,,
+1002,Cabot,Gwynne & True,1252.26,,33.33,,
+1003,Lexington,Gudipati & Kim,1252.04,0.0,66.67,,
+1004,Edina,Daggett & Wu,1251.24,0.0,50.0,,
+1005,Nightingale Bamford,Byalik & Sack,1251.17,25.0,50.0,,
+1006,Dougherty Valley,Abraham & Hua,1250.85,40.0,0.0,,
+1007,Sequoyah,New & Range,1247.51,50.0,0.0,,
+1008,Dougherty Valley,Chatterjee & Yeung,1247.32,50.0,25.0,,
+1009,Cranbrook,Zhang & Zuo,1247.07,0.0,45.45,,
+1010,Ardrey Kell,Fenn & Sachdeva,1245.82,100.0,25.0,,
+1011,Brentwood,Matheny & Yount,1245.47,0.0,40.0,,
+1012,Jasper,Li & Zhang,1244.2,33.33,,,
+1013,Southlake Carroll,Abbasi & Lingala,1243.55,0.0,40.0,,
+1014,Grand Oaks,Zientek & Zientek,1243.04,33.33,33.33,,
+1015,Cranbrook,Du & Guo,1242.73,50.0,0.0,,
+1016,Collegiate,Frank & Srivastava,1241.8,0.0,66.67,,
+1017,Valley Christian,Handy & Xiong,1241.71,25.0,47.06,,
+1018,Westwood,Dasari & Deshpande,1241.58,0.0,50.0,,
+1019,Cary Acad,Canes & Vainateya,1240.42,50.0,25.0,,
+1020,Carlsbad,Dougherty & Sarris,1240.01,50.0,,,
+1021,Bridgewater Raritan,Gaur & Roy,1238.94,33.33,,,
+1022,Lakeville North,Deepak & Mummidivarapu,1238.86,30.77,27.27,,
+1023,St Luke's,Bui & Grennan,1238.72,22.22,66.67,,
+1024,Gunn,Das & Sherazi,1238.23,50.0,25.0,,
+1025,San Marino,Alves & Moy,1237.38,25.0,50.0,,
+1026,Minnetonka,Kannan & Kannan,1236.85,20.0,42.86,,
+1027,Arlington,Monnin-Browder & Shaikh,1236.46,100.0,20.0,,
+1028,San Marino,Kim & Yao,1236.39,50.0,0.0,,
+1029,Wayzata,Gupta & Mishra,1235.95,0.0,66.67,,
+1030,Millard North,Pal & Swarna,1235.82,0.0,50.0,,
+1031,St Paul Academy and Summit,Ali & Jameel,1235.37,0.0,40.0,,
+1032,Grace Church,Bayerd & Keller,1235.1,0.0,66.67,,
+1033,ModernBrain,Hu & Zhou,1234.74,33.33,33.33,,
+1034,Deer Creek,Hoang & Jin,1233.36,40.0,0.0,,
+1035,JR Masterman,Seiferheld & Sieber,1233.08,50.0,33.33,,
+1036,West Windsor Plainsboro South,Mehta & Mehta,1232.12,55.56,0.0,,
+1037,Fairmont Prep,Ho & Scott,1231.82,0.0,40.0,,
+1038,Sharon,Awasthi & Rai,1230.88,,33.33,,
+1039,Harker,Ganesh & Lin,1230.54,0.0,50.0,,
+1040,JPG,Braquet & Fuselier,1229.42,50.0,0.0,,
+1041,Lassiter,Lal & Lukens,1228.91,33.33,33.33,,
+1042,Brooklyn Technical,Cenoble & Mochizuki,1226.94,33.33,33.33,,
+1043,Bellarmine College Prep,Belligundu & Jiang,1226.49,44.44,0.0,,
+1044,Leland,Bambawale & Mistry,1226.25,20.0,28.57,,
+1045,Acton-Boxborough,Potluri & Sharma,1226.16,37.5,20.0,,
+1046,Niles West,Fisher & Rahman,1225.17,0.0,40.0,,
+1047,Fort Lauderdale,Contreras & Ferguson,1224.21,40.0,100.0,,
+1048,Byram Hills,Contreras & Weil,1224.13,66.67,0.0,,
+1049,Grand Oaks,Moreno & Sarker,1223.67,,33.33,,
+1050,ModernBrain,Hong & Shen,1223.56,33.33,,,
+1051,Willow,Cooper & Vukelic,1223.17,0.0,75.0,,
+1052,Midwood,Cheng & Zahid,1223.09,25.0,50.0,,
+1053,William Fremd,Loka & Malik,1223.04,0.0,40.0,,
+1054,Able2Shine,Mao & Zhou,1221.35,50.0,0.0,,
+1055,Denver East,Cavens & Mohare,1221.22,50.0,50.0,,
+1056,ModernBrain,Huang & Tian,1220.05,33.33,66.67,,
+1057,Flintridge Prep,Lee & Wong,1219.1,33.33,0.0,,
+1058,Claremont,Barndt & Zhang,1218.72,50.0,0.0,,
+1059,NYCUDL Dream,Hernandez & Tairov,1218.38,0.0,50.0,,
+1060,Jellyfish Independent,Lu & Nemani,1218.13,25.0,50.0,,
+1061,St Paul Academy and Summit,Chen & Childs,1217.53,50.0,0.0,,
+1062,College Prep,Struyk & Zedlewski,1216.11,37.5,25.0,,
+1063,North Allegheny,Bharaneedharan & Goparapu,1216.07,25.0,50.0,,
+1064,Delbarton,Kim & Massey,1215.79,0.0,33.33,,
+1065,Archbishop Rummel,Lacoste & Wagar,1213.14,0.0,50.0,,
+1066,Wayzata,Fatima & Ward,1211.13,33.33,33.33,,
+1067,Wayzata,Fatima & Singh,1210.31,0.0,40.0,,
+1068,Marvin Ridge,Andrade & Carroll,1209.4,33.33,,,
+1069,Mountain View,Shastry & Shastry,1206.76,25.0,100.0,,
+1070,San Marino,Cheung & Wang,1205.99,50.0,25.0,,
+1071,East Ridge,Kuanar & Nanda,1205.57,0.0,25.0,,
+1072,Harker,Hu & Sancheti,1205.4,0.0,50.0,,
+1073,Hunter,Lin & Piao,1204.96,50.0,33.33,,
+1074,Gabrielino,Li & Pistohl,1204.46,100.0,0.0,,
+1075,Middleton,Do & Jackman,1203.25,50.0,25.0,,
+1076,Willow,Foster & Lutz,1202.98,0.0,40.0,,
+1077,Livingston,Jetty & Ramkumar,1202.51,40.0,33.33,,
+1078,Willow,Joshi & Macleod,1202.06,0.0,50.0,,
+1079,Flintridge Prep,Harris & Lyu,1202.03,0.0,50.0,,
+1080,Edgewood,Cox & Dishaw,1201.24,50.0,25.0,,
+1081,Altamont,Shah & Vedre Kyanam,1200.6,25.0,0.0,,
+1082,American,American DJ,1200.4,33.33,100.0,,
+1083,Grapevine,Limosnero & Mittal,1200.24,25.0,50.0,,
+1084,Cranbrook,Yun & Zhang,1199.41,0.0,40.0,,
+1085,Taipei American,Kao & Wu,1199.36,20.0,100.0,,
+1086,Westview,Indlamuri & Kun,1199.09,33.33,,,
+1087,L C Anderson,Doyle & Noes,1198.49,40.0,0.0,,
+1088,Gunn,Jin & Sashikanth,1198.23,25.0,50.0,,
+1089,Nueva,Castillo & Lee,1197.6,28.57,40.0,,
+1090,Cranbrook,Juarez & Turner,1196.52,100.0,20.0,,
+1091,Acton-Boxborough,Li & Sivasenthil,1194.06,33.33,26.67,,
+1092,Cambridge,Glomsrud & Lewis,1193.48,0.0,60.0,,
+1093,Dulles,Batta & Pera,1191.63,,33.33,,
+1094,Los Altos,Chung & Khaunte,1191.2,0.0,50.0,,
+1095,FAU,Katkuri & Rahaman,1189.28,66.67,0.0,,
+1096,McLean,Sandhu & Vazquez,1188.72,25.0,0.0,,
+1097,Wheatley,Ginu & O'Malia,1188.2,66.67,0.0,,
+1098,Delta,Pirela & Trevino,1187.73,0.0,66.67,,
+1099,Mountain Brook,Druxman & Portera,1186.76,16.67,20.0,,
+1100,Able2Shine,Hilker & Nguyen,1186.04,57.14,0.0,,
+1101,ModernBrain,Hong & Talos,1185.82,66.67,33.33,,
+1102,Thomas Jefferson HSST Independent,Kim & Vuppala,1185.74,0.0,100.0,,
+1103,Browning,Armstrong-Shakib & Jin,1185.46,,33.33,,
+1104,Lakeville North,Dampanaboyina & Madhan Kumar,1185.33,25.0,50.0,,
+1105,Grace Church,Olley & Waddell-Rodriguez,1184.38,,33.33,,
+1106,Mission San Jose,Parasumanna & Waria,1183.9,44.44,25.0,,
+1107,East Ridge,Johannsen & Odowa,1183.4,40.0,0.0,,
+1108,Browning,Jin & Vogel,1182.88,33.33,,,
+1109,Lakeville North,Dampanaboyina & Usmani,1182.09,33.33,33.33,,
+1110,George Washington,Mukayess & Weyls,1179.57,0.0,50.0,,
+1111,Cranbrook,Li & Wang,1179.04,28.57,27.27,,
+1112,Harker,Ding & Qiao,1179.02,66.67,0.0,,
+1113,Ridge,Pant & Piancazzo,1178.89,0.0,50.0,,
+1114,George,Yao & Yoder,1178.86,66.67,0.0,,
+1115,BASIS Phoenix,Bankar & Potnuru,1178.8,25.0,50.0,,
+1116,Byram Hills,Contreras & Gish,1178.7,0.0,100.0,,
+1117,McDowell,Greenberg & Hussain,1178.33,0.0,40.0,,
+1118,West Windsor Plainsboro South,Jagtap & Makkar,1177.62,0.0,40.0,,
+1119,St Luke's,Omodunbi & Van Riper,1176.75,0.0,50.0,,
+1120,Denver East,Donson & Fessler,1176.55,33.33,33.33,,
+1121,Collegiate,Finstad & Warner,1174.67,33.33,33.33,,
+1122,BASIS Phoenix,Jain & Thakur,1173.46,50.0,0.0,,
+1123,Austin Peace,Karim-Ali & Sattar,1172.89,20.0,,,
+1124,Bronx Science,Dugar & Patel,1172.73,0.0,33.33,,
+1125,Lexington,Kim & Pu,1170.63,25.0,50.0,,
+1126,Wheatley,Bahl & Lee,1170.32,40.0,0.0,,
+1127,Austin Peace,Imran & Zeidan,1170.06,20.0,,,
+1128,American Heritage Broward,Chawla & Comess,1169.3,0.0,50.0,,
+1129,Ivy Bridge,Nie & Xu,1167.62,50.0,25.0,,
+1130,Lexington,Dalmia & Khwaja,1166.84,22.22,40.0,,
+1131,St Luke's,Massey & Potter,1166.51,0.0,40.0,,
+1132,South Fork,Ensor & Lezza,1166.51,40.0,0.0,,
+1133,Westwood,Kuntikanamata & Wu,1165.55,0.0,50.0,,
+1134,Gettysburg Area,Hasis & Russell,1165.17,0.0,33.33,,
+1135,Levine Middle,Biswas & Pang,1164.76,25.0,50.0,,
+1136,Grace Church,Gomez & Silverstein,1160.19,66.67,0.0,,
+1137,Michael E. DeBakey,Manyam & Mohanty,1158.39,40.0,0.0,,
+1138,Austin Peace,Ali & Uddin,1157.08,50.0,0.0,,
+1139,Middleton,Thiam & Tsipotou,1157.03,33.33,33.33,,
+1140,New York State Independent,Goenka & Xiong,1156.59,20.0,100.0,,
+1141,Seven Lakes,Capule & Manish,1156.19,0.0,40.0,,
+1142,Dowling Catholic,Crockett & Walker,1154.24,0.0,66.67,,
+1143,Al-Hadi,Naqvi & Sadiq,1153.88,0.0,66.67,,
+1144,Claremont,Alex & Granillo,1153.6,25.0,50.0,,
+1145,NAVI,Kim & Kim,1153.37,0.0,50.0,,
+1146,Laguna Beach,Johnson & Yang,1153.3,50.0,0.0,,
+1147,Canyon Crest,Park & Tak,1152.95,20.0,42.86,,
+1148,Quarry Lane,Agarwal & Dhoat,1152.17,25.0,0.0,,
+1149,Bronx Science,Chen & Sooriyakumar,1151.26,0.0,50.0,,
+1150,Nightingale Bamford,Nightingale Bamford FY,1151.2,0.0,,,
+1151,Taipei American,Shen & Tee,1151.12,60.0,0.0,,
+1152,James Logan,Advani & Juvekar,1150.43,0.0,33.33,,
+1153,Rancho Bernardo,Mascayano & Mhaske,1150.32,40.0,0.0,,
+1154,Bergen,Kathawala & Singh,1149.21,66.67,0.0,,
+1155,JR Masterman,Miller & Seder,1147.24,0.0,40.0,,
+1156,Honor,Kim & Pham,1145.91,0.0,40.0,,
+1157,ModernBrain,Lee & Sachdeva,1145.15,0.0,50.0,,
+1158,Cary Acad,Bowles & Hong,1144.1,50.0,0.0,,
+1159,Packer Collegiate Institute,Carrazza & Veksler,1144.0,33.33,16.67,,
+1160,Brooklyn Technical,Kehrer & Zhang,1143.86,33.33,33.33,,
+1161,East Ridge,Janakiraman & KC,1143.85,33.33,33.33,,
+1162,Byram Hills,Byram Hills DG,1143.48,,0.0,,
+1163,Bishop Moore Catholic,Francis & Warren,1143.45,0.0,40.0,,
+1164,Theodore Roosevelt,Koganti & Sorenson,1141.72,25.0,0.0,,
+1165,Thomas Edison EnergySmart Charter,Patel & Shah,1141.69,0.0,40.0,,
+1166,St Paul Academy and Summit,Hatch & Itzkowitz,1139.94,25.0,50.0,,
+1167,American Heritage Palm Beach,Bejinki & Pham,1139.41,33.33,0.0,,
+1168,Wayzata,Narang & Vivekanandnan,1139.05,20.0,100.0,,
+1169,Mira Mesa,Hariram & Phung,1139.0,25.0,22.22,,
+1170,South Fork,Ensor & Kaul,1138.3,0.0,50.0,,
+1171,Myers Park,Hankins & Lomeli,1138.2,0.0,40.0,,
+1172,Westwood,Gong & Kumar,1136.86,25.0,40.0,,
+1173,Math and Science,Gu & Kodali,1136.73,25.0,25.0,,
+1174,Potomac,Sang & Wang,1135.96,0.0,33.33,,
+1175,Chapin,Joerg & Yi,1135.57,14.29,75.0,,
+1176,San Marino,Jen & Malmstadt,1134.87,33.33,33.33,,
+1177,Claremont,Chae & Xie,1134.58,0.0,100.0,,
+1178,Blake,Munene & Zhang,1134.56,25.0,50.0,,
+1179,Los Altos,Gadh & Garg,1134.16,,33.33,,
+1180,St Luke's,Grennan & Hill,1134.03,40.0,0.0,,
+1181,Cranbrook,Gao & Guo,1132.76,33.33,0.0,,
+1182,Marvin Ridge,Arora & Chithamur,1132.47,0.0,66.67,,
+1183,St Francis,Arora & Gupta,1131.98,42.86,20.0,,
+1184,Gunn,Llamas & Lo,1131.74,25.0,25.0,,
+1185,Olympia,Gopaul & Kaur,1130.84,0.0,40.0,,
+1186,Cardinal Gibbons,Hott & Monaghan,1130.15,0.0,33.33,,
+1187,Mission Vista,Asrilant & Nguyen,1129.89,33.33,,,
+1188,Potomac,Bauer & DuFour,1129.71,50.0,0.0,,
+1189,East Ridge,Kuanar & Namgung,1128.01,50.0,0.0,,
+1190,Milpitas,Naing & Yin,1127.96,0.0,33.33,,
+1191,Bethesda Chevy Chase,Rashkin & Wade,1127.35,40.0,,,
+1192,West Des Moines Valley,Landry & Wang,1126.47,50.0,25.0,,
+1193,Wayzata,Badenehal & Hurali,1126.45,33.33,,,
+1194,Ardrey Kell,Fenn & Sheth,1126.42,0.0,50.0,,
+1195,Honor,Ko & Sharma,1126.21,66.67,0.0,,
+1196,Hill,Barnes & Hu,1125.92,0.0,25.0,,
+1197,Wayzata,Kannan & Potti,1125.56,0.0,50.0,,
+1198,Conroe,Conroe Carbajal & Stinnett-Mccabe,1124.56,0.0,,,
+1199,Bethesda Chevy Chase,Barbero & Barbero,1124.32,33.33,50.0,,
+1200,St Mary's Hall,Cho & Muhlig,1124.31,50.0,0.0,,
+1201,McLean,Park & Wibowo,1123.62,0.0,100.0,,
+1202,Cypress Bay,Gittelsohn & Sanchez,1123.37,33.33,,,
+1203,Bellarmine College Prep,Belligundu & Liu,1121.84,30.0,0.0,,
+1204,Hunter,Bobulescu & Tarr,1121.41,30.0,50.0,,
+1205,Colegio Menor,Albuja & Zamora,1121.36,40.0,0.0,,
+1206,Chapin,Kleban & Xia,1120.06,50.0,0.0,,
+1207,Potomac,O'Connell & Yoo,1118.48,25.0,100.0,,
+1208,ModernBrain,Chiu & Tak,1118.33,50.0,25.0,,
+1209,St Augustine,Davis & Hamilton,1117.37,0.0,50.0,,
+1210,Cranbrook,Gao & Kim,1114.81,0.0,40.0,,
+1211,Goog LeBobables,Andhe & Bharadwaj,1114.47,25.0,50.0,,
+1212,St.Albans Cathedral,Hart III & Pistilli,1112.99,66.67,0.0,,
+1213,Bronx Science,Benabdennour & Sarkissian,1112.31,0.0,28.57,,
+1214,Math and Science,Kesharwani & Thiegs,1111.76,50.0,22.22,,
+1215,Speech and Debate India,Arambhan & Sule,1110.91,0.0,100.0,,
+1216,ModernBrain,Hwang & Wei,1110.4,0.0,40.0,,
+1217,Southlake Carroll,Iyer & Khandelwal,1109.84,0.0,33.33,,
+1218,Lincoln-Sudbury,Karmacharya & Lin,1109.49,50.0,0.0,,
+1219,Emerald,Devnani & Satish,1109.31,25.0,22.22,,
+1220,Brooklyn Technical,Cenoble & Shoykhet,1107.24,20.0,100.0,,
+1221,Westview,Arakawa & Kun,1105.92,20.0,100.0,,
+1222,Northfield Mount Hermon,Northfield Mount Hermon CC,1104.89,0.0,,,
+1223,Ardrey Kell,Pereira & Shivakumar,1104.87,0.0,40.0,,
+1224,St Andrew's Episcopal,Ogburn & Sethi,1104.62,50.0,25.0,,
+1225,Seven Lakes,Balasubramanian & Thatola,1104.22,40.0,0.0,,
+1226,Delta,St. Clair & Whitaker,1103.06,0.0,33.33,,
+1227,VDA - Vancouver,Liang & Teng,1101.81,0.0,40.0,,
+1228,Lake Mary,Ahmar & Kuruvilla,1100.54,0.0,33.33,,
+1229,Hudson,Campbell & Nepal,1100.5,,0.0,,
+1230,Ballantyne Ridge,Biswas & Dhavalikar,1099.76,33.33,,,
+1231,Hunter,Bao & Piao,1098.71,0.0,50.0,,
+1232,Canyon Crest,Tulsi & Tulsi,1097.21,50.0,25.0,,
+1233,Winchester,Huang & Saha,1096.01,0.0,25.0,,
+1234,Harker,Iyer & Jain,1093.29,25.0,50.0,,
+1235,Midtown,Parssinen & Smearman,1091.31,0.0,50.0,,
+1236,Newton North,Newton North ZH,1089.92,50.0,0.0,,
+1237,East Mecklenburg,Jha & Sundaram,1088.96,0.0,50.0,,
+1238,Oakwood,Kurstin & Pathak,1088.67,20.0,100.0,,
+1239,Carlsbad,Mangan & Neumann,1087.1,33.33,33.33,,
+1240,Bergen,Nanabolu & Patel,1086.36,0.0,50.0,,
+1241,Westview,Han & Zhang,1085.06,50.0,0.0,,
+1242,Boca Raton,Pena-Wilson & Wade,1084.56,,0.0,,
+1243,St Luke's,Potter & Woodfork,1082.52,20.0,,,
+1244,Weston,Kim & Vance,1082.25,33.33,33.33,,
+1245,Chaminade,Olson & Schwarz,1079.77,50.0,25.0,,
+1246,Midwood,Fitenko & Khidirova,1079.19,25.0,0.0,,
+1247,Olympia,Kaur & Niemas,1078.03,0.0,50.0,,
+1248,Madison West,Colbert & Gresch,1077.79,16.67,,,
+1249,Helix Charter,Covarrubias & Lasaath,1074.63,50.0,0.0,,
+1250,Berkeley Carroll,Holz & Synesael,1073.83,0.0,50.0,,
+1251,Waring,Lorber Goodman & Ragalevsky,1073.66,0.0,50.0,,
+1252,Bethesda Chevy Chase,Sterling & Tongberg,1073.63,0.0,50.0,,
+1253,Medina Senior,Laurence & Nolan,1072.16,20.0,0.0,,
+1254,James Logan,Batra & Bellakka,1071.92,0.0,40.0,,
+1255,Westwood,Kumar & Vudutalapally,1069.13,0.0,100.0,,
+1256,Dulles,Chippalthurty & Grover,1067.53,12.5,50.0,,
+1257,Byram Hills,Byram Hills WC,1065.99,,0.0,,
+1258,Loyola Blakefield,Kiyatkin & Taylor,1065.66,25.0,0.0,,
+1259,Frederick Douglass,Dright & Richardson,1064.75,20.0,0.0,,
+1260,Keystone,Bell & Sana,1064.06,0.0,50.0,,
+1261,Chelmsford,Pathak & Shah,1063.42,40.0,0.0,,
+1262,Seminole,Seminole LV,1062.59,,0.0,,
+1263,Austin Peace,Akkouh & Rizwan,1061.85,25.0,50.0,,
+1264,James Bowie,Reagan Huckabee & Tia Verghese,1060.91,0.0,0.0,,
+1265,Sophie B. Wright Institute Of Academic Excellence,Curtis & Smith,1060.02,50.0,0.0,,
+1266,Berkeley Carroll,Corkery & Trujillo,1058.92,25.0,0.0,,
+1267,Austin Peace,Abu-Ghazaleh & Elessawy,1058.82,20.0,,,
+1268,Seven Lakes,Rajkumar & Roy,1058.21,0.0,40.0,,
+1269,Nightingale Bamford,Finkelstein & Walkush,1056.91,33.33,33.33,,
+1270,Harker,Hu & Shen,1056.29,50.0,25.0,,
+1271,Quarry Lane,Chaudhry & Gupta,1056.18,0.0,50.0,,
+1272,Christopher Columbus,Menes & Sosa,1054.65,18.18,15.38,,
+1273,Mountain Brook,Brasher & Stiles,1054.62,25.0,50.0,,
+1274,Colegio Menor,RODRIGUEZ HOLGUIN & Sanchez,1054.52,33.33,33.33,,
+1275,Thomas Edison EnergySmart Charter,Salunke & Shinde,1054.52,0.0,50.0,,
+1276,Richard Montgomery,Richard Montgomery LD,1053.86,0.0,25.0,,
+1277,Packer Collegiate Institute,Germain & Hermann,1053.76,16.67,20.0,,
+1278,Winchester,Koeller & S,1053.49,0.0,25.0,,
+1279,St Luke's,Grady & Pavlatos,1053.45,20.0,,,
+1280,Math and Science,Ambo & Nasser,1052.89,0.0,0.0,,
+1281,Bonita Vista,Blanco Flores & Hoffman,1051.27,20.0,0.0,,
+1282,Mountain View,Rinn & Schulz,1051.27,25.0,25.0,,
+1283,Middleton,Middleton CS,1047.96,0.0,,,
+1284,Bonita Vista,Mashburn & Mercado,1046.99,50.0,25.0,,
+1285,Wayzata,Badenehal & Shawkat,1045.11,25.0,0.0,,
+1286,Collegiate,Kahn & Kulman,1044.42,33.33,0.0,,
+1287,Westwood,Chen & Rodriguez,1044.07,50.0,25.0,,
+1288,Claremont,Barndt & Xie,1043.02,20.0,0.0,,
+1289,Blake,Munene & Pflaum,1039.69,0.0,100.0,,
+1290,Blake,Abdihalim & Aden,1039.33,16.67,,,
+1291,Jasper,Guo & Ong,1038.93,25.0,0.0,,
+1292,LAMP,Aggarwal & Hurst,1037.96,25.0,25.0,,
+1293,Olympia,Gandhi & Nakhleh,1035.18,0.0,40.0,,
+1294,Wayzata,Mercado & Reddy,1034.13,14.29,25.0,,
+1295,Madison West,Sachs & Van Wormer,1033.62,0.0,25.0,,
+1296,ModernBrain,Ji & Nian,1032.61,33.33,33.33,,
+1297,Germantown Friends,Kim & Wailoo,1032.5,16.67,,,
+1298,Granada Hills Charter,Park & Patel,1030.83,0.0,40.0,,
+1299,Medina Senior,Shimko & Sin Chhabra,1029.09,,20.0,,
+1300,Chapin,Cattani & Waheed,1026.26,20.0,,,
+1301,Cranbrook,Dong & Johnson,1025.2,37.5,0.0,,
+1302,Columbus,Choo & Hunter,1025.15,,16.67,,
+1303,Montgomery Blair,Montgomery Blair LL,1023.36,,0.0,,
+1304,Mira Mesa,Baaten & Munshi,1022.54,0.0,66.67,,
+1305,Sequoyah,Arriaga & Snook,1021.88,0.0,25.0,,
+1306,Colegio Menor,Izurieta & Yepez,1021.61,33.33,0.0,,
+1307,Math and Science,Balasubramaniam & Yang,1020.83,20.0,0.0,,
+1308,ModernBrain,Hu & Synn,1020.32,0.0,20.0,,
+1309,Canyon Crest,Tak & Tulsi,1019.64,16.67,,,
+1310,Cabot,Chambers & Culpepper,1018.98,0.0,20.0,,
+1311,Millard North,Li & Venkateswaran,1016.96,33.33,0.0,,
+1312,Montgomery,Baker & Britt,1016.8,20.0,0.0,,
+1313,Cooper City,Cooper City BR,1016.28,,0.0,,
+1314,Denver East,Farrell & Zabarsky,1015.64,20.0,0.0,,
+1315,Nexus,Aly & Huynh,1015.2,33.33,0.0,,
+1316,Dougherty Valley,Jambhekar & Muppala,1014.45,33.33,,,
+1317,Princeton Independent,Srivastava & Wang,1013.57,28.57,0.0,,
+1318,Quarry Lane,Anantharaman & Lao,1013.11,33.33,0.0,,
+1319,Archbishop Mitty,Duvvuru & Karuppusami,1011.56,50.0,0.0,,
+1320,Packer Collegiate Institute,Patel & Seegopaul,1011.51,33.33,0.0,,
+1321,Potomac,Bulusu & Pan,1009.63,33.33,0.0,,
+1322,Vel Phillips Memorial,Vel Phillips Memorial RM,1008.77,,0.0,,
+1323,William Fremd,Ravi & Sajja,1008.54,0.0,25.0,,
+1324,Hunter,Galiceanu & Wen,1007.81,20.0,,,
+1325,Lawrenceville,Nilakantra & Willabus,1006.1,25.0,0.0,,
+1326,Ardrey Kell,Kolichala & Sheth,1005.26,0.0,20.0,,
+1327,Strath Haven,Henzel & Oblak,1004.48,0.0,20.0,,
+1328,Potomac,Amin & Pittman,1004.04,0.0,25.0,,
+1329,Langley,Conners & Kosandal,1003.96,0.0,50.0,,
+1330,Irvington,Kumari & Srivastava,1002.79,0.0,50.0,,
+1331,Austin Peace,Elsayed & Nasr,1000.24,0.0,100.0,,
+1332,Flintridge Prep,Eitan & Ma,1000.01,0.0,33.33,,
+1333,St Mary's Hall,Tamez & Trivedi,998.83,20.0,,,
+1334,Cranbrook,Ding & Li,998.58,50.0,10.0,,
+1335,Amador Valley Independent,Joenaidy & Nguyen,996.57,0.0,40.0,,
+1336,Frazer,Dudas & Ramkrishnan,996.03,0.0,0.0,,
+1337,Sequoyah,France & Khan,994.65,0.0,50.0,,
+1338,Los Altos,Chen & Lin,994.45,16.67,,,
+1339,Ivy,Liu & Zhu,994.21,0.0,25.0,,
+1340,Granada Hills Charter,Gujarathi & Patel,993.23,33.33,33.33,,
+1341,Mountain Brook,Adams & Flowers,992.76,0.0,33.33,,
+1342,Jasper,Chadalawada & Sarkar,992.13,0.0,33.33,,
+1343,Mountain Brook,Murphy & Pringle,991.06,0.0,33.33,,
+1344,Grand Oaks,Bettencourt & Quevedo,990.33,33.33,0.0,,
+1345,Campbell Hall,Livingston & Salvatore,989.15,0.0,25.0,,
+1346,Alliance,Singh & Tharakan,988.54,,33.33,,
+1347,ModernBrain,Mackin & Yu,986.37,50.0,0.0,,
+1348,Packer Collegiate Institute,Luft & Williams-Clarke,983.55,0.0,25.0,,
+1349,Milpitas,Gandhi & Jain,983.52,14.29,20.0,,
+1350,Westview,Westview NM,982.16,0.0,,,
+1351,Fairmont Prep,Mao & Shen,981.24,0.0,33.33,,
+1352,Beaver,Faylor & Marshall,978.49,33.33,0.0,,
+1353,Nightingale Bamford,Finkelstein & Ju,977.43,0.0,25.0,,
+1354,Oxbridge,Mason & Shrikhande,976.0,0.0,25.0,,
+1355,Colegio Menor,Armstrong & Yunez,975.3,25.0,0.0,,
+1356,West Windsor Plainsboro South,Ajas & Khemka,974.68,33.33,0.0,,
+1357,Mt.Carmel,López & Solomakos,974.5,0.0,50.0,,
+1358,Pittsburgh Central Catholic,Hunt & Setzler,971.46,20.0,0.0,,
+1359,Mission San Jose,Agarwal & Ghosh,968.83,0.0,33.33,,
+1360,Park City,Carlson & Ziegler,967.84,33.33,0.0,,
+1361,Lake Travis,Bode & O'Shannessy,967.41,16.67,,,
+1362,Coppell,Balaji & Gutta,967.29,50.0,0.0,,
+1363,Lambert,Agarwal & Ganesh,966.19,0.0,33.33,,
+1364,Math and Science,Ahmad & Tadesse,966.05,0.0,25.0,,
+1365,Our Lady of Good Counsel,Colter & Vilensky,965.05,0.0,33.33,,
+1366,Lake Highland Prep,Gallan & Langton,962.3,0.0,25.0,,
+1367,Bethesda Chevy Chase,Forgotson & Phillips,962.01,0.0,100.0,,
+1368,Montville,Lu & Nagapurkar,958.64,25.0,0.0,,
+1369,Winston Churchill,Hill & Shuler,958.03,0.0,50.0,,
+1370,Cypress Bay,Malihot & Veron,957.24,33.33,0.0,,
+1371,Phillipsburg,Archer & Deol,956.04,0.0,25.0,,
+1372,Sequoyah,Niemiec & Valentine,954.1,16.67,,,
+1373,Coronado HS,Burton & Dehner,953.89,0.0,50.0,,
+1374,CR North,DiCicco & Luce,951.78,0.0,100.0,,
+1375,Loyola,Wilson & Yiu,951.36,0.0,50.0,,
+1376,Belen Jesuit Prep,Caballero & Cordero,951.18,0.0,25.0,,
+1377,Jellyfish Independent,Cui & Song,950.17,0.0,28.57,,
+1378,George,Dai & Talapaneni,949.73,25.0,0.0,,
+1379,Berkeley Carroll,Hirsch & Moody,948.84,20.0,0.0,,
+1380,Alliance,Laiwalla & Sadhu,948.61,20.0,0.0,,
+1381,West Des Moines Valley,Battani & Peterson,948.43,20.0,0.0,,
+1382,Bronx Science,Abeywickrama & Syrou,946.6,20.0,0.0,,
+1383,Brooklyn Technical,Schwartzman & Zhang,946.39,25.0,0.0,,
+1384,Bellarmine College Prep,Gokul & Ren,942.61,16.67,33.33,,
+1385,Xaverian,Laletin & McGeary,942.4,50.0,0.0,,
+1386,La Salle College Prep,Chen & Liu,932.69,0.0,33.33,,
+1387,Woodside,Brown & Lamberson,932.39,0.0,100.0,,
+1388,JPG,Grimley & Herpin,931.26,0.0,20.0,,
+1389,Al-Hadi,Bukhari & Raji,930.64,25.0,0.0,,
+1390,JR Masterman,Clinton & Zhao,929.77,25.0,0.0,,
+1391,Chapin,Grabowski-Shaikh & Paull,929.35,20.0,0.0,,
+1392,South Mecklenburg HS,Andrawis & Todd,926.79,20.0,0.0,,
+1393,Sacramento-Country Day,Sacramento-Country Day PM,926.66,0.0,0.0,,
+1394,Half Hollow Hills HS East,Lau & Mathew,925.8,0.0,25.0,,
+1395,Fort Atkinson,Crossman & Vu,925.34,0.0,25.0,,
+1396,Dougherty Valley,Choi & Prashanth,923.99,0.0,20.0,,
+1397,Haverford,Kedikoglou & Lee,920.9,33.33,0.0,,
+1398,New Horizons - Stgo,Valdez & Williams,919.86,0.0,33.33,,
+1399,Harbinger,Li & Zhou,919.39,0.0,50.0,,
+1400,Episcopal HS - Houston Bellaire,Li & Yared,917.03,20.0,,,
+1401,Quarry Lane,Kim & Shivnani,916.24,33.33,0.0,,
+1402,Fairmont Prep,Savdharia & Tanner,916.01,0.0,25.0,,
+1403,Chanhassen,Clark & Johnson,915.57,33.33,0.0,,
+1404,Quarry Lane,Goel & Zhang,913.69,20.0,0.0,,
+1405,Cranbrook,Ding & Ouyang,912.67,33.33,0.0,,
+1406,ModernBrain,Dai & Gu,912.25,50.0,0.0,,
+1407,St Paul Academy and Summit,Messier & Parnell,910.61,16.67,,,
+1408,ModernBrain,Rupani & Zhi,906.78,0.0,20.0,,
+1409,Interlake,Kim & Ravi,905.74,0.0,0.0,,
+1410,Clark,Chokshi & Narayanan,905.21,0.0,20.0,,
+1411,Nightingale Bamford,Boateng & Rownd,904.51,0.0,20.0,,
+1412,Palm Harbor,Keleny & Patel,903.54,50.0,0.0,,
+1413,Middleton,Groshkova & Sandeep,903.43,0.0,25.0,,
+1414,Seven Lakes,Chamoli & Fan,902.08,33.33,0.0,,
+1415,New York State Independent,New York State Independent CT,902.05,0.0,0.0,,
+1416,Xaverian,Ali & Rubano,900.4,0.0,20.0,,
+1417,Germantown Friends,Kennedy & Kim,899.95,0.0,33.33,,
+1418,Hun,Bloch & Pan,899.71,0.0,0.0,,
+1419,Winston Churchill,Costales & Holman,898.8,0.0,33.33,,
+1420,Brooklyn Technical,Shoykhet & Wooley,895.9,0.0,100.0,,
+1421,Montgomery Blair,Escobar & Kim,894.77,20.0,0.0,,
+1422,Jordan,Chacon & Yerneni,893.89,20.0,,,
+1423,BASIS Peoria,Mishra & Stephen,893.77,0.0,0.0,,
+1424,Northwood,Deshpande & Reddy,891.33,,16.67,,
+1425,Quarry Lane,Nadkarni & Shen,889.46,16.67,,,
+1426,Monta Vista,Gu & Liang,886.6,0.0,0.0,,
+1427,Golden State,Syal & Thummati,886.13,14.29,0.0,,
+1428,Saratoga,Gupta & Lohani,885.61,0.0,25.0,,
+1429,BASIS Peoria,Nguyen & Singh,883.31,0.0,0.0,,
+1430,Bergen,Schafer & Sun,878.55,0.0,33.33,,
+1431,Crestview,Sharp & Williams,876.49,0.0,50.0,,
+1432,Carlsbad,Bacariza & Sarris,875.36,25.0,0.0,,
+1433,John F. Kennedy,Brooks & Espinoza Zavala,874.54,20.0,0.0,,
+1434,Potomac,Hussain & Jafir,872.87,0.0,,,
+1435,W B Ray,Mahmood & Tinana,872.79,0.0,0.0,,
+1436,La Salle College Prep,Liu & Thornton,872.17,0.0,33.33,,
+1437,William Fremd,Gudavalli & Kanchi,868.83,0.0,0.0,,
+1438,James Logan,Kadri & Mendoza,868.04,0.0,25.0,,
+1439,Austin Peace,Aladwan & Khalil,863.67,0.0,33.33,,
+1440,University HS Charter,Morales & Pliego Hernandez,862.45,,16.67,,
+1441,Willow,Ndiaye & Polin,862.02,0.0,25.0,,
+1442,Milpitas,Sakhalkar & Zhang,861.3,100.0,0.0,,
+1443,Math and Science,Sharma & Swarnakari,860.03,0.0,0.0,,
+1444,Edina,Hassan & Sequeira,858.44,20.0,0.0,,
+1445,Lakeville North,Mekala & Nayak,856.52,0.0,33.33,,
+1446,Harker,Hu & Qiao,853.75,20.0,0.0,,
+1447,Milpitas,Do & Fong,853.56,0.0,50.0,,
+1448,Frederick Douglass,Allen & White,851.78,0.0,0.0,,
+1449,Westlake,Chu & Melhiser,851.23,0.0,25.0,,
+1450,Potomac,Das & Lee,849.39,0.0,20.0,,
+1451,Needham,Borgos & Krishnan,848.82,50.0,0.0,,
+1452,St Paul Academy and Summit,Karmaliani & Smith,847.36,20.0,0.0,,
+1453,Clovis North,Dulai & Hegde,844.92,0.0,,,
+1454,Campbell Hall,Bedrosian & Yu,843.0,0.0,20.0,,
+1455,ModernBrain,Talos & Wu,839.37,16.67,0.0,,
+1456,Cypress Bay,Sayegh & Valdiviezo,836.73,0.0,25.0,,
+1457,New Horizons,Lee & Peña,832.48,0.0,0.0,,
+1458,ADL,Maeng & Yen,831.19,0.0,25.0,,
+1459,Winchester,Li & Rahman,829.42,0.0,0.0,,
+1460,Niles North,Garcia & Salerno,825.34,0.0,,,
+1461,Riverdale Country,Barker-Stewart & Luther,824.64,0.0,0.0,,
+1462,Hopkinton,Hegde & Solipuram,824.59,0.0,0.0,,
+1463,Strath Haven,Henzel & Lynch,820.13,14.29,25.0,,
+1464,Cooper City,Cajiao & Taylor,819.56,0.0,0.0,,
+1465,Alonso,Phan & Yuvaraj,814.28,0.0,0.0,,
+1466,Magnolia,Kotturi & Nupur,812.12,0.0,0.0,,
+1467,Sequoyah,Jackson & Vimaladhithan Sandhya,812.06,0.0,0.0,,
+1468,Destrehan,Hayes & LaGrue,811.32,33.33,0.0,,
+1469,Cuthbertson,Cielinski & Farace,806.33,0.0,0.0,,
+1470,George,Horenstein & Stoltzfus-Dueck,804.45,0.0,0.0,,
+1471,St Luke's,Biren & Klein,802.65,0.0,0.0,,
+1472,Bronx Science,Anzum & Tanabe,784.17,0.0,0.0,,
+1473,Duchesne Academy of the Sacred Heart,Parker & Wollin,782.66,0.0,0.0,,
+1474,Sequoyah,Ganeshan & Sajja,779.99,0.0,0.0,,
+1475,Lake Highland Prep,Chaddah & Mchayleh,776.49,0.0,0.0,,
+1476,Coronado HS,Mensah-Baah & Taft,766.98,0.0,0.0,,
+1477,Southern Lehigh,Kupstas & Lolla,765.24,0.0,0.0,,
+1478,Byram Hills,Dantu & Ghelarducci,764.63,0.0,20.0,,
+1479,Pennsbury,Panda & Patel,759.79,0.0,0.0,,
+1480,Belen Jesuit Prep,Bertot & Biggs,757.22,20.0,0.0,,
+1481,Math and Science,Duangphouxay & Sharma,756.76,0.0,0.0,,
+1482,Pennsbury,Hess & Johnson,750.02,0.0,0.0,,
+1483,Claremont,Hu & Wang,747.7,0.0,,,
+1484,Northwood,Godse & Ramesh,742.32,0.0,0.0,,
+1485,Germantown Friends,Kennedy & Quiroz,742.27,0.0,25.0,,
+1486,Alonso,Lahrani & Panchadara,737.1,0.0,0.0,,
+1487,Theodore Roosevelt,Erwin & Raman,736.8,0.0,0.0,,
+1488,West Windsor Plainsboro South,Ding & Jain,736.42,0.0,0.0,,
+1489,Ardrey Kell,Neema & Saraswatula,732.77,0.0,0.0,,
+1490,University HS Charter,Carranza & QuaQue,732.63,0.0,0.0,,
+1491,Pennsbury,Choudry & Umar,731.86,0.0,0.0,,
+1492,Wayzata,Asghar & Dhake,730.81,0.0,0.0,,
+1493,Claremont,Fang & Le,730.64,0.0,0.0,,
+1494,Middleton,Dang & Xu,724.52,0.0,0.0,,
+1495,Hun,Bitla & Longia,722.43,0.0,0.0,,
+1496,Delta,Dunsing & Redlinger,721.66,0.0,0.0,,
+1497,San Francisco,Davidson & Greenhouse,718.81,0.0,0.0,,
+1498,Ivy,Jain & Malik,717.62,0.0,0.0,,
+1499,Math and Science,Bonda & Krishnaraj,711.91,0.0,0.0,,
+1500,Claremont,Gomez Salgado & Wang,708.68,0.0,0.0,,
+1501,Carnegie Vanguard,Madireddy & Vishnu,704.9,0.0,0.0,,
+1502,John I Leonard,Banegas & Francisco Perez,703.89,0.0,0.0,,
+1503,Oceanside,Perez & Ventura,703.42,0.0,0.0,,
+1504,San Francisco,Lee & Schofield,703.09,0.0,0.0,,
+1505,KIPP East End,Garcia & Perez,701.63,0.0,0.0,,
+1506,New Horizons - Stgo,Estrella & Rosello,700.11,0.0,0.0,,
+1507,Quarry Lane,Chen & Li,694.87,0.0,0.0,,
+1508,Altamont,Chandler & Khan,693.56,0.0,0.0,,
+1509,San Francisco,Hansen & Stevens-nickovich,689.04,0.0,0.0,,
+1510,Bishop Moore Catholic,Byrnes & Foyain,686.91,0.0,0.0,,
+1511,Math and Science,Narra & Patel,665.85,0.0,0.0,,
+1512,Math and Science,Ranish & Sharma,661.64,0.0,0.0,,
+1513,Hun,Agarwal & Thirunahari,646.59,0.0,0.0,,
+1514,Saratoga,Talwalkar & Wang,639.73,0.0,0.0,,
+1515,Gunn,Cheng & Tong,638.46,0.0,0.0,,
+1516,Math and Science,Kamisetty & Kankanala,636.88,0.0,0.0,,
+1517,San Marino,Druez & Kea,632.72,0.0,,,
+1518,Montgomery,Daniels & Wood,622.63,0.0,0.0,,
+1519,Cranbrook,Lee & Wang,619.86,,0.0,,
