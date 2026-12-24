@@ -1,6 +1,6 @@
 """Backtest: fit each model on everything before a tournament, predict that tournament.
 
-Usage: python src/evaluate_models.py [format_dir] [first held-out tournament]
+Usage: python src/evaluate_models.py [format_dir] [first held-out tournament] [gamma,sigma[,share] ...]
 Prints log loss, Brier score and accuracy on the held-out rounds (panels count
 as one round, scored by who won the decision).
 """
@@ -12,9 +12,15 @@ import sys
 
 import pandas as pd
 
-import ttt_ranking
 from main import RankingSystem
-from ttt_ranking import AFF_PLAYER, BETA, TTTRankingSystem, previous_season_for, tournament_days
+from ttt_ranking import (
+    AFF_PLAYER,
+    BETA,
+    DEBATER_SHARE,
+    TTTRankingSystem,
+    previous_season_for,
+    tournament_days,
+)
 
 
 def load_season(format_dir: str):
@@ -52,23 +58,25 @@ def predict_bradley_terry(train: list, test: list) -> list:
     return out
 
 
-def predict_ttt(train: list, test: list, gamma: float, prior_sigma: float) -> list:
-    system = TTTRankingSystem.__new__(TTTRankingSystem)
-    system.gamma, system.prior_sigma = gamma, prior_sigma
+def predict_ttt(
+    system: TTTRankingSystem,
+    train: list,
+    test: list,
+    gamma: float,
+    prior_sigma: float,
+    debater_share: float = DEBATER_SHARE,
+) -> list:
+    """system supplies the entries, so load its tournaments (and last season) first."""
+    system.gamma, system.prior_sigma, system.debater_share = gamma, prior_sigma, debater_share
+    system.lineup = system.lineups()
     history = system.fit_history(train)
     latest = {player: curve[-1] for player, curve in history.learning_curves().items()}
     aff_side = latest[AFF_PLAYER][1]
 
-    def skill(player, day):
-        if player not in latest:
-            return ttt_ranking.PRIOR_MU, prior_sigma**2
-        last_day, posterior = latest[player]
-        return posterior.mu, posterior.sigma**2 + max(day - last_day, 0) * gamma**2
-
     out = []
     for c in test:
-        mu_a, var_a = skill(c["aff"], c["day"])
-        mu_n, var_n = skill(c["neg"], c["day"])
+        mu_a, var_a = system.entry_skill(latest, c["aff"], c["day"])
+        mu_n, var_n = system.entry_skill(latest, c["neg"], c["day"])
         sd = math.sqrt(2 * BETA**2 + var_a + var_n + aff_side.sigma**2)
         z = (mu_a + aff_side.mu - mu_n) / sd
         p = 0.5 * (1 + math.erf(z / math.sqrt(2)))
@@ -103,12 +111,13 @@ def main():
         runs = {
             "BT": lambda: predict_bradley_terry(train, test),
         }
-        for gamma, sigma in grid:
-            runs[f"TTT g={gamma} s={sigma}"] = (
-                lambda g=gamma, s=sigma: predict_ttt(previous + train, test, g, s)
+        for gamma, sigma, *share in grid:
+            name = f"TTT g={gamma} s={sigma}" + "".join(f" share={x}" for x in share)
+            runs[name] = lambda p=(gamma, sigma, *share): predict_ttt(
+                system, previous + train, test, *p
             )
-            runs[f"TTT g={gamma} s={sigma}, no last season"] = (
-                lambda g=gamma, s=sigma: predict_ttt(train, test, g, s)
+            runs[f"{name}, no last season"] = lambda p=(gamma, sigma, *share): predict_ttt(
+                system, train, test, *p
             )
         for name, run in runs.items():
             results.setdefault(name, []).extend(run())

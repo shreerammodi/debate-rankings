@@ -1,4 +1,7 @@
 {
+  "debater_transfers": [
+    {"name": "Ike Song", "from": "Emory", "to": "Michigan"}
+  ],
   "tournaments": {
     "northwestern": "2026-09-12",
     "kentucky-rr": "2026-09-25",

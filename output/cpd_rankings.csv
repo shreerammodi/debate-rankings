@@ -1,267 +1,267 @@
 Rank,School,Name,Rating,Aff Win Rate,Neg Win Rate,Aff Elim Win Rate,Neg Elim Win Rate
-1,Emory,Gallagher & Young,2477.75,95.65,95.65,100.0,100.0
-2,Michigan,Barrett & Song,2324.05,86.96,88.46,80.0,87.5
-3,Michigan,Esmailzadeh & Shah,2271.97,95.24,80.0,100.0,40.0
-4,Michigan,Chamarthy & Shetty,2167.32,77.78,91.67,66.67,88.89
-5,Kansas,Owings & Ulven,2112.84,78.26,70.83,80.0,50.0
-6,Dartmouth,Cai & Goldberg,2030.78,60.87,81.82,50.0,80.0
-7,Macalester,Kochel & Schaffhausen,1996.41,81.25,53.33,75.0,33.33
-8,Wake Forest,Brown & Sencion,1977.17,78.57,69.23,66.67,50.0
-9,Emory,Stumpff & Yang,1974.98,63.64,83.33,42.86,100.0
-10,Kansas,Shaw & Suleman,1973.86,78.95,66.67,100.0,50.0
-11,Iowa,Eltyeb & Weimar,1973.5,75.0,66.67,80.0,0.0
-12,UTD,Dickey & Hale,1965.68,88.24,57.14,50.0,50.0
-13,CSU Long Beach,Escobar & Medina,1963.67,61.9,65.0,33.33,0.0
-14,Northwestern,Jayaratne & Patterson,1962.45,71.43,61.11,66.67,33.33
-15,Michigan State,Lewis & Martin,1959.46,80.0,45.45,0.0,50.0
-16,UC Berkeley,Boguslavsky & Modi,1954.67,68.75,63.16,33.33,60.0
-17,Northwestern,Camp & Yao,1910.76,61.54,69.23,50.0,50.0
-18,Liberty,Cunningham & Layton,1827.29,66.67,55.0,,20.0
-19,Iowa,Kleiman & Parfenoff,1827.26,52.94,72.22,50.0,0.0
-20,Michigan State,Jarman & Shehzad,1822.91,76.47,56.25,66.67,66.67
-21,Dartmouth,Ribo & Utovac,1817.46,62.5,55.56,,0.0
-22,Northwestern,Li & Tahirkheli,1806.2,70.0,75.0,66.67,0.0
-23,Northwestern,Peng & Tahirkheli,1788.31,66.67,50.0,50.0,0.0
-24,Kansas,Ain & Walawender,1784.57,62.5,58.82,0.0,0.0
-25,Emory,Johnston & Shaeffer,1781.36,66.67,69.23,50.0,66.67
-26,George Mason,Clough & Davis,1777.45,52.94,68.75,0.0,100.0
-27,Southern California,Mills & Troup,1775.51,62.5,56.25,50.0,0.0
-28,Wake Forest,Leverett & Patel,1775.27,61.11,62.5,33.33,0.0
-29,Michigan,Almand & Chalamalasetti,1768.23,60.0,66.67,0.0,100.0
-30,Kansas,Brown & Suleman,1759.6,66.67,50.0,,0.0
-31,Texas,Ali & Low,1754.53,66.67,57.14,50.0,
-32,Northwestern,Leonard & Peng,1752.9,62.5,71.43,0.0,
-33,Western Kentucky,Kumar & Niendorf,1746.95,100.0,50.0,100.0,0.0
-34,Dartmouth,Jones & Tapia,1741.81,35.71,75.0,0.0,0.0
-35,Harvard,Howard & Li,1740.55,63.64,61.54,,0.0
-36,Michigan,George & Vadathavoor,1737.76,64.29,60.0,,0.0
-37,Wake Forest,Dingley & McDonald,1727.41,58.33,53.85,,0.0
-38,Southern California,Bradley & Martin,1726.0,64.71,50.0,50.0,0.0
-39,Texas,Ali & Gade,1720.15,50.0,75.0,,
-40,Emory,Okahata & Park,1719.62,60.0,56.25,,0.0
-41,Kentucky,Rimpson & Schedler,1704.24,47.37,75.0,0.0,0.0
-42,Harvard,Aoki & Bodet,1700.21,53.85,66.67,50.0,0.0
-43,George Mason,Witkov & Wright,1700.18,52.94,58.82,0.0,0.0
-44,Texas,Braziel & Gade,1695.56,50.0,63.64,,0.0
-45,Kansas,Chaudhry & Chidambaranathan,1684.1,75.0,36.36,0.0,
-46,Emory,Mansoor & Walsh,1679.24,58.82,56.25,33.33,100.0
-47,Western Kentucky,Kumar & Ney,1678.87,80.0,37.5,,0.0
-48,Georgetown,Greenberg & Tamfu,1676.19,58.33,54.55,0.0,
-49,Harvard,Gheith & Mazumdar,1675.53,75.0,50.0,,
-50,Kansas,Blaser & Falin,1675.07,62.5,60.0,50.0,0.0
-51,Michigan State,Kincaid & Patel,1673.15,47.62,66.67,33.33,
-52,Michigan,Agustin & Ou,1657.52,50.0,71.43,,
-53,Georgetown,Lastelick & Nanji,1655.15,45.45,72.73,,
-54,Harvard,Deshpande & Sridharan,1653.79,80.0,25.0,0.0,
-55,Dartmouth,Brody & Park,1648.18,42.86,71.43,,
-56,Emory,Hight & Tharp,1647.92,53.33,53.33,,
-57,Dartmouth,Canabou & Seibels,1643.24,75.0,50.0,,
-58,Michigan State,Foster & Morris,1638.47,61.11,52.94,100.0,0.0
-59,Texas,Ali & Stevenson,1638.2,75.0,50.0,,
-60,Kansas,LaPoint & Pace,1628.89,72.73,27.27,,
-61,Emory,Aggarwal & Taylor,1626.85,71.43,57.14,,
-62,Georgia,Kaidar-Heafetz & Lackey,1621.05,50.0,57.14,,
-63,Michigan,Brashear & Byron-Smarra,1614.12,66.67,50.0,66.67,
-64,Western Kentucky,Ingram & Niendorf,1611.18,69.23,41.67,100.0,0.0
-65,Kansas,Baxter-Kauf & Terreros,1609.03,43.75,64.29,0.0,
-66,Georgetown,Ciancanelli & Li,1594.33,70.0,45.45,,
-67,Georgetown,Lastelick & Tamfu,1589.74,25.0,80.0,,0.0
-68,UTD,Khakoo & Ravi,1577.04,50.0,42.86,,
-69,Dartmouth,Rao & Song,1573.59,41.67,58.33,,
-70,Western Kentucky,Carter & Hendrix,1571.26,62.5,50.0,,
-71,Liberty,Koenig & Spencer,1565.23,50.0,75.0,,
-72,Kentucky,Coale & Villarreal,1564.7,62.5,50.0,,
-73,Kansas,Bath & Boyle,1563.64,56.25,56.25,100.0,100.0
-74,Oklahoma,Ballinger & Wright,1560.83,50.0,46.15,,
-75,Emory,Cross & Ravikumar,1555.97,66.67,28.57,,
-76,Minnesota,Munson & Usenov,1554.41,54.55,45.45,,
-77,Georgetown,Barbiere & Perez-Rubio,1553.42,54.55,54.55,,
-78,Wake Forest,McDonald & Prabhakar,1552.49,33.33,66.67,,0.0
-79,Western Kentucky,Ingram & Schintgen,1547.01,50.0,50.0,,
-80,Emory,Charabuddi & Feldman,1541.85,25.0,100.0,,
-81,MoState,Cooper & Neal,1540.38,66.67,41.67,,
-82,Texas,Andrew & Low,1530.88,100.0,50.0,,
-83,Dartmouth,Ben-Abdallah & Carpenter,1530.75,60.0,53.33,,
-84,Northwestern,Kung & Miramontes,1526.14,21.43,80.0,,
-85,Michigan,Laskar & Sivasubramanian,1525.12,71.43,50.0,,100.0
-86,Wyoming,Hawley & Widi,1521.14,52.94,41.18,,
-87,Emory,Tahirkheli & Yang,1513.11,50.0,50.0,,
-88,Michigan,Furtek & Pazona,1504.25,71.43,28.57,,
-89,Emory,Hight & Ravikumar,1503.52,100.0,25.0,,0.0
-90,Kentucky,Coale & Slish,1503.01,30.0,50.0,,
-91,Georgia,Cannon & Pack,1497.97,50.0,53.33,,0.0
-92,Michigan State,Buhl & Sterbenc,1490.85,81.82,16.67,,
-93,Southern California,Martin & Presley,1490.24,50.0,66.67,0.0,
-94,Emory,Mansoor & Ravikumar,1488.87,50.0,50.0,,
-95,Texas,Garza & Stevenson,1484.14,50.0,40.0,0.0,
-96,Harvard,Gheith & Gupta,1479.39,0.0,100.0,,
-97,UC Berkeley,Gilrain-Lennon & Situ,1479.01,54.55,45.45,,
-98,Baylor,Benton & Keeler,1477.79,53.33,46.67,,
-99,Western Kentucky,Hendrix & Ingram,1473.53,75.0,33.33,0.0,
-100,North Texas,Bowman & Vargas,1470.26,41.67,58.33,,
-101,Baylor,Marek & Phillips,1470.05,37.5,62.5,,
-102,Wichita State,Griffith & Mallett,1469.28,70.0,25.0,66.67,
-103,Kansas,Linde & Persson,1467.01,58.33,41.67,100.0,0.0
-104,Wake Forest,Aderibigbe & Mbye,1462.93,71.43,38.46,,
-105,Emory,So & Wang,1460.57,75.0,25.0,,
-106,Southern California,Dollinger & Presley,1453.95,28.57,75.0,,
-107,UC Berkeley,Kohli & Wilson,1453.7,33.33,66.67,,
-108,Kentucky,Ervin & Estelita,1453.16,0.0,100.0,,
-109,UTD,Hoch & Ravi,1440.98,50.0,50.0,,
-110,Houston,Fernandez & Ibarra,1433.94,42.86,57.14,,
-111,UC Berkeley,Antony & Wilson,1432.73,50.0,50.0,,
-112,Emory,Johnston & Ravikumar,1418.08,100.0,0.0,,
-113,Houston,Fernandez & Roberts,1409.68,66.67,33.33,,
-114,Trinity,Barden & Khalikov,1408.37,50.0,37.5,,
-115,Harvard,Merges & Vaghaiwalla,1406.84,66.67,33.33,,
-116,Kansas State,Day & Draeger,1404.92,50.0,33.33,,
-117,Northwestern,Lundberg & Weisz,1399.83,35.71,50.0,,
-118,MoState,DeAngelis & Siever,1393.22,44.44,44.44,,0.0
-119,Southern California,Parampath & Zhang,1392.01,66.67,25.0,,0.0
-120,Wake Forest,Nounawon-Castro & Sampat,1389.0,71.43,14.29,,
-121,Southern California,Southern California HY,1387.24,100.0,100.0,,
-122,Bowie State,Ayekof & Gilbert,1385.63,75.0,25.0,,
-123,Kansas,Bauman & Persson,1382.44,25.0,50.0,,
-124,Wake Forest,Kampine & Prabhakar,1378.06,33.33,60.0,,50.0
-125,Western Kentucky,Carter & Schintgen,1377.35,40.0,50.0,,
-126,Southern California,Chou & Wong,1374.6,45.45,45.45,,
-127,Wake Forest,Laforest & Nounawon-Castro,1371.37,50.0,37.5,,
-128,Wake Forest,Laforest & Williams,1370.8,57.14,42.86,,
-129,Baylor,Li & Phillips,1368.23,66.67,33.33,,
-130,Emory,Charabuddi & Shaeffer,1366.39,75.0,25.0,,
-131,Michigan,Apfaltrer & Ryan,1365.63,50.0,50.0,,
-132,Kentucky,Ervin & Marcos,1362.89,33.33,66.67,,
-133,Baylor,Arroyo & Phillips,1361.86,50.0,50.0,,
-134,Southern California,Bhuket & Kim,1340.87,66.67,33.33,0.0,
-135,Washburn,Largent & Raines,1337.85,14.29,62.5,,0.0
-136,Kansas,Fordyce & Hasiuk,1336.66,54.55,27.27,,
-137,Southern California,Lee & Plotkin,1332.41,42.86,23.08,,
-138,Northwestern,Chan & Peltier,1332.07,25.0,50.0,,
-139,Iowa,Larsen & Severson,1329.9,37.5,50.0,,
-140,Dartmouth,Dartmouth OH - ONLINE,1326.28,,,,
-141,Gonzaga,Murray & Pascas,1321.34,36.36,45.45,,
-142,Kansas,Home & Jijo,1319.78,60.0,30.0,,
-143,Harvard,Levitan & Moussavou,1313.68,33.33,66.67,,
-144,Wake Forest,Prabhakar & Timsah,1310.97,25.0,50.0,,
-145,Northwestern,Arceo & Canchola-Plascencia,1308.85,50.0,50.0,,
-146,Northwestern,Canchola-Plascencia & Chan,1308.72,16.67,66.67,,
-147,Dartmouth,Dartmouth BJ - ONLINE,1308.46,0.0,100.0,,
-148,Binghamton,Mezgravis-Miani & Patel,1307.23,37.5,37.5,,
-149,Michigan,Athanassiou & Davidov,1304.99,45.45,36.36,,
-150,Minnesota,Nager & Wells,1304.06,42.86,37.5,,0.0
-151,Wake Forest,Hale & Namikas,1300.68,42.86,42.86,,
-152,Michigan,Chun & Xu,1299.38,66.67,33.33,,
-153,Harvard,Jin & Ohr,1296.67,66.67,33.33,,
-154,Kansas,Parthasarathy & Williams,1296.2,37.5,37.5,,
-155,Kansas State,Fellows & Spurlock,1295.45,50.0,25.0,,
-156,Dartmouth,Hatton & Hilario-Peralta,1287.33,71.43,0.0,,
-157,Michigan,Baba & Ledesma,1280.88,50.0,25.0,,
-158,Texas,Banse & Small,1275.46,28.57,57.14,,
-159,Georgetown,Valame & Xiao,1253.11,42.86,28.57,,
-160,MoState,Neal & Neal,1251.32,33.33,33.33,,
-161,Kansas,Adedipe & Verma,1248.23,30.0,40.0,,
-162,Dartmouth,Dinerman & Hilario-Peralta,1246.36,100.0,0.0,,
-163,Emory,Cannaday & Feldman,1234.83,50.0,25.0,,
-164,Northwestern,Yates & Young,1233.13,50.0,25.0,,
-165,Emory,Cross & Smith,1232.96,50.0,25.0,,
-166,Wake Forest,Nguyen & Sampat,1232.71,0.0,66.67,,
-167,Dartmouth,Blaise & Jiang,1221.67,25.0,50.0,,
-168,Houston,Macasaet & Roberts,1221.33,33.33,33.33,,
-169,MoState,Cowdrey-Mota & Neal,1216.36,50.0,25.0,,
-170,Oakton,Choenyi & Wilson-Porter,1214.82,50.0,25.0,,
-171,Iowa,Bilicki & Severson,1214.2,14.29,57.14,,
-172,Northwestern,Heftman & Peltier,1209.27,50.0,14.29,,0.0
-173,Emory,Chen & Sterenberg,1207.69,27.27,45.45,,
-174,Georgetown,Molina-Jimenez & Xiao,1206.96,28.57,42.86,,
-175,Macalester,Bonilla Rivera & Scott,1200.39,37.5,37.5,,
-176,Baylor,Arroyo & Mathews,1197.13,25.0,50.0,,
-177,Minnesota,Brown & Clark,1195.09,33.33,33.33,,
-178,Indiana,Fish & Truemper,1193.24,14.29,42.86,,
-179,North Texas,Hunt & Montgomery,1188.88,75.0,0.0,,
-180,Trinity,Crowley & Olabanji,1188.15,25.0,37.5,,
-181,Liberty,Etienne & Tooley,1185.19,57.14,14.29,,
-182,Dartmouth,Hilario-Peralta & Kang,1185.06,28.57,42.86,,
-183,Wichita State,Griffith & Zdrojewski,1184.35,50.0,25.0,,
-184,George Mason,Rosa-Pérez Montes & Taxali,1183.86,33.33,33.33,,
-185,George Mason,Bridgers & Gorman,1181.62,33.33,33.33,,
-186,Northwestern,Arceo & Young,1177.65,0.0,80.0,,
-187,UTD,Burks & Jones,1175.62,50.0,25.0,,
-188,Minnesota,Usenov & Wells,1171.89,33.33,33.33,,
-189,Liberty,Soares & Spencer,1171.88,66.67,0.0,,
-190,Dartmouth,Dinerman & Okuna,1170.16,33.33,50.0,,
-191,Cal State Fullerton,Catapang & Dominguez,1168.26,33.33,28.57,,
-192,Dartmouth,Brody & Jiang,1158.49,50.0,25.0,,
-193,Emory,Stearns & Tai,1157.46,50.0,25.0,,
-194,Baylor,Krikorian & Merriwether,1147.11,33.33,33.33,,
-195,West Georgia,García & Kennon,1138.55,25.0,37.5,,
-196,Houston,Davidson & Meghani,1134.79,33.33,33.33,,
-197,Emory,Liang & Woods,1128.23,20.0,45.45,,
-198,Iowa,Larsen & Sanderson,1125.62,25.0,25.0,,
-199,Baylor,Li & Merriwether,1124.6,33.33,33.33,,
-200,George Mason,Gorman & Poteet,1123.17,25.0,50.0,,
-201,Michigan,Beg & Pandit,1112.15,50.0,0.0,,
-202,Minnesota,Munson & Nager,1108.26,50.0,50.0,,
-203,Indiana,Duggal & Jones,1107.86,50.0,14.29,,
-204,West Point,West Point DG - ONLINE,1106.91,0.0,33.33,,
-205,UTD,Fatima & Ramirez,1096.66,25.0,50.0,,
-206,Iowa,Dillon & Larsen,1093.71,33.33,33.33,,
-207,Oklahoma,Prather & Smith,1088.9,25.0,33.33,,
-208,MoState,Dua & McSorley,1086.05,0.0,50.0,,
-209,Indiana,Indiana FT,1084.55,0.0,0.0,,
-210,NYU,Khalif & Zolkin,1081.63,50.0,0.0,,
-211,George Mason,Badmus & Noye,1080.37,33.33,0.0,,
-212,Kansas,Bauman & Levin,1079.9,36.36,27.27,,
-213,MoState,Cowdrey-Mota & Petty,1070.94,0.0,66.67,,
-214,Northwestern,Arceo & Heftman,1066.74,0.0,50.0,,
-215,Western Kentucky,Hendrix & Mike,1063.71,42.86,14.29,,
-216,MoState,Bates & McSorley,1060.61,25.0,25.0,,
-217,Northwestern,Olorunsola & Yates,1059.01,50.0,0.0,,
-218,Utah,Boscan & Verbeck-O'Brien,1057.61,25.0,25.0,,
-219,Towson,Darden & Persaud,1053.54,25.0,33.33,,
-220,Georgetown,Molina-Jimenez & Ross,1050.91,12.5,37.5,,
-221,Wichita State,Krikorian & Marciano,1046.83,50.0,25.0,,
-222,UT San Antonio,Panda & Wright,1045.7,25.0,33.33,,
-223,Washburn,Byrd & Rascon,1035.46,0.0,33.33,,
-224,Baylor,Marek & Mathews,1018.29,33.33,14.29,,
-225,Utah,Parrish & Verbeck-O'Brien,1013.63,0.0,37.5,,
-226,West Georgia,Kennon & Missell,1011.75,0.0,33.33,,
-227,Kansas,Adedipe & Jijo,1006.27,0.0,25.0,,
-228,Southern Nazarene,Horton & Jennings,1003.02,,0.0,,
-229,Baylor,Arroyo & Krikorian,994.95,25.0,25.0,,
-230,Wake Forest,Gong & Peebles,993.28,25.0,25.0,,
-231,Samford,Alexander & Bechtold,983.83,25.0,25.0,,
-232,MoState,Dua & Hahn,983.25,0.0,50.0,,
-233,Oklahoma,Fulkerson & Swafford,977.35,33.33,0.0,,
-234,Georgetown,Ciancanelli & Xiao,969.68,25.0,25.0,,
-235,Washburn,Jackson & Smith,968.69,0.0,33.33,,
-236,Oklahoma,Smith & Werner,965.1,33.33,0.0,,
-237,Navy,Hughes & Lawrence,957.67,0.0,50.0,,
-238,Gonzaga,Atkin & Gibson,955.38,30.0,10.0,,
-239,Wake Forest,Kinghorn & Timsah,945.73,33.33,0.0,,
-240,West Georgia,West Georgia LH,942.66,0.0,50.0,,
-241,Wichita State,Marciano & Zdrojewski,939.29,0.0,33.33,,
-242,West Point,Anteen & Tran,938.91,50.0,0.0,,
-243,Kansas,Bixler & Shah,938.22,25.0,25.0,,
-244,Utah,Boscan & Hicks,935.02,25.0,25.0,,
-245,Oklahoma,Bustos & Prather,929.58,0.0,33.33,,
-246,Liberty,Koenig & Ronchetti,923.4,0.0,33.33,,
-247,Binghamton,Aguilar-Miranda & Chau,907.88,25.0,0.0,,
-248,Oklahoma,Duncan & Fulkerson,882.54,25.0,0.0,,
-249,Cornell,Kroeze & Sinchi,875.73,0.0,25.0,,
-250,West Georgia,Handley & Lovering,869.74,20.0,0.0,,
-251,Wyoming,Lyday & Willson,847.98,0.0,0.0,,
-252,Kansas,Caylor & Dittmar,845.01,0.0,0.0,,
-253,Binghamton,Gakhare & Ramaswamy,841.4,16.67,16.67,,
-254,Macalester,Farrowhurst & Scott,836.37,0.0,33.33,,
-255,Kansas,Lemaster & Levin,810.38,25.0,0.0,,
-256,Emory,Granchi & Wang,806.08,7.14,14.29,,
-257,Binghamton,Chin & Guo,799.55,0.0,25.0,,
-258,Southern Nazarene,Hudson & Luce,792.73,0.0,0.0,,
-259,Central Oklahoma,Hellwege & Walker,760.64,20.0,0.0,,
-260,George Mason,George Mason/Samford PA,725.91,0.0,0.0,,
-261,Harvard,Facey & Jones,717.79,9.09,10.0,,
-262,Dartmouth,Chen & Figueroa,710.7,16.67,0.0,,
-263,MoState,Cowdrey-Mota & Rice,706.27,0.0,0.0,,
-264,Navy,Lawrence & Satterfield,702.25,0.0,0.0,,
-265,Wake Forest,Nguyen & Timsah,677.36,0.0,0.0,,
-266,Utah,Kemp & Manousakis,648.52,0.0,0.0,,
+1,Emory,Gallagher & Young,2481.12,95.65,95.65,100.0,100.0
+2,Michigan,Barrett & Song,2324.34,86.96,88.46,80.0,87.5
+3,Michigan,Esmailzadeh & Shah,2264.47,95.24,80.0,100.0,40.0
+4,Michigan,Chamarthy & Shetty,2153.63,77.78,91.67,66.67,88.89
+5,Kansas,Owings & Ulven,2102.34,78.26,70.83,80.0,50.0
+6,Dartmouth,Cai & Goldberg,2015.05,60.87,81.82,50.0,80.0
+7,Macalester,Kochel & Schaffhausen,1970.44,81.25,53.33,75.0,33.33
+8,Kansas,Shaw & Suleman,1956.39,78.95,66.67,100.0,50.0
+9,Emory,Stumpff & Yang,1952.7,63.64,83.33,42.86,100.0
+10,Iowa,Eltyeb & Weimar,1951.52,75.0,66.67,80.0,0.0
+11,Wake Forest,Brown & Sencion,1949.14,78.57,69.23,66.67,50.0
+12,CSU Long Beach,Escobar & Medina,1946.23,61.9,65.0,33.33,0.0
+13,UTD,Dickey & Hale,1946.13,88.24,57.14,50.0,50.0
+14,Northwestern,Jayaratne & Patterson,1939.46,71.43,61.11,66.67,33.33
+15,Michigan State,Lewis & Martin,1938.29,80.0,45.45,0.0,50.0
+16,UC Berkeley,Boguslavsky & Modi,1930.42,68.75,63.16,33.33,60.0
+17,Northwestern,Camp & Yao,1880.32,61.54,69.23,50.0,50.0
+18,Northwestern,Li & Tahirkheli,1805.09,70.0,75.0,66.67,0.0
+19,Iowa,Kleiman & Parfenoff,1797.38,52.94,72.22,50.0,0.0
+20,Texas,Ali & Gade,1795.89,50.0,75.0,,
+21,Liberty,Cunningham & Layton,1794.96,66.67,55.0,,20.0
+22,Northwestern,Peng & Tahirkheli,1791.86,66.67,50.0,50.0,0.0
+23,Michigan State,Jarman & Shehzad,1787.4,76.47,56.25,66.67,66.67
+24,Dartmouth,Ribo & Utovac,1771.16,62.5,55.56,,0.0
+25,Western Kentucky,Kumar & Niendorf,1754.47,100.0,50.0,100.0,0.0
+26,Texas,Ali & Low,1748.99,66.67,57.14,50.0,
+27,Kansas,Ain & Walawender,1748.93,62.5,58.82,0.0,0.0
+28,Northwestern,Leonard & Peng,1742.11,62.5,71.43,0.0,
+29,Emory,Johnston & Shaeffer,1739.31,66.67,69.23,50.0,66.67
+30,George Mason,Clough & Davis,1737.98,52.94,68.75,0.0,100.0
+31,Southern California,Mills & Troup,1736.84,62.5,56.25,50.0,0.0
+32,Wake Forest,Leverett & Patel,1733.45,61.11,62.5,33.33,0.0
+33,Michigan,Almand & Chalamalasetti,1731.45,60.0,66.67,0.0,100.0
+34,Kansas,Brown & Suleman,1719.17,66.67,50.0,,0.0
+35,Michigan,George & Vadathavoor,1702.99,64.29,60.0,,0.0
+36,Harvard,Howard & Li,1701.34,63.64,61.54,,0.0
+37,Dartmouth,Jones & Tapia,1698.24,35.71,75.0,0.0,0.0
+38,Southern California,Bradley & Martin,1689.4,64.71,50.0,50.0,0.0
+39,Wake Forest,Dingley & McDonald,1685.97,58.33,53.85,,0.0
+40,Emory,Okahata & Park,1676.11,60.0,56.25,,0.0
+41,Kentucky,Rimpson & Schedler,1665.24,47.37,75.0,0.0,0.0
+42,George Mason,Witkov & Wright,1659.23,52.94,58.82,0.0,0.0
+43,Texas,Ali & Stevenson,1657.27,75.0,50.0,,
+44,Texas,Braziel & Gade,1652.01,50.0,63.64,,0.0
+45,Harvard,Aoki & Bodet,1650.09,53.85,66.67,50.0,0.0
+46,Western Kentucky,Kumar & Ney,1647.21,80.0,37.5,,0.0
+47,Harvard,Gheith & Mazumdar,1643.25,75.0,50.0,,
+48,Emory,Mansoor & Walsh,1642.19,58.82,56.25,33.33,100.0
+49,Kansas,Blaser & Falin,1637.24,62.5,60.0,50.0,0.0
+50,Georgetown,Greenberg & Tamfu,1636.05,58.33,54.55,0.0,
+51,Kansas,Chaudhry & Chidambaranathan,1634.9,75.0,36.36,0.0,
+52,Michigan State,Kincaid & Patel,1629.68,47.62,66.67,33.33,
+53,Wake Forest,McDonald & Prabhakar,1616.5,33.33,66.67,,0.0
+54,Michigan,Agustin & Ou,1615.99,50.0,71.43,,
+55,Western Kentucky,Ingram & Niendorf,1607.19,69.23,41.67,100.0,0.0
+56,Emory,Hight & Tharp,1605.99,53.33,53.33,,
+57,Harvard,Deshpande & Sridharan,1605.08,80.0,25.0,0.0,
+58,Georgetown,Lastelick & Nanji,1603.94,45.45,72.73,,
+59,Georgetown,Lastelick & Tamfu,1599.38,25.0,80.0,,0.0
+60,Dartmouth,Canabou & Seibels,1593.39,75.0,50.0,,
+61,Michigan State,Foster & Morris,1590.7,61.11,52.94,100.0,0.0
+62,Dartmouth,Brody & Park,1589.05,42.86,71.43,,
+63,Emory,Aggarwal & Taylor,1580.26,71.43,57.14,,
+64,Kansas,LaPoint & Pace,1574.27,72.73,27.27,,
+65,Michigan,Brashear & Byron-Smarra,1566.07,66.67,50.0,66.67,
+66,Kansas,Baxter-Kauf & Terreros,1560.6,43.75,64.29,0.0,
+67,Georgia,Kaidar-Heafetz & Lackey,1554.61,50.0,57.14,,
+68,Texas,Andrew & Low,1528.59,100.0,50.0,,
+69,Western Kentucky,Ingram & Schintgen,1521.2,50.0,50.0,,
+70,UTD,Khakoo & Ravi,1521.13,50.0,42.86,,
+71,Georgetown,Ciancanelli & Li,1520.91,70.0,45.45,,
+72,Emory,Hight & Ravikumar,1517.13,100.0,25.0,,0.0
+73,Kentucky,Coale & Villarreal,1513.24,62.5,50.0,,
+74,Western Kentucky,Carter & Hendrix,1511.1,62.5,50.0,,
+75,Southern California,Martin & Presley,1510.66,50.0,66.67,0.0,
+76,Kansas,Bath & Boyle,1509.93,56.25,56.25,100.0,100.0
+77,Dartmouth,Rao & Song,1509.51,41.67,58.33,,
+78,Oklahoma,Ballinger & Wright,1509.01,50.0,46.15,,
+79,Emory,Cross & Ravikumar,1501.85,66.67,28.57,,
+80,Emory,Mansoor & Ravikumar,1497.21,50.0,50.0,,
+81,Georgetown,Barbiere & Perez-Rubio,1493.13,54.55,54.55,,
+82,Western Kentucky,Hendrix & Ingram,1490.57,75.0,33.33,0.0,
+83,Emory,Johnston & Ravikumar,1489.98,100.0,0.0,,
+84,Minnesota,Munson & Usenov,1486.06,54.55,45.45,,
+85,Kentucky,Coale & Slish,1480.1,30.0,50.0,,
+86,MoState,Cooper & Neal,1475.38,66.67,41.67,,
+87,Dartmouth,Ben-Abdallah & Carpenter,1470.01,60.0,53.33,,
+88,Harvard,Gheith & Gupta,1469.81,0.0,100.0,,
+89,Northwestern,Kung & Miramontes,1469.7,21.43,80.0,,
+90,Wyoming,Hawley & Widi,1468.31,52.94,41.18,,
+91,Emory,Charabuddi & Feldman,1465.09,25.0,100.0,,
+92,Michigan,Laskar & Sivasubramanian,1457.74,71.43,50.0,,100.0
+93,Liberty,Koenig & Spencer,1453.55,50.0,75.0,,
+94,Michigan,Furtek & Pazona,1450.48,71.43,28.57,,
+95,Emory,Tahirkheli & Yang,1440.71,50.0,50.0,,
+96,Georgia,Cannon & Pack,1437.71,50.0,53.33,,0.0
+97,Texas,Garza & Stevenson,1432.34,50.0,40.0,0.0,
+98,Michigan State,Buhl & Sterbenc,1431.55,81.82,16.67,,
+99,UTD,Hoch & Ravi,1425.37,50.0,50.0,,
+100,Emory,Charabuddi & Shaeffer,1413.67,75.0,25.0,,
+101,Baylor,Benton & Keeler,1413.2,53.33,46.67,,
+102,UC Berkeley,Gilrain-Lennon & Situ,1413.17,54.55,45.45,,
+103,Wichita State,Griffith & Mallett,1411.85,70.0,25.0,66.67,
+104,Kansas,Linde & Persson,1404.89,58.33,41.67,100.0,0.0
+105,Baylor,Marek & Phillips,1402.41,37.5,62.5,,
+106,Wake Forest,Aderibigbe & Mbye,1399.77,71.43,38.46,,
+107,North Texas,Bowman & Vargas,1398.4,41.67,58.33,,
+108,UC Berkeley,Kohli & Wilson,1396.7,33.33,66.67,,
+109,Southern California,Dollinger & Presley,1396.08,28.57,75.0,,
+110,Emory,So & Wang,1393.83,75.0,25.0,,
+111,UC Berkeley,Antony & Wilson,1390.77,50.0,50.0,,
+112,Houston,Fernandez & Ibarra,1386.43,42.86,57.14,,
+113,Kentucky,Ervin & Estelita,1379.59,0.0,100.0,,
+114,Western Kentucky,Carter & Schintgen,1365.04,40.0,50.0,,
+115,Baylor,Li & Phillips,1364.05,66.67,33.33,,
+116,Kansas,Bauman & Persson,1352.52,25.0,50.0,,
+117,Wake Forest,Nounawon-Castro & Sampat,1351.6,71.43,14.29,,
+118,Houston,Fernandez & Roberts,1347.71,66.67,33.33,,
+119,Southern California,Southern California HY,1347.11,100.0,100.0,,
+120,Baylor,Arroyo & Phillips,1342.47,50.0,50.0,,
+121,Wake Forest,Kampine & Prabhakar,1337.1,33.33,60.0,,50.0
+122,Harvard,Merges & Vaghaiwalla,1335.78,66.67,33.33,,
+123,MoState,DeAngelis & Siever,1333.03,44.44,44.44,,0.0
+124,Kansas State,Day & Draeger,1331.45,50.0,33.33,,
+125,Northwestern,Lundberg & Weisz,1328.23,35.71,50.0,,
+126,Dartmouth,Dartmouth OH - ONLINE,1326.28,,,,
+127,Trinity,Barden & Khalikov,1326.18,50.0,37.5,,
+128,Southern California,Parampath & Zhang,1318.15,66.67,25.0,,0.0
+129,Wake Forest,Laforest & Williams,1318.05,57.14,42.86,,
+130,Kentucky,Ervin & Marcos,1314.47,33.33,66.67,,
+131,Wake Forest,Laforest & Nounawon-Castro,1307.23,50.0,37.5,,
+132,Michigan,Apfaltrer & Ryan,1302.19,50.0,50.0,,
+133,Bowie State,Ayekof & Gilbert,1297.98,75.0,25.0,,
+134,Southern California,Chou & Wong,1295.58,45.45,45.45,,
+135,MoState,Neal & Neal,1285.66,33.33,33.33,,
+136,Washburn,Largent & Raines,1273.26,14.29,62.5,,0.0
+137,Northwestern,Chan & Peltier,1272.92,25.0,50.0,,
+138,Southern California,Lee & Plotkin,1263.07,42.86,23.08,,
+139,Kansas,Fordyce & Hasiuk,1260.51,54.55,27.27,,
+140,Southern California,Bhuket & Kim,1260.46,66.67,33.33,0.0,
+141,Northwestern,Canchola-Plascencia & Chan,1255.24,16.67,66.67,,
+142,Gonzaga,Murray & Pascas,1246.01,36.36,45.45,,
+143,Harvard,Levitan & Moussavou,1238.63,33.33,66.67,,
+144,Kansas,Home & Jijo,1228.35,60.0,30.0,,
+145,Dartmouth,Hatton & Hilario-Peralta,1225.41,71.43,0.0,,
+146,Michigan,Athanassiou & Davidov,1225.22,45.45,36.36,,
+147,Wake Forest,Hale & Namikas,1224.59,42.86,42.86,,
+148,Dartmouth,Dartmouth BJ - ONLINE,1221.72,0.0,100.0,,
+149,Iowa,Larsen & Severson,1218.04,37.5,50.0,,
+150,Kansas State,Fellows & Spurlock,1217.61,50.0,25.0,,
+151,Harvard,Jin & Ohr,1217.08,66.67,33.33,,
+152,Michigan,Chun & Xu,1215.18,66.67,33.33,,
+153,Northwestern,Arceo & Canchola-Plascencia,1210.79,50.0,50.0,,
+154,Binghamton,Mezgravis-Miani & Patel,1210.26,37.5,37.5,,
+155,Emory,Cannaday & Feldman,1207.32,50.0,25.0,,
+156,Emory,Cross & Smith,1203.9,50.0,25.0,,
+157,Minnesota,Usenov & Wells,1199.8,33.33,33.33,,
+158,Kansas,Parthasarathy & Williams,1199.1,37.5,37.5,,
+159,Minnesota,Nager & Wells,1197.99,42.86,37.5,,0.0
+160,Minnesota,Munson & Nager,1190.88,50.0,50.0,,
+161,Texas,Banse & Small,1187.6,28.57,57.14,,
+162,Michigan,Baba & Ledesma,1185.31,50.0,25.0,,
+163,Wake Forest,Prabhakar & Timsah,1182.41,25.0,50.0,,
+164,Georgetown,Valame & Xiao,1171.58,42.86,28.57,,
+165,Liberty,Soares & Spencer,1170.08,66.67,0.0,,
+166,Houston,Macasaet & Roberts,1169.95,33.33,33.33,,
+167,Dartmouth,Brody & Jiang,1154.39,50.0,25.0,,
+168,Iowa,Bilicki & Severson,1152.76,14.29,57.14,,
+169,Dartmouth,Dinerman & Hilario-Peralta,1150.86,100.0,0.0,,
+170,Kansas,Adedipe & Verma,1141.87,30.0,40.0,,
+171,Northwestern,Heftman & Peltier,1135.93,50.0,14.29,,0.0
+172,Northwestern,Yates & Young,1132.23,50.0,25.0,,
+173,Wake Forest,Nguyen & Sampat,1120.79,0.0,66.67,,
+174,Oakton,Choenyi & Wilson-Porter,1120.03,50.0,25.0,,
+175,Dartmouth,Blaise & Jiang,1118.39,25.0,50.0,,
+176,Emory,Chen & Sterenberg,1115.83,27.27,45.45,,
+177,Dartmouth,Hilario-Peralta & Kang,1110.65,28.57,42.86,,
+178,George Mason,Bridgers & Gorman,1110.64,33.33,33.33,,
+179,Minnesota,Brown & Clark,1110.2,33.33,33.33,,
+180,Northwestern,Arceo & Young,1103.2,0.0,80.0,,
+181,George Mason,Rosa-Pérez Montes & Taxali,1095.63,33.33,33.33,,
+182,Indiana,Fish & Truemper,1093.48,14.29,42.86,,
+183,Dartmouth,Dinerman & Okuna,1093.12,33.33,50.0,,
+184,MoState,Cowdrey-Mota & Neal,1089.69,50.0,25.0,,
+185,Wichita State,Griffith & Zdrojewski,1086.8,50.0,25.0,,
+186,Georgetown,Molina-Jimenez & Xiao,1080.83,28.57,42.86,,
+187,North Texas,Hunt & Montgomery,1078.69,75.0,0.0,,
+188,Trinity,Crowley & Olabanji,1078.09,25.0,37.5,,
+189,UTD,Burks & Jones,1077.34,50.0,25.0,,
+190,Macalester,Bonilla Rivera & Scott,1074.95,37.5,37.5,,
+191,Cal State Fullerton,Catapang & Dominguez,1074.25,33.33,28.57,,
+192,Liberty,Etienne & Tooley,1071.06,57.14,14.29,,
+193,Emory,Stearns & Tai,1066.74,50.0,25.0,,
+194,Baylor,Arroyo & Mathews,1063.7,25.0,50.0,,
+195,Iowa,Larsen & Sanderson,1061.23,25.0,25.0,,
+196,Iowa,Dillon & Larsen,1041.1,33.33,33.33,,
+197,Baylor,Li & Merriwether,1039.13,33.33,33.33,,
+198,Western Kentucky,Hendrix & Mike,1036.97,42.86,14.29,,
+199,Houston,Davidson & Meghani,1030.03,33.33,33.33,,
+200,Baylor,Krikorian & Merriwether,1029.41,33.33,33.33,,
+201,Michigan,Beg & Pandit,1028.09,50.0,0.0,,
+202,Indiana,Indiana FT,1027.2,0.0,0.0,,
+203,Emory,Liang & Woods,1027.09,20.0,45.45,,
+204,West Georgia,García & Kennon,1022.29,25.0,37.5,,
+205,George Mason,Gorman & Poteet,1020.06,25.0,50.0,,
+206,West Point,West Point DG - ONLINE,1017.31,0.0,33.33,,
+207,George Mason,Badmus & Noye,1010.13,33.33,0.0,,
+208,Indiana,Duggal & Jones,1009.07,50.0,14.29,,
+209,Northwestern,Arceo & Heftman,1000.32,0.0,50.0,,
+210,Northwestern,Olorunsola & Yates,987.44,50.0,0.0,,
+211,UTD,Fatima & Ramirez,982.26,25.0,50.0,,
+212,MoState,Cowdrey-Mota & Petty,974.17,0.0,66.67,,
+213,Georgetown,Molina-Jimenez & Ross,973.09,12.5,37.5,,
+214,Oklahoma,Prather & Smith,971.87,25.0,33.33,,
+215,Baylor,Marek & Mathews,970.09,33.33,14.29,,
+216,NYU,Khalif & Zolkin,969.07,50.0,0.0,,
+217,Kansas,Bauman & Levin,968.17,36.36,27.27,,
+218,MoState,Bates & McSorley,967.75,25.0,25.0,,
+219,Kansas,Adedipe & Jijo,964.23,0.0,25.0,,
+220,Georgetown,Ciancanelli & Xiao,957.12,25.0,25.0,,
+221,MoState,Dua & McSorley,950.19,0.0,50.0,,
+222,Southern Nazarene,Horton & Jennings,948.03,,0.0,,
+223,Towson,Darden & Persaud,942.16,25.0,33.33,,
+224,UT San Antonio,Panda & Wright,930.14,25.0,33.33,,
+225,Washburn,Byrd & Rascon,927.77,0.0,33.33,,
+226,Baylor,Arroyo & Krikorian,926.19,25.0,25.0,,
+227,Utah,Boscan & Verbeck-O'Brien,921.66,25.0,25.0,,
+228,West Georgia,Kennon & Missell,919.79,0.0,33.33,,
+229,Liberty,Koenig & Ronchetti,916.31,0.0,33.33,,
+230,Wichita State,Krikorian & Marciano,905.39,50.0,25.0,,
+231,Oklahoma,Smith & Werner,901.82,33.33,0.0,,
+232,Utah,Parrish & Verbeck-O'Brien,893.27,0.0,37.5,,
+233,MoState,Dua & Hahn,888.02,0.0,50.0,,
+234,Wake Forest,Gong & Peebles,879.03,25.0,25.0,,
+235,Washburn,Jackson & Smith,865.54,0.0,33.33,,
+236,Oklahoma,Bustos & Prather,862.24,0.0,33.33,,
+237,Samford,Alexander & Bechtold,852.58,25.0,25.0,,
+238,West Georgia,West Georgia LH,842.4,0.0,50.0,,
+239,Gonzaga,Atkin & Gibson,839.13,30.0,10.0,,
+240,Oklahoma,Fulkerson & Swafford,833.98,33.33,0.0,,
+241,Wichita State,Marciano & Zdrojewski,829.61,0.0,33.33,,
+242,Kansas,Bixler & Shah,818.37,25.0,25.0,,
+243,West Point,Anteen & Tran,814.49,50.0,0.0,,
+244,Utah,Boscan & Hicks,813.84,25.0,25.0,,
+245,Wake Forest,Kinghorn & Timsah,793.14,33.33,0.0,,
+246,Binghamton,Aguilar-Miranda & Chau,781.16,25.0,0.0,,
+247,Navy,Hughes & Lawrence,780.17,0.0,50.0,,
+248,Wyoming,Lyday & Willson,767.18,0.0,0.0,,
+249,West Georgia,Handley & Lovering,762.89,20.0,0.0,,
+250,Cornell,Kroeze & Sinchi,761.93,0.0,25.0,,
+251,Kansas,Caylor & Dittmar,746.66,0.0,0.0,,
+252,Macalester,Farrowhurst & Scott,746.25,0.0,33.33,,
+253,Oklahoma,Duncan & Fulkerson,726.08,25.0,0.0,,
+254,Binghamton,Gakhare & Ramaswamy,713.34,16.67,16.67,,
+255,Kansas,Lemaster & Levin,708.94,25.0,0.0,,
+256,Emory,Granchi & Wang,679.04,7.14,14.29,,
+257,Southern Nazarene,Hudson & Luce,674.19,0.0,0.0,,
+258,Binghamton,Chin & Guo,669.38,0.0,25.0,,
+259,MoState,Cowdrey-Mota & Rice,644.33,0.0,0.0,,
+260,Central Oklahoma,Hellwege & Walker,620.38,20.0,0.0,,
+261,George Mason,George Mason/Samford PA,614.97,0.0,0.0,,
+262,Wake Forest,Nguyen & Timsah,614.07,0.0,0.0,,
+263,Harvard,Facey & Jones,583.92,9.09,10.0,,
+264,Navy,Lawrence & Satterfield,581.62,0.0,0.0,,
+265,Dartmouth,Chen & Figueroa,581.48,16.67,0.0,,
+266,Utah,Kemp & Manousakis,523.11,0.0,0.0,,

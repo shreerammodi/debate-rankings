@@ -1,9 +1,11 @@
 import math
 import os
+from collections import Counter, defaultdict
 
 import pandas as pd
 from fisher_scoring import BradleyTerry, pairs_from_counts
 
+from debaters import parse_speakers, points_column
 from load_config import load_config
 from player_utils import create_player_hashes, parse_debaters_from_tournament
 
@@ -44,6 +46,10 @@ class RankingSystem:
         # hashes. Byes and undecided rounds (e.g. closeouts) are kept, with
         # neg or winner set to None, so the bracket can be rebuilt.
         self.elim_rounds = {}
+        # hash -> Counter of (initial, surname) listed in its speaker points
+        self.speakers = defaultdict(Counter)
+        # tournament -> hashes entered there
+        self.attendance = {}
 
     @staticmethod
     def _is_elimination_round(round_name: str, columns) -> bool:
@@ -153,6 +159,13 @@ class RankingSystem:
         if is_elimination:
             self._record_elim_round(tournament, round_data, original_codes)
 
+        for side in ("Aff", "Neg"):
+            points = points_column(round_data.columns, side)
+            if points is not None:
+                for player_hash, cell in zip(round_data[side], round_data[points]):
+                    if not pd.isna(player_hash) and not pd.isna(cell):
+                        self.speakers[player_hash].update(parse_speakers(cell))
+
         for _, round_row in round_data.iterrows():
             aff_hash = str(round_row["Aff"])
             neg_hash = str(round_row["Neg"])
@@ -254,6 +267,7 @@ class RankingSystem:
             hash = entry_row["hash"]
             code_to_hash[code] = hash
 
+        self.attendance[tournament] = set(code_to_hash.values())
         return code_to_hash
 
     @staticmethod

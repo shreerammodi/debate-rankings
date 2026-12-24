@@ -1,4 +1,15 @@
 {
+  "debater_transfers": [
+    {"name": "H. Nabi", "from": "Paul J. Hagerty", "to": "Equality Independent"},
+    {"name": "M. Davidowitz", "from": "Paul J. Hagerty", "to": "Equality Independent"},
+    {"name": "N. Baddela", "from": "Lambert", "to": "Lambert School Independent"},
+    {"name": "V. Sood", "from": "Lambert", "to": "Lambert School Independent"},
+    {"name": "S. Castillo", "from": "Newton South", "to": "NS Independent"},
+    {"name": "V. Parmar", "from": "Thomas S. Wootton", "to": "Thomas Wootton Independent"},
+    {"name": "R. Tian", "from": "Thomas Jefferson HSST Independent", "to": "Tian and Kim Independent"},
+    {"name": "B. Kim", "from": "Thomas Jefferson HSST Independent", "to": "Tian and Kim Independent"},
+    {"name": "S. Indlamuri", "from": "Westview", "to": "Equality Independent"}
+  ],
   "multi_team_debaters": ["Balu & Iyengar", "Ashok & Lohani"],
   "merged_entries": [
     {"names": ["Ai & Wang"], "schools": ["Newton South", "Nexus", "Wang Ai Independent"]},

@@ -1,4 +1,7 @@
 {
+  "debater_transfers": [
+    {"name": "A. Birjandi", "from": "Northwood", "to": "Southleaves Independent"}
+  ],
   "merged_entries": [
     {"names": ["Adams & Davis"], "schools": ["Northstar Academy HS - Newark", "North Star Academy Policy"]},
     {"names": ["Alade & Opoola"], "schools": ["Northstar Academy HS - Newark", "North Star Academy Policy"]},

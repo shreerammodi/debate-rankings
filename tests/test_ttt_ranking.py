@@ -88,6 +88,58 @@ class TTTRankingTest(unittest.TestCase):
         alices = rankings[rankings["Name"] == "Alice Li"].set_index("School")["Matches"]
         self.assertEqual(alices.to_dict(), {"Alpha": 2, "Gamma": 1})
 
+    def write_partner_tournament(self, name: str, entries: list, rounds: list) -> None:
+        folder = self.root / "tournaments" / "hspf" / name
+        folder.mkdir(parents=True)
+        pd.DataFrame(entries, columns=["Institution", "Entry", "Code"]).to_csv(
+            folder / "entries.csv", index=False
+        )
+        for i, (aff, neg, aff_points, neg_points) in enumerate(rounds):
+            pd.DataFrame(
+                [
+                    {
+                        "Pro": aff,
+                        "Con": neg,
+                        "Judge": "J",
+                        "Win": "Pro",
+                        "Pro\tPoints": aff_points,
+                        "Con\tPoints": neg_points,
+                    }
+                ]
+            ).to_csv(folder / f"{i:02}-round.csv", index=False)
+
+    def test_debaters_carry_their_skill_to_a_new_partner(self):
+        # Li wins with Cruz, then enters with Diaz. Ford and Gray, for
+        # comparison, are both new and beat the same opponents.
+        self.write_partner_tournament(
+            "one",
+            [("Alpha", "Cruz & Li", "AC"), ("Beta", "Moss & Nash", "BM")],
+            [("AC", "BM", "SCruz\t28.5\tJLi\t28.6", "AMoss\t27.1\tBNash\t27.2")] * 3,
+        )
+        self.write_partner_tournament(
+            "two",
+            [
+                ("Alpha", "Diaz & Li", "AD"),
+                ("Gamma", "Ford & Gray", "GF"),
+                ("Beta", "Hale & Ives", "BH"),
+            ],
+            [
+                ("AD", "BH", "ADiaz\t28\tJLi\t28", "CHale\t28\tDIves\t28"),
+                ("GF", "BH", "EFord\t28\tFGray\t28", "CHale\t28\tDIves\t28"),
+            ],
+        )
+        (self.root / "config.json").write_text(
+            json.dumps({"tournaments": {"one": "2026-09-01", "two": "2026-09-08"}})
+        )
+
+        TTTRankingSystem("config.json", "hspf").run("t_")
+
+        rankings = pd.read_csv("output/t_full_rankings.csv").set_index("Name")
+        self.assertGreater(
+            rankings.loc["Diaz & Li", "Rating"],
+            rankings.loc["Ford & Gray", "Rating"] + 50,
+        )
+
     def test_last_season_is_the_starting_point(self):
         # Last season Bob beat Cara three times; this season they have no rounds
         # against each other, and both beat Alice once.
