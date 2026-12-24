@@ -86,6 +86,22 @@ class RankingSystem:
             statistics[f"{side}_elim_wins"] += int(won)
 
     @staticmethod
+    def _winning_side(win) -> str | None:
+        """Returns "aff" or "neg" for a debated round, or None if there was no decision.
+
+        Forfeits and double byes name both sides ("Aff FFT Neg BYE") but nobody
+        debated, so they are not results. Neither are walkovers ("X advances").
+        """
+        words = set(str(win).lower().split())
+        if words & {"fft", "bye", "advances"}:
+            return None
+        aff_won = bool(words & {"aff", "pro", "affirmative"})
+        neg_won = bool(words & {"neg", "con", "negative"})
+        if aff_won == neg_won:
+            return None
+        return "aff" if aff_won else "neg"
+
+    @staticmethod
     def _win_rate(wins: int, rounds: int) -> float:
         if rounds == 0:
             return float("nan")
@@ -140,7 +156,6 @@ class RankingSystem:
         for _, round_row in round_data.iterrows():
             aff_hash = str(round_row["Aff"])
             neg_hash = str(round_row["Neg"])
-            winner = str(round_row["Win"]).lower()
 
             # Skip bye rounds or missing data
             if (
@@ -150,13 +165,13 @@ class RankingSystem:
                 or "bye" in neg_hash.lower()
             ):
                 continue
-            aff_won = "aff" in winner or "pro" in winner
-            neg_won = "neg" in winner or "con" in winner
-            if not aff_won and not neg_won:
+            winning_side = self._winning_side(round_row["Win"])
+            if winning_side is None:
                 continue
+            aff_won = winning_side == "aff"
 
             self._record_result(aff_hash, "aff", aff_won, is_elimination)
-            self._record_result(neg_hash, "neg", neg_won, is_elimination)
+            self._record_result(neg_hash, "neg", not aff_won, is_elimination)
             aff_ballots, neg_ballots = self._count_ballots(round_row, aff_won)
             self.comparisons.append(
                 {
@@ -185,14 +200,15 @@ class RankingSystem:
                 rows.append((present, None, present))
                 continue
             winner = str(row.get("Win", "")).lower()
+            winning_side = self._winning_side(winner)
             aff_code = str(codes["Aff"]).strip().lower()
             neg_code = str(codes["Neg"]).strip().lower()
             if "advances" in winner and (aff_code in winner) != (neg_code in winner):
                 # Walkover or closeout, e.g. "Harvard-Westlake MR advances".
                 rows.append((aff, neg, aff if aff_code in winner else neg))
-            elif "aff" in winner or "pro" in winner:
+            elif winning_side == "aff":
                 rows.append((aff, neg, aff))
-            elif "neg" in winner or "con" in winner:
+            elif winning_side == "neg":
                 rows.append((aff, neg, neg))
             else:
                 rows.append((aff, neg, None))

@@ -176,6 +176,23 @@ class RankingStatisticsTest(unittest.TestCase):
             )
 
 
+class WinningSideTest(unittest.TestCase):
+    def test_reads_decisions_and_skips_rounds_nobody_debated(self):
+        decisions = {
+            "Aff": "aff",
+            "Con": "neg",
+            "Negative": "neg",
+            "3-0\t\tAFF": "aff",
+            "Pro FFT\t\tCon BYE": None,
+            "Aff BYE\tNeg BYE": None,
+            "Concord PN advances": None,
+            float("nan"): None,
+        }
+        for win, side in decisions.items():
+            with self.subTest(win=win):
+                self.assertEqual(RankingSystem._winning_side(win), side)
+
+
 class TopicTournamentPartitionTest(unittest.TestCase):
     def test_keeps_tournaments_in_current_topic_until_boundary_exists(self):
         tournaments = ["loyola-rr", "loyola", "ukso", "grapevine"]
