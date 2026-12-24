@@ -34,6 +34,15 @@ class IdentifyDebatersTest(unittest.TestCase):
         self.assertEqual(ids["x"][1], ids["y"][1])
         self.assertNotEqual(ids["x"][1], ids["z"][1])
 
+    def test_partner_whose_surname_starts_the_other_keeps_their_own_initial(self):
+        ids = self.identify(
+            {"x": "Li & Liu", "y": "Cruz & Li"},
+            {"x": [("m", "liu"), ("t", "li")], "y": [("s", "cruz"), ("t", "li")]},
+            {"one": {"x"}, "two": {"y"}},
+        )
+        self.assertEqual(ids["x"][0], ids["y"][1])
+        self.assertNotEqual(ids["x"][1], ids["y"][1])
+
     def test_same_name_in_two_entries_at_one_tournament_is_two_people(self):
         ids = self.identify(
             {"x": "Cruz & Li", "y": "Diaz & Li"},

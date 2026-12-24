@@ -39,17 +39,22 @@ def parse_speakers(cell) -> set:
 
 def _initials(surnames: list, speakers: Counter) -> list:
     """The most common first initial seen for each surname, or None."""
+    # Most common first, with ties in a fixed order so every run agrees.
+    by_count = sorted(speakers.items(), key=lambda item: (-item[1], item[0]))
     if surnames[0] == surnames[1]:
-        ranked = [i for (i, name), _ in speakers.most_common() if name == surnames[0]]
+        ranked = [i for (i, name), _ in by_count if name == surnames[0]]
         return sorted(ranked[:2]) if len(ranked) >= 2 else [None, None]
     initials = []
     for surname in surnames:
-        seen = Counter()
-        for (initial, name), count in speakers.items():
-            # Tabroom shortens some long names in one place but not the other.
-            if name.startswith(surname) or surname.startswith(name):
-                seen[initial] += count
-        initials.append(seen.most_common(1)[0][0] if seen else None)
+        exact = [i for (i, name), _ in by_count if name == surname]
+        # Tabroom shortens some long names in one place but not the other. Skip
+        # names that are exactly the partner's, as with Li & Liu.
+        shortened = [
+            i
+            for (i, name), _ in by_count
+            if name not in surnames and (name.startswith(surname) or surname.startswith(name))
+        ]
+        initials.append(next(iter(exact + shortened), None))
     return initials
 
 
