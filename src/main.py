@@ -229,6 +229,7 @@ class RankingSystem:
             self.config.get("multi_team_debaters", []),
             self.format_dir,
             self.tournaments_root,
+            self.config.get("merged_entries", []),
         )
 
         code_to_hash = {}
@@ -297,6 +298,7 @@ class RankingSystem:
             self.config.get("multi_team_debaters", []),
             self.format_dir,
             self.tournaments_root,
+            self.config.get("merged_entries", []),
         )
 
         tournament_folder = f"{self.tournaments_root}/{tournament_path}/"

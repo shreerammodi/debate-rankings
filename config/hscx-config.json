@@ -1,4 +1,25 @@
 {
+  "merged_entries": [
+    {"names": ["Adams & Davis"], "schools": ["Northstar Academy HS - Newark", "North Star Academy Policy"]},
+    {"names": ["Alade & Opoola"], "schools": ["Northstar Academy HS - Newark", "North Star Academy Policy"]},
+    {"names": ["Agrawal & Ganta"], "schools": ["Richland", "Maverick Independent"]},
+    {"names": ["Aoki & Krishna"], "schools": ["West HS SLC", "SLC Independent"]},
+    {"names": ["Chen & Goswami"], "schools": ["Interlake", "Cuttlefish independent"]},
+    {"names": ["Chetan & Seth"], "schools": ["Interlake", "Cuttlefish independent"]},
+    {"names": ["Wang & Ye"], "schools": ["Interlake", "Cuttlefish independent"]},
+    {"names": ["Shen & Tran"], "schools": ["Ducks Independent", "Cuttlefish independent"]},
+    {"names": ["Clayton & Seifert"], "schools": ["Patriot", "SF Lincoln"]},
+    {"names": ["Haberman & Pfeiffer"], "schools": ["Patriot", "SF Lincoln"]},
+    {"names": ["Hohn & Vostad"], "schools": ["Patriot", "SF Lincoln"]},
+    {"names": ["Ramirez & Spaans"], "schools": ["Patriot", "SF Lincoln", "Sioux Falls Lincoln Independent"]},
+    {"names": ["Hilker & Ma"], "schools": ["Emerald", "Kingsnake"]},
+    {"names": ["Jeffries & Valle"], "schools": ["Barack Obama MLA", "Barack Obama MLA (HS)"]},
+    {"names": ["Paxton & Shimamoto"], "schools": ["san pedro", "VHTPA"]},
+    {"names": ["Pishva & Zareen"], "schools": ["Watkins Mill", "Seneca Valley"]},
+    {"names": ["Ben Shalom & Ferris Artiga", "Ben Shalom & Ferris-Artiga"], "schools": ["SWW"]},
+    {"names": ["Nwagwu & Quintana Banfi", "Nwagwu & Quintana-Banfi"], "schools": ["SWW"]},
+    {"names": ["Onyebuchi & Smith", "Onyebuchi 2 & Smith"], "schools": ["Newark Science"]}
+  ],
   "tournaments": {
     "niles": "2026-08-29",
     "ukso": "2026-09-11",
@@ -23,6 +44,7 @@
     "longhorn": "2026-12-04",
     "toc-digital-1": "2026-12-04",
     "paradigm": "2026-12-04",
-    "ny-fall-faceoff": "2026-12-04"
+    "ny-fall-faceoff": "2026-12-04",
+    "blake": "2026-12-18"
   }
 }

@@ -1,5 +1,41 @@
 {
   "multi_team_debaters": ["Balu & Iyengar", "Ashok & Lohani"],
+  "merged_entries": [
+    {"names": ["Ai & Wang"], "schools": ["Newton South", "Nexus", "Wang Ai Independent"]},
+    {"names": ["Castillo & Rana"], "schools": ["Newton South", "Nexus"]},
+    {"names": ["Choudhury & Kapoor"], "schools": ["Nexus", "NS Independent", "Choudhury Kapoor Independent"]},
+    {"names": ["Deshmukh & Lu"], "schools": ["Newton South", "Nexus", "NS Independent"]},
+    {"names": ["Hariprasad & Hershfield"], "schools": ["Newton South", "Nexus"]},
+    {"names": ["Kapasi & Wang"], "schools": ["Nexus", "NS Independent"]},
+    {"names": ["Lu & Song"], "schools": ["Newton South", "Nexus"]},
+    {"names": ["Paltrowitz & Wang"], "schools": ["Newton South", "Nexus"]},
+    {"names": ["Shraytah & Ziv Petreanu"], "schools": ["Newton South", "Nexus", "NS Independent"]},
+    {"names": ["Thomas & Wang"], "schools": ["Newton South", "Nexus", "NS Independent"]},
+    {"names": ["Baijal & Heifetz"], "schools": ["Livingston", "Berkeley Lake Independent"]},
+    {"names": ["Bhatt & Rao"], "schools": ["Livingston", "Berkeley Lake Independent", "Bhatt and Rao Independent"]},
+    {"names": ["Gupta & Li"], "schools": ["Livingston", "Berkeley Lake Independent"]},
+    {"names": ["Nistala & Tripathi"], "schools": ["Livingston", "Berkeley Lake"]},
+    {"names": ["Bhaskarpandit & Midhe"], "schools": ["Hamilton", "Independent Hamilton"]},
+    {"names": ["Duan & Grewal"], "schools": ["Hamilton", "Independent Hamilton"]},
+    {"names": ["Brace & Xu"], "schools": ["Awty Honors", "Awty Honors Independent"]},
+    {"names": ["Chanda & Xu"], "schools": ["Stuyvesant", "Mango Independent"]},
+    {"names": ["Massim & Silakov"], "schools": ["Stuyvesant", "Mango Independent"]},
+    {"names": ["Kim & Lee"], "schools": ["Thomas Jefferson HSST Independent", "Thomas Jefferson HSST independent"]},
+    {"names": ["Tian & Wang"], "schools": ["Thomas Jefferson HSST Independent", "Thomas Jefferson HSST independent"]},
+    {"names": ["Umapathi & Zhouyin"], "schools": ["Thomas Jefferson HSST Independent", "Thomas Jefferson HSST independent", "Kappa SE Independent", "Zhouyin and Umapathi Indepedent"]},
+    {"names": ["Iyengar & Miller"], "schools": ["Colorado", "Colorado Academy Independent"]},
+    {"names": ["Kalra & Leger"], "schools": ["Walton", "Walton HS Independent", "Leger and Kalra Independent", "NS Independent"]},
+    {"names": ["Dandekar & Iyengar"], "schools": ["William Fremd", "National Debate Club (NDC)"]},
+    {"names": ["Ray & Stoebner"], "schools": ["Chaska", "National Debate Club (NDC)"]},
+    {"names": ["Chen & Jadhav"], "schools": ["Valley Christian", "National Debate Club (NDC)"]},
+    {"names": ["Handy & Xiong"], "schools": ["Valley Christian", "National Debate Club (NDC)"]},
+    {"names": ["Qiu & Yang"], "schools": ["Interlake", "Jellyfish Independent"]},
+    {"names": ["Li & Wang"], "schools": ["Interlake", "Jellyfish Independent"]},
+    {"names": ["Huynh & Julakanti"], "schools": ["Magnolia", "Ivy"]},
+    {"names": ["Nguyen & Xu"], "schools": ["Magnolia", "Ivy"]},
+    {"names": ["Han & Yoon"], "schools": ["Seoul Academy International School(kr)", "ASDAKOREA"]},
+    {"names": ["Rinn & Schulz"], "schools": ["Mountain View", "Los Altos"]}
+  ],
   "tournaments": {
     "ukso": "2026-09-11",
     "grapevine": "2026-09-11",
@@ -24,6 +60,8 @@
     "longhorn": "2026-12-04",
     "toc-digital-1": "2026-12-04",
     "la-costa": "2026-12-04",
-    "isidore": "2026-12-11"
+    "isidore": "2026-12-11",
+    "blake-rr": "2026-12-17",
+    "blake": "2026-12-18"
   }
 }

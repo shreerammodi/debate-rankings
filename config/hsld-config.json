@@ -18,6 +18,35 @@
     "Matthew Jacob",
     "Pranav Narra"
   ],
+  "merged_entries": [
+    {"names": ["Aarush Kamma"], "schools": ["Valley Christian", "Valley Christian Independent"]},
+    {"names": ["Vanessa Xu"], "schools": ["Valley Christian", "Valley Christian Independent"]},
+    {"names": ["Avi Sawhney"], "schools": ["New York State Independent", "Jericho Independent"]},
+    {"names": ["Yifan Gao"], "schools": ["Jericho Independent", "Jericho Unaffiliated"]},
+    {"names": ["David Nemoianu"], "schools": ["Danville", "Danville Area"]},
+    {"names": ["Derek Meng"], "schools": ["Sacred Heart", "Sacred Heart Atherton"]},
+    {"names": ["Draco Ma"], "schools": ["Shipley", "Shipley Independent"]},
+    {"names": ["Gabriel Koh"], "schools": ["Phillips Exeter", "Phillips Exeter Independent"]},
+    {"names": ["Grace Jiao"], "schools": ["Baedan", "Baedan Independent", "Hamilton", "Independent Hamilton"]},
+    {"names": ["Han Huang"], "schools": ["Roslyn", "Huang Independent"]},
+    {"names": ["Hendrik Jordaan"], "schools": ["Colorado", "Colorado Academy Independent"]},
+    {"names": ["Ira Tiwary"], "schools": ["Gunn", "Gunn HS Independent"]},
+    {"names": ["Ishaan Jain"], "schools": ["Stratford Prep", "Stratford Prep Blackford"]},
+    {"names": ["Jack Simmons"], "schools": ["Mullen", "Mullen Catholic Independent"]},
+    {"names": ["Madison Mckown"], "schools": ["Russellville", "Russellville HS - Russellville, AR"]},
+    {"names": ["Ruby Simon"], "schools": ["Sehome", "Pearl Independent"]},
+    {"names": ["Sebastian Rawlinson"], "schools": ["Marvin Ridge", "Rawlinson Independent"]},
+    {"names": ["Milana Lee"], "schools": ["ModernBrain", "Fisher-Independent"]},
+    {"names": ["Chantal Ruan"], "schools": ["Golden State", "Basis Fremont Independent"]},
+    {"names": ["Jayveer Mehta"], "schools": ["Junipero Serra", "Junipero Serra Independent", "Golden State", "RFS Independent"]},
+    {"names": ["Elliott Wildman"], "schools": ["Dreyfoos Arts", "RFS Independent"]},
+    {"names": ["Nico Ignatowich"], "schools": ["American Heritage Palm Beach", "RFS Independent"]},
+    {"names": ["Rishi Andhe"], "schools": ["Rouse", "RFS Independent"]},
+    {"names": ["NagaVikhyath Malineni", "Vikhyath Malineni"], "schools": ["Dougherty Valley", "Dougherty Valley Independent"]},
+    {"names": ["Natalia Souvalian", "Natalia Ryma Souvalian"], "schools": ["Plano West"]},
+    {"names": ["Siddharth Deshmukh", "Sid Deshmukh"], "schools": ["Acton-Boxborough"]},
+    {"names": ["Adit Agarwal"], "schools": ["Evergreen Valley", "Papaya Valley"]}
+  ],
   "tournaments": {
     "loyola-rr": "2026-09-03",
     "loyola": "2026-09-04",
@@ -39,7 +68,11 @@
     "princeton": "2026-12-04",
     "longhorn": "2026-12-04",
     "toc-digital-1": "2026-12-04",
-    "isidore": "2026-12-11"
+    "isidore": "2026-12-11",
+    "blake-rr": "2026-12-17",
+    "blake": "2026-12-18",
+    "strake": "2026-12-19",
+    "college-prep": "2026-12-19"
   },
   "topic_boundaries": {
     "sepoct_end": "meadows",

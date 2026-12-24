@@ -56,6 +56,38 @@ class TTTRankingTest(unittest.TestCase):
         self.assertEqual(len(rankings), 3)
         self.assertNotIn(AFF_PLAYER, set(rankings["Hash"]))
 
+    def test_merge_covers_only_the_schools_it_lists(self):
+        season = self.root / "tournaments" / "hsld"
+        schools = {"one": ("Alpha", "Beta"), "two": ("Alpha Independent", "Beta"), "three": ("Gamma", "Beta")}
+        for tournament, (first, second) in schools.items():
+            folder = season / tournament
+            folder.mkdir(parents=True)
+            pd.DataFrame(
+                [
+                    {"Institution": first, "Entry": "Alice Li", "Code": "A"},
+                    {"Institution": second, "Entry": "Bob Wu", "Code": "B"},
+                ]
+            ).to_csv(folder / "entries.csv", index=False)
+            pd.DataFrame([{"Aff": "A", "Neg": "B", "Judge": "J", "Win": "Aff"}]).to_csv(
+                folder / "00-round.csv", index=False
+            )
+        (self.root / "config.json").write_text(
+            json.dumps(
+                {
+                    "merged_entries": [
+                        {"names": ["Alice Li"], "schools": ["Alpha", "Alpha Independent"]}
+                    ],
+                    "tournaments": {"one": "2026-09-01", "two": "2026-09-08", "three": "2026-09-15"},
+                }
+            )
+        )
+
+        TTTRankingSystem("config.json", "hsld").run("t_")
+
+        rankings = pd.read_csv("output/t_full_rankings.csv")
+        alices = rankings[rankings["Name"] == "Alice Li"].set_index("School")["Matches"]
+        self.assertEqual(alices.to_dict(), {"Alpha": 2, "Gamma": 1})
+
     def test_last_season_is_the_starting_point(self):
         # Last season Bob beat Cara three times; this season they have no rounds
         # against each other, and both beat Alice once.

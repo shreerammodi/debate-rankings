@@ -117,6 +117,7 @@ class TTTRankingSystem(RankingSystem):
             set(previous.config.get("multi_team_debaters", []))
             | set(self.config.get("multi_team_debaters", []))
         )
+        previous.config["merged_entries"] = self.config.get("merged_entries", [])
         days = tournament_days(config_path)
         previous_dates = tournament_dates(config_path)
         current_dates = tournament_dates(self.config_path)

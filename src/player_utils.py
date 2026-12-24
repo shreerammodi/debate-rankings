@@ -66,17 +66,42 @@ def sort_entry_names(entry: str, format: str) -> str:
     return " & ".join(clean_name_arr)
 
 
+def canonical_identities(merged_entries: list, format: str) -> dict:
+    """Maps each merged (school, name) to the (school, name) it is ranked under.
+
+    Each merge lists the "schools" and "names" one entry has competed under,
+    with the ones to rank it under first. Unlike multi_team_debaters, a merge
+    only covers the schools it lists, so others who share the name stay separate.
+    """
+    identities = {}
+    for merge in merged_entries:
+        names = [sort_entry_names(name, format) for name in merge["names"]]
+        canonical = (merge["schools"][0], names[0])
+        for school in merge["schools"]:
+            for name in names:
+                if identities.setdefault((school, name), canonical) != canonical:
+                    raise ValueError(f"{name} ({school}) is in more than one merge")
+    return identities
+
+
 def create_player_hashes(
     tournament: str,
     multi_team_debaters: list,
     format: str,
     tournaments_root: str = "./tournaments",
+    merged_entries: list = (),
 ) -> pd.DataFrame:
     """Creates unique hashes for each player based on their institution and entry"""
 
     entries_file = f"{tournaments_root}/{tournament}/entries.csv"
     teams = pd.read_csv(entries_file, delimiter=",", header=0)
     teams.columns = teams.columns.str.strip()
+
+    identities = canonical_identities(merged_entries, format)
+    for index, row in teams.iterrows():
+        key = (row["Institution"], sort_entry_names(row["Entry"], format))
+        if key in identities:
+            teams.loc[index, ["Institution", "Entry"]] = identities[key]
 
     teams["hash"] = teams.apply(
         lambda row: generate_player_id(
@@ -100,6 +125,7 @@ def parse_debaters_from_tournament(
     multi_team_debaters: list,
     format: str,
     tournaments_root: str = "./tournaments",
+    merged_entries: list = (),
 ) -> pd.DataFrame:
     """Adds tournament entries to debaters DataFrame
 
@@ -107,13 +133,16 @@ def parse_debaters_from_tournament(
         tournament: Tournament name
         debaters: DataFrame of existing debaters
         multi_team_debaters: List of debaters who compete for multiple teams
+        merged_entries: Entries to rank as one (see canonical_identities)
 
     Returns:
         Updated debaters DataFrame
     """
     # Hashes are recomputed from Institution and Entry on every run, so new
     # entries need no setup and entries.csv is never rewritten.
-    teams = create_player_hashes(tournament, multi_team_debaters, format, tournaments_root)
+    teams = create_player_hashes(
+        tournament, multi_team_debaters, format, tournaments_root, merged_entries
+    )
 
     for _, team_row in teams.iterrows():
         hash = team_row["hash"]
